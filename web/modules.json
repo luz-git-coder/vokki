@@ -1,0 +1,2014 @@
+{
+ "modules": [
+  {
+   "id": "m1",
+   "situation": "Réunion",
+   "titre": "Proposer sans imposer",
+   "objectif": "Je sais proposer une action et solliciter l'avis de mes collègues avec des formulations polies.",
+   "lecon": {
+    "point": "Could et would like pour atténuer une proposition",
+    "explication": "Pour proposer une action collective, utilisez « We could » suivi du verbe à la base verbale. Pour demander l'accord du groupe, placez « Could » avant « we ». Pour exprimer un souhait, utilisez « I'd like to » suivi du verbe.",
+    "exemples": [
+     "We could compare both options.",
+     "Could we hear your suggestion?",
+     "I'd like to discuss the risks."
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "We could to discuss this tomorrow.",
+     "juste": "We could discuss this tomorrow.",
+     "pourquoi": "Après « could », le verbe s'emploie sans « to »."
+    },
+    {
+     "faux": "I'd like discuss another option.",
+     "juste": "I'd like to discuss another option.",
+     "pourquoi": "« would like » est suivi de « to » devant un verbe."
+    },
+    {
+     "faux": "Do we could review the budget?",
+     "juste": "Could we review the budget?",
+     "pourquoi": "Une question avec « could » se construit sans « do »."
+    }
+   ],
+   "phrases": [
+    "s1-01",
+    "s1-02",
+    "s1-03",
+    "s1-04",
+    "s1-05",
+    "s1-06",
+    "s1-07",
+    "s1-08",
+    "s1-09",
+    "s1-10"
+   ],
+   "categorie": "situation",
+   "niveau": "B1"
+  },
+  {
+   "id": "m2",
+   "situation": "Appel téléphonique",
+   "titre": "Utiliser les verbes à particule au téléphone",
+   "objectif": "Je sais demander à mon interlocuteur de patienter et organiser la suite d'un appel.",
+   "lecon": {
+    "point": "La place du pronom dans les verbes à particule séparables",
+    "explication": "Dans « call someone back », le pronom se place entre « call » et « back ». Le même ordre s'applique à « put someone through », « look something up » et « send something over ». Avec un groupe nominal, on peut dire « look the number up » ou « look up the number ». Apprenez chaque verbe avec sa construction, car cette séparation ne concerne pas tous les verbes à particule.",
+    "exemples": [
+     "I'll call you back.",
+     "Could you put me through?",
+     "Let me look it up."
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "I'll call back you tomorrow.",
+     "juste": "I'll call you back tomorrow.",
+     "pourquoi": "Le pronom « you » se place entre « call » et « back »."
+    },
+    {
+     "faux": "Could you put through me?",
+     "juste": "Could you put me through?",
+     "pourquoi": "Le pronom « me » précède la particule « through »."
+    },
+    {
+     "faux": "I'll look up it now.",
+     "juste": "I'll look it up now.",
+     "pourquoi": "Avec « look up », le pronom complément précède « up »."
+    }
+   ],
+   "phrases": [
+    "s2-01",
+    "s2-02",
+    "s2-03",
+    "s2-04",
+    "s2-05",
+    "s2-06",
+    "s2-07",
+    "s2-08",
+    "s2-09",
+    "s2-10"
+   ],
+   "categorie": "situation",
+   "niveau": "B1"
+  },
+  {
+   "id": "m3",
+   "situation": "Courriel et relances",
+   "titre": "Faire le point avec le present perfect",
+   "objectif": "Je sais demander où en est une tâche et annoncer une action accomplie qui concerne l'échange en cours.",
+   "lecon": {
+    "point": "Present perfect avec yet, already et just",
+    "explication": "Le present perfect se construit avec « have » ou « has » et un participe passé. Il permet ici de faire le point sur une action passée en lien avec la situation actuelle. « Yet » se place généralement à la fin d'une question ou d'une phrase négative ; « already » et « just » se placent généralement entre l'auxiliaire et le participe. Avec un moment passé terminé comme « yesterday », utilisez le prétérit.",
+    "exemples": [
+     "Have you checked the attachment yet?",
+     "I've already sent the summary.",
+     "I sent it yesterday."
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "Have you send the document yet?",
+     "juste": "Have you sent the document yet?",
+     "pourquoi": "Le participe passé de « send » est « sent »."
+    },
+    {
+     "faux": "I haven't received your comments already.",
+     "juste": "I haven't received your comments yet.",
+     "pourquoi": "Pour dire « pas encore » dans cette phrase, utilisez « not … yet »."
+    },
+    {
+     "faux": "I've emailed you yesterday.",
+     "juste": "I emailed you yesterday.",
+     "pourquoi": "« yesterday » situe l'action dans une période terminée et appelle ici le prétérit."
+    }
+   ],
+   "phrases": [
+    "s3-01",
+    "s3-02",
+    "s3-03",
+    "s3-04",
+    "s3-05",
+    "s3-06",
+    "s3-07",
+    "s3-08",
+    "s3-09",
+    "s3-10"
+   ],
+   "categorie": "situation",
+   "niveau": "B1"
+  },
+  {
+   "id": "m4",
+   "situation": "Présenter son métier",
+   "titre": "Décrire ses activités avec la forme en -ing",
+   "objectif": "Je sais expliquer mes responsabilités et préciser ce que j'apprécie dans mon travail.",
+   "lecon": {
+    "point": "La forme en -ing après involve, enjoy et une préposition",
+    "explication": "Après « involve » et « enjoy », utilisez la forme en « -ing » lorsqu'un verbe suit. Après une préposition comme « for » ou « on », un verbe prend aussi la forme en « -ing ». Vous pouvez ainsi construire vos descriptions avec « responsible for » ou « work on ».",
+    "exemples": [
+     "My job involves training new colleagues.",
+     "I'm responsible for updating our records.",
+     "I enjoy solving practical problems."
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "My role involves to organise workshops.",
+     "juste": "My role involves organising workshops.",
+     "pourquoi": "« involve » est suivi de la forme en « -ing », sans « to »."
+    },
+    {
+     "faux": "I'm responsible for check the figures.",
+     "juste": "I'm responsible for checking the figures.",
+     "pourquoi": "Après la préposition « for », le verbe prend la forme en « -ing »."
+    },
+    {
+     "faux": "I enjoy to help new colleagues.",
+     "juste": "I enjoy helping new colleagues.",
+     "pourquoi": "« enjoy » est suivi de la forme en « -ing »."
+    }
+   ],
+   "phrases": [
+    "s4-01",
+    "s4-02",
+    "s4-03",
+    "s4-04",
+    "s4-05",
+    "s4-06",
+    "s4-07",
+    "s4-08",
+    "s4-09",
+    "s4-10"
+   ],
+   "categorie": "situation",
+   "niveau": "B1"
+  },
+  {
+   "id": "m5",
+   "situation": "Voyage d'affaires",
+   "titre": "Préciser une heure et une échéance",
+   "objectif": "Je sais préciser une heure de départ, une durée de disponibilité et une échéance pendant un déplacement.",
+   "lecon": {
+    "point": "Choisir entre at, by et until",
+    "explication": "Utilisez « at » pour situer un événement à une heure précise. Utilisez « by » pour indiquer une heure limite, avec le sens de « au plus tard ». Utilisez « until » pour indiquer jusqu'à quand une situation continue. Comparez « arrive by six », arriver au plus tard à six heures, et « stay until six », rester jusqu'à six heures.",
+    "exemples": [
+     "The shuttle leaves at seven.",
+     "Please arrive by eight.",
+     "You can stay until noon."
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "The train leaves in half past six.",
+     "juste": "The train leaves at half past six.",
+     "pourquoi": "Une heure précise est introduite par « at »."
+    },
+    {
+     "faux": "I need to arrive until nine at the latest.",
+     "juste": "I need to arrive by nine at the latest.",
+     "pourquoi": "Une heure limite d'arrivée s'exprime avec « by »."
+    },
+    {
+     "faux": "Can I keep the room until to noon?",
+     "juste": "Can I keep the room until noon?",
+     "pourquoi": "« until » introduit directement l'heure, sans ajouter « to »."
+    }
+   ],
+   "phrases": [
+    "s5-01",
+    "s5-02",
+    "s5-03",
+    "s5-04",
+    "s5-05",
+    "s5-06",
+    "s5-07",
+    "s5-08",
+    "s5-09",
+    "s5-10"
+   ],
+   "categorie": "situation",
+   "niveau": "B1"
+  },
+  {
+   "id": "m6",
+   "situation": "Malentendus et reformulation",
+   "titre": "Poser une question indirecte pour clarifier",
+   "objectif": "Je sais demander une précision avec une question indirecte pour résoudre un malentendu.",
+   "lecon": {
+    "point": "L'ordre des mots dans les questions indirectes",
+    "explication": "Après « Could you clarify » ou « Could you explain », la question intégrée suit l'ordre sujet puis verbe. On dit ainsi « what you mean », sans reprendre l'inversion de « What do you mean? ». Pour une question dont la réponse serait oui ou non, introduisez la partie intégrée avec « if » ou « whether ».",
+    "exemples": [
+     "Could you explain what you mean?",
+     "Could you clarify whether this is urgent?",
+     "Can you tell me where it starts?"
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "Could you explain what do you mean?",
+     "juste": "Could you explain what you mean?",
+     "pourquoi": "La question intégrée suit l'ordre « you mean », sans l'auxiliaire interrogatif « do »."
+    },
+    {
+     "faux": "Can you clarify which version should we use?",
+     "juste": "Can you clarify which version we should use?",
+     "pourquoi": "Dans la question intégrée, le sujet « we » précède « should »."
+    },
+    {
+     "faux": "Could you confirm we need a separate approval or not?",
+     "juste": "Could you confirm whether we need a separate approval?",
+     "pourquoi": "« whether » introduit clairement les deux possibilités dans cette question indirecte."
+    }
+   ],
+   "phrases": [
+    "s6-01",
+    "s6-02",
+    "s6-03",
+    "s6-04",
+    "s6-05",
+    "s6-06",
+    "s6-07",
+    "s6-08",
+    "s6-09",
+    "s6-10"
+   ],
+   "categorie": "situation",
+   "niveau": "B1"
+  },
+  {
+   "id": "g1",
+   "categorie": "grammaire",
+   "situation": "Présent simple ou continu",
+   "titre": "Décrire les habitudes et les actions en cours",
+   "objectif": "Je sais distinguer une habitude, un fait stable et une action temporaire ou en cours.",
+   "lecon": {
+    "point": "Présent simple et présent continu",
+    "explication": "Le présent simple décrit les habitudes, les faits et les situations stables : sujet + verbe, avec -s à la troisième personne du singulier. Pour les questions et les négations, on utilise do ou does, puis le verbe à sa forme de base. Le présent continu se forme avec am, is ou are + verbe en -ing et décrit une action en cours ou une situation temporaire. Les verbes d'état comme know, understand, need et belong s'emploient généralement au présent simple, même quand ils concernent le moment présent.",
+    "exemples": [
+     "Our team reviews the deployment schedule every Monday.",
+     "We are testing the backup connection this week.",
+     "I understand the issue with the access permit."
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "Our supplier deliver equipment every Friday.",
+     "juste": "Our supplier delivers equipment every Friday.",
+     "pourquoi": "Au présent simple, le sujet singulier our supplier impose un -s au verbe."
+    },
+    {
+     "faux": "We checking the connection at the moment.",
+     "juste": "We are checking the connection at the moment.",
+     "pourquoi": "Le présent continu exige une forme de be avant le verbe en -ing."
+    },
+    {
+     "faux": "I am knowing the procedure.",
+     "juste": "I know the procedure.",
+     "pourquoi": "Know décrit un état de connaissance et s'emploie normalement au présent simple."
+    }
+   ],
+   "phrases": [
+    "g1-01",
+    "g1-02",
+    "g1-03",
+    "g1-04",
+    "g1-05",
+    "g1-06",
+    "g1-07",
+    "g1-08",
+    "g1-09",
+    "g1-10",
+    "g1-11",
+    "g1-12",
+    "g1-13",
+    "g1-14",
+    "g1-15"
+   ],
+   "niveau": "B1"
+  },
+  {
+   "id": "g2",
+   "categorie": "grammaire",
+   "situation": "Prétérit ou present perfect",
+   "titre": "Présenter les résultats et dater les événements",
+   "objectif": "Je sais choisir entre un événement passé daté et un bilan lié au présent.",
+   "lecon": {
+    "point": "Prétérit, present perfect et repères temporels",
+    "explication": "Le prétérit situe un événement dans une période terminée, avec des repères comme yesterday ou last week. Le present perfect se forme avec have ou has + participe passé et sert à exprimer un bilan actuel, une expérience ou une situation commencée dans le passé qui continue. For introduit une durée et since un point de départ : for three years, mais since last spring. Already signifie déjà, yet s'utilise surtout dans les questions et les négations, ever porte sur l'expérience et just sur un événement très récent. Pour ces événements récents, les exemples utilisent le present perfect, particulièrement courant en anglais britannique.",
+    "exemples": [
+     "We replaced the faulty router last Thursday.",
+     "The supplier has already confirmed the delivery date.",
+     "I have worked on this programme for three years."
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "We have completed the migration yesterday.",
+     "juste": "We completed the migration yesterday.",
+     "pourquoi": "Yesterday situe l'action dans une période terminée : on utilise le prétérit."
+    },
+    {
+     "faux": "I have worked here since three years.",
+     "juste": "I have worked here for three years.",
+     "pourquoi": "Three years est une durée : il faut for, tandis que since introduit un point de départ."
+    },
+    {
+     "faux": "Has the contractor submitted the report already yet?",
+     "juste": "Has the contractor submitted the report yet?",
+     "pourquoi": "Pour demander simplement si une action attendue a eu lieu, yet suffit et se place généralement en fin de question."
+    }
+   ],
+   "phrases": [
+    "g2-01",
+    "g2-02",
+    "g2-03",
+    "g2-04",
+    "g2-05",
+    "g2-06",
+    "g2-07",
+    "g2-08",
+    "g2-09",
+    "g2-10",
+    "g2-11",
+    "g2-12",
+    "g2-13",
+    "g2-14",
+    "g2-15"
+   ],
+   "niveau": "B1"
+  },
+  {
+   "id": "g3",
+   "categorie": "grammaire",
+   "situation": "Formes du futur",
+   "titre": "Annoncer une décision, un projet ou un rendez-vous",
+   "objectif": "Je sais choisir une forme du futur adaptée à une décision, une intention, un rendez-vous ou un horaire.",
+   "lecon": {
+    "point": "Will, be going to et présents à valeur future",
+    "explication": "Will + verbe à la forme de base sert notamment à annoncer une décision prise sur le moment, une promesse ou une prévision. Be going to + verbe exprime une intention déjà formée ou une prévision fondée sur des indices présents. Le présent continu décrit souvent un rendez-vous organisé, tandis que le présent simple convient aux horaires et programmes établis. Dans une subordonnée de temps introduite par when, as soon as, before ou until, on utilise généralement un présent pour parler de l'avenir. On dit donc I will call you when I arrive, sans will après when dans cette structure.",
+    "exemples": [
+     "I will take notes during the call.",
+     "We are going to replace the ageing equipment.",
+     "The briefing starts at nine, and we will begin testing when it ends."
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "I will to send the revised schedule.",
+     "juste": "I will send the revised schedule.",
+     "pourquoi": "Will est suivi directement du verbe à sa forme de base, sans to."
+    },
+    {
+     "faux": "We going to upgrade the network.",
+     "juste": "We are going to upgrade the network.",
+     "pourquoi": "La structure be going to exige une forme conjuguée de be."
+    },
+    {
+     "faux": "We will start when the technician will arrive.",
+     "juste": "We will start when the technician arrives.",
+     "pourquoi": "Après when dans cette subordonnée de temps future, on emploie le présent simple."
+    }
+   ],
+   "phrases": [
+    "g3-01",
+    "g3-02",
+    "g3-03",
+    "g3-04",
+    "g3-05",
+    "g3-06",
+    "g3-07",
+    "g3-08",
+    "g3-09",
+    "g3-10",
+    "g3-11",
+    "g3-12",
+    "g3-13",
+    "g3-14",
+    "g3-15"
+   ],
+   "niveau": "B1"
+  },
+  {
+   "id": "g4",
+   "categorie": "grammaire",
+   "situation": "Récit d'incident au passé",
+   "titre": "Situer les actions et expliquer un incident",
+   "objectif": "Je sais distinguer le contexte d'un incident, l'événement principal et les faits antérieurs.",
+   "lecon": {
+    "point": "Past continuous, prétérit et past perfect",
+    "explication": "Le past continuous se forme avec was ou were + verbe en -ing et décrit une action en cours à un moment du passé. Le prétérit présente les événements principaux, par exemple une panne qui interrompt cette action. Le past perfect se forme avec had + participe passé et situe un fait avant un autre moment passé. While introduit souvent une action en cours, tandis que when peut introduire l'événement qui survient. By the time signifie au moment où et had already indique qu'une action était déjà accomplie avant le repère passé.",
+    "exemples": [
+     "We were checking the cables when the alarm sounded.",
+     "While the technicians were working, the supervisor contacted the client.",
+     "By the time support called, we had already restored the connection."
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "We was inspecting the cabinet when the power failed.",
+     "juste": "We were inspecting the cabinet when the power failed.",
+     "pourquoi": "Avec we, le passé de be est were."
+    },
+    {
+     "faux": "The technician had went home before the alarm sounded.",
+     "juste": "The technician had gone home before the alarm sounded.",
+     "pourquoi": "Après had, on utilise le participe passé gone, et non le prétérit went."
+    },
+    {
+     "faux": "By the time we arrived, the backup system has already failed.",
+     "juste": "By the time we arrived, the backup system had already failed.",
+     "pourquoi": "La défaillance précède notre arrivée passée : le past perfect convient."
+    }
+   ],
+   "phrases": [
+    "g4-01",
+    "g4-02",
+    "g4-03",
+    "g4-04",
+    "g4-05",
+    "g4-06",
+    "g4-07",
+    "g4-08",
+    "g4-09",
+    "g4-10",
+    "g4-11",
+    "g4-12",
+    "g4-13",
+    "g4-14",
+    "g4-15"
+   ],
+   "niveau": "B1"
+  },
+  {
+   "id": "c1",
+   "categorie": "grammaire",
+   "situation": "Conditionnels",
+   "titre": "Exprimer une condition et ses conséquences",
+   "objectif": "Je sais exprimer une règle, une condition future, une hypothèse et un regret passé.",
+   "lecon": {
+    "point": "Choisir le conditionnel selon le sens et le moment",
+    "explication": "Le conditionnel zéro exprime un fonctionnement général : if + présent, présent ; le premier conditionnel exprime une possibilité future : if + présent, will + base verbale. Le deuxième présente une situation imaginaire ou peu probable : if + prétérit, would + base verbale ; ce prétérit marque ici la distance avec la réalité. Le troisième imagine un passé différent : if + had + participe passé, would have + participe passé. Unless signifie « sauf si » et contient déjà une idée négative ; as long as et provided that signifient « à condition que ». Dans une condition future ordinaire introduite par ces expressions, on emploie le présent plutôt que will.",
+    "exemples": [
+     "If a sensor detects smoke, the alarm sounds.",
+     "If we had a larger team, we would finish sooner.",
+     "If the supplier had warned us, we would have changed the schedule."
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "If the client will approve, we will start.",
+     "juste": "If the client approves, we will start.",
+     "pourquoi": "Dans cette condition future, if est suivi du présent ; will apparaît dans la conséquence."
+    },
+    {
+     "faux": "If we would have more time, we would test everything.",
+     "juste": "If we had more time, we would test everything.",
+     "pourquoi": "Pour une hypothèse présente, la proposition avec if prend le prétérit, et la conséquence prend would."
+    },
+    {
+     "faux": "If we had checked the address, we would avoid the delay yesterday.",
+     "juste": "If we had checked the address, we would have avoided the delay yesterday.",
+     "pourquoi": "La condition et sa conséquence concernent toutes deux un passé révolu : had checked appelle ici would have avoided."
+    }
+   ],
+   "phrases": [
+    "c1-01",
+    "c1-02",
+    "c1-03",
+    "c1-04",
+    "c1-05",
+    "c1-06",
+    "c1-07",
+    "c1-08",
+    "c1-09",
+    "c1-10",
+    "c1-11",
+    "c1-12",
+    "c1-13",
+    "c1-14",
+    "c1-15"
+   ],
+   "niveau": "B2"
+  },
+  {
+   "id": "c2",
+   "categorie": "grammaire",
+   "situation": "Modaux",
+   "titre": "Nuancer obligations, conseils et degrés de certitude",
+   "objectif": "Je sais exprimer une obligation, un conseil, une possibilité et une déduction.",
+   "lecon": {
+    "point": "Choisir le modal adapté à son intention",
+    "explication": "Must exprime une obligation forte, souvent portée par la personne qui parle, tandis que have to présente souvent une contrainte extérieure ; need to souligne une nécessité pratique. Mustn't exprime une interdiction, alors que don't have to signifie que quelque chose est facultatif ; should sert à conseiller. May, might et could expriment une possibilité sans garantir sa réalisation ; could sert aussi à proposer une option. Pour une déduction, must indique une forte conviction et can't une impossibilité jugée logique ; au passé, on utilise notamment must have ou can't have + participe passé. Les modaux sont suivis de la base verbale sans to et ne prennent pas de s à la troisième personne ; have to et need to se conjuguent comme des verbes ordinaires.",
+    "exemples": [
+     "You must keep this emergency exit clear.",
+     "We might need another inspection before handover.",
+     "They can't have finished all the tests already."
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "You must to wear safety boots.",
+     "juste": "You must wear safety boots.",
+     "pourquoi": "Must est directement suivi de la base verbale, sans to."
+    },
+    {
+     "faux": "You mustn't attend; attendance is optional.",
+     "juste": "You don't have to attend; attendance is optional.",
+     "pourquoi": "Mustn't interdit de participer ; don't have to indique que la participation est facultative."
+    },
+    {
+     "faux": "She might arrives late.",
+     "juste": "She might arrive late.",
+     "pourquoi": "Après might, arrive reste à la base verbale, même avec she."
+    }
+   ],
+   "phrases": [
+    "c2-01",
+    "c2-02",
+    "c2-03",
+    "c2-04",
+    "c2-05",
+    "c2-06",
+    "c2-07",
+    "c2-08",
+    "c2-09",
+    "c2-10",
+    "c2-11",
+    "c2-12",
+    "c2-13",
+    "c2-14",
+    "c2-15"
+   ],
+   "niveau": "B2"
+  },
+  {
+   "id": "c3",
+   "categorie": "grammaire",
+   "situation": "Voix passive",
+   "titre": "Décrire des procédures et présenter des résultats",
+   "objectif": "Je sais mettre une action ou son résultat au premier plan avec la voix passive.",
+   "lecon": {
+    "point": "Construire le passif avec be et le participe passé",
+    "explication": "Le passif met au premier plan la personne ou la chose qui reçoit l'action : on utilise be au temps voulu, suivi du participe passé. On obtient par exemple is checked au présent, was checked au passé, has been checked au present perfect et is being checked pour une action en cours. L'auteur de l'action peut être ajouté avec by lorsqu'il apporte une information utile. Avec un modal, la structure est modal + be + participe passé, par exemple must be checked. La tournure it is expected that introduit une prévision sans nommer directement les personnes qui la formulent.",
+    "exemples": [
+     "Each cabinet is labelled before delivery.",
+     "The damaged antenna has been replaced.",
+     "It is expected that traffic will increase."
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "The equipment installed yesterday.",
+     "juste": "The equipment was installed yesterday.",
+     "pourquoi": "Pour dire que l'équipement a reçu l'action, il faut l'auxiliaire was devant installed."
+    },
+    {
+     "faux": "The documents must be sign before handover.",
+     "juste": "The documents must be signed before handover.",
+     "pourquoi": "Le passif après must se construit avec be et le participe passé signed."
+    },
+    {
+     "faux": "The fault has been identify.",
+     "juste": "The fault has been identified.",
+     "pourquoi": "Au present perfect passif, has been doit être suivi du participe passé identified."
+    }
+   ],
+   "phrases": [
+    "c3-01",
+    "c3-02",
+    "c3-03",
+    "c3-04",
+    "c3-05",
+    "c3-06",
+    "c3-07",
+    "c3-08",
+    "c3-09",
+    "c3-10",
+    "c3-11",
+    "c3-12",
+    "c3-13",
+    "c3-14",
+    "c3-15"
+   ],
+   "niveau": "B1"
+  },
+  {
+   "id": "c4",
+   "categorie": "grammaire",
+   "situation": "Discours indirect",
+   "titre": "Rapporter des propos et poser des questions indirectes",
+   "objectif": "Je sais rapporter une déclaration, une question ou une consigne en adaptant les temps et l'ordre des mots.",
+   "lecon": {
+    "point": "Rapporter le message en adaptant la perspective",
+    "explication": "Pour rapporter une déclaration, on utilise said (that) ou told + destinataire + (that) : she said that…, mais she told us that…. Après un verbe introducteur au passé, on décale souvent les temps : présent vers prétérit, prétérit ou present perfect vers past perfect, et will vers would ; ce décalage n'est pas toujours nécessaire si le fait reste vrai. Une question indirecte garde l'ordre sujet + verbe, sans inversion ni do interrogatif ; if ou whether introduisent une question à laquelle on répond par oui ou non. Les pronoms et les repères temporels changent selon le contexte : tomorrow peut devenir the following day. Pour rapporter une demande d'action, on utilise asked + destinataire + to + base verbale, ou not to pour une demande négative.",
+    "exemples": [
+     "The planner said that the dates were provisional.",
+     "The inspector asked whether we had tested the alarms.",
+     "Could you tell me where the spare keys are?"
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "The coordinator said us that the visit was cancelled.",
+     "juste": "The coordinator told us that the visit was cancelled.",
+     "pourquoi": "Devant un destinataire directement exprimé par us, on emploie told ; avec said, il faudrait said to us."
+    },
+    {
+     "faux": "She asked where was the cabinet.",
+     "juste": "She asked where the cabinet was.",
+     "pourquoi": "Dans la question indirecte, le sujet the cabinet précède le verbe was."
+    },
+    {
+     "faux": "He asked if did we have access.",
+     "juste": "He asked if we had access.",
+     "pourquoi": "Après asked if, on retire l'auxiliaire interrogatif did et on utilise l'ordre sujet + verbe."
+    }
+   ],
+   "phrases": [
+    "c4-01",
+    "c4-02",
+    "c4-03",
+    "c4-04",
+    "c4-05",
+    "c4-06",
+    "c4-07",
+    "c4-08",
+    "c4-09",
+    "c4-10",
+    "c4-11",
+    "c4-12",
+    "c4-13",
+    "c4-14",
+    "c4-15"
+   ],
+   "niveau": "B2"
+  },
+  {
+   "id": "p1",
+   "categorie": "grammaire",
+   "situation": "Propositions relatives",
+   "titre": "Relier les informations avec les relatives",
+   "objectif": "Je sais préciser une personne, un objet ou un lieu et relier mes idées avec une proposition relative.",
+   "lecon": {
+    "point": "Choisir le relatif et distinguer sujet, complément et possession.",
+    "explication": "Who désigne une personne, which une chose, et that peut remplacer ces deux pronoms dans une relative qui identifie précisément son antécédent, sans virgule. Whose exprime la possession et where introduit un lieu où quelque chose se passe. On peut supprimer who, which ou that quand il est complément, mais jamais quand il est sujet ; après une virgule, on conserve le relatif et on n'utilise pas that. What signifie « ce qui » ou « ce que » et s'emploie sans nom antécédent.",
+    "exemples": [
+     "The engineer who inspected the site found a fault.",
+     "The router we ordered has arrived.",
+     "What we need is a clear decision."
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "The engineer which called is available.",
+     "juste": "The engineer who called is available.",
+     "pourquoi": "Who désigne ici une personne et joue le rôle de sujet de called."
+    },
+    {
+     "faux": "The supplier that its equipment failed has replied.",
+     "juste": "The supplier whose equipment failed has replied.",
+     "pourquoi": "Whose relie le fournisseur à son équipement sans ajouter its."
+    },
+    {
+     "faux": "The report what you requested is ready.",
+     "juste": "The report you requested is ready.",
+     "pourquoi": "Report est déjà l'antécédent : on utilise that ou which, ou aucun relatif puisqu'il serait complément."
+    }
+   ],
+   "phrases": [
+    "p1-01",
+    "p1-02",
+    "p1-03",
+    "p1-04",
+    "p1-05",
+    "p1-06",
+    "p1-07",
+    "p1-08",
+    "p1-09",
+    "p1-10",
+    "p1-11",
+    "p1-12",
+    "p1-13",
+    "p1-14",
+    "p1-15"
+   ],
+   "niveau": "B1"
+  },
+  {
+   "id": "p2",
+   "categorie": "grammaire",
+   "situation": "Articles et quantifieurs",
+   "titre": "Désigner et quantifier avec précision",
+   "objectif": "Je sais choisir les articles et les quantifieurs adaptés aux ressources, aux délais et aux informations.",
+   "lecon": {
+    "point": "Distinguer noms dénombrables, indénombrables et références précises.",
+    "explication": "A ou an introduit un nom dénombrable singulier non encore identifié ; le choix dépend du son suivant, tandis que the désigne une référence identifiable et que les généralités au pluriel ou avec un indénombrable prennent souvent zéro article. Many et few accompagnent des pluriels dénombrables, much et little des indénombrables ; few et little insistent sur le manque, alors que a few et a little présentent une petite quantité disponible. Dans les phrases affirmatives courantes, on préfère souvent a lot of à much. Each insiste sur les éléments pris séparément et every sur l'ensemble, tous deux suivis ici d'un nom singulier. Some s'emploie souvent dans les affirmations et les demandes où l'on espère une réponse positive, tandis que any apparaît souvent dans les questions neutres et les négations.",
+    "exemples": [
+     "We need an estimate for the installation.",
+     "We have a few spare routers but little time.",
+     "Each technician checks every connection."
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "We need an information about the site.",
+     "juste": "We need some information about the site.",
+     "pourquoi": "Information est indénombrable : on ne peut pas lui donner directement l'article a ou an."
+    },
+    {
+     "faux": "How much sites are ready?",
+     "juste": "How many sites are ready?",
+     "pourquoi": "Sites est un nom dénombrable pluriel : la question de quantité utilise many."
+    },
+    {
+     "faux": "Every engineers received the update.",
+     "juste": "Every engineer received the update.",
+     "pourquoi": "Every est suivi d'un nom singulier, même lorsqu'il englobe plusieurs personnes."
+    }
+   ],
+   "phrases": [
+    "p2-01",
+    "p2-02",
+    "p2-03",
+    "p2-04",
+    "p2-05",
+    "p2-06",
+    "p2-07",
+    "p2-08",
+    "p2-09",
+    "p2-10",
+    "p2-11",
+    "p2-12",
+    "p2-13",
+    "p2-14",
+    "p2-15"
+   ],
+   "niveau": "B1"
+  },
+  {
+   "id": "p3",
+   "categorie": "grammaire",
+   "situation": "Comparaison et progression",
+   "titre": "Comparer des solutions et décrire une évolution",
+   "objectif": "Je sais comparer des performances, classer des options et exprimer des écarts ou des évolutions liées.",
+   "lecon": {
+    "point": "Former les comparatifs et les superlatifs, puis préciser les écarts.",
+    "explication": "Les adjectifs courts prennent généralement -er au comparatif et -est au superlatif ; les adjectifs longs utilisent more et most. On introduit le second élément d'une comparaison avec than et on emploie généralement the devant un superlatif suivi d'un nom ; good devient better puis best. As + adjectif + as exprime l'égalité, not as + adjectif + as une infériorité, et twice as + adjectif + as un rapport de deux à un sur la mesure comparée. The more…, the more… relie deux évolutions et peut aussi prendre des formes comme the earlier ou the fewer. Much, slightly et far précisent l'écart devant un comparatif.",
+    "exemples": [
+     "This route is shorter than the alternative.",
+     "This is the most reliable option.",
+     "The earlier we test, the fewer faults we find at handover."
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "This option is more cheaper than the other one.",
+     "juste": "This option is cheaper than the other one.",
+     "pourquoi": "Cheaper porte déjà la marque du comparatif : on n'ajoute pas more."
+    },
+    {
+     "faux": "The new link is as reliable than the old one.",
+     "juste": "The new link is as reliable as the old one.",
+     "pourquoi": "La comparaison d'égalité utilise as des deux côtés de l'adjectif."
+    },
+    {
+     "faux": "This is the most good solution.",
+     "juste": "This is the best solution.",
+     "pourquoi": "Good possède un superlatif irrégulier : best."
+    }
+   ],
+   "phrases": [
+    "p3-01",
+    "p3-02",
+    "p3-03",
+    "p3-04",
+    "p3-05",
+    "p3-06",
+    "p3-07",
+    "p3-08",
+    "p3-09",
+    "p3-10",
+    "p3-11",
+    "p3-12",
+    "p3-13",
+    "p3-14",
+    "p3-15"
+   ],
+   "niveau": "B1"
+  },
+  {
+   "id": "p4",
+   "categorie": "grammaire",
+   "situation": "Prépositions professionnelles",
+   "titre": "Situer les actions et préciser les responsabilités",
+   "objectif": "Je sais exprimer les dates, les échéances et les responsabilités avec les prépositions adaptées.",
+   "lecon": {
+    "point": "Associer la bonne préposition au repère temporel ou à l'expression.",
+    "explication": "Pour le temps, in accompagne notamment les mois, les années et les parties de la journée, on les jours et les dates, et at les heures. On emploie toutefois at night, et une partie de journée précisée par un jour prend on, comme on Monday morning. By fixe une limite à respecter, alors que until indique jusqu'à quand une situation ou une action se prolonge. On apprend ensemble depend on, be responsible for et be in charge of, car leur préposition ne se traduit pas mot à mot depuis le français. Dans look forward to, to est une préposition : un verbe qui suit prend donc la forme en -ing.",
+    "exemples": [
+     "The inspection starts at nine on Tuesday.",
+     "Please send the report by Friday; I will stay until six.",
+     "We look forward to working with your team."
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "The meeting starts in Monday at ten.",
+     "juste": "The meeting starts on Monday at ten.",
+     "pourquoi": "Un jour de la semaine prend on ; une heure prend at."
+    },
+    {
+     "faux": "The schedule depends of site access.",
+     "juste": "The schedule depends on site access.",
+     "pourquoi": "Le verbe depend se construit avec on, même si le français utilise « de »."
+    },
+    {
+     "faux": "I look forward to meet your team.",
+     "juste": "I look forward to meeting your team.",
+     "pourquoi": "To appartient à l'expression look forward to et doit être suivi ici d'un verbe en -ing."
+    }
+   ],
+   "phrases": [
+    "p4-01",
+    "p4-02",
+    "p4-03",
+    "p4-04",
+    "p4-05",
+    "p4-06",
+    "p4-07",
+    "p4-08",
+    "p4-09",
+    "p4-10",
+    "p4-11",
+    "p4-12",
+    "p4-13",
+    "p4-14",
+    "p4-15"
+   ],
+   "niveau": "B1"
+  },
+  {
+   "id": "v1",
+   "categorie": "vocabulaire",
+   "situation": "Projet et planning",
+   "titre": "Planifier et piloter un projet",
+   "objectif": "Je sais décrire un planning, suivre les livrables et expliquer un retard.",
+   "lecon": {
+    "point": "Les mots clés du pilotage de projet",
+    "explication": "Un milestone est un jalon important, tandis qu'une deadline est une date limite. Le scope définit le périmètre du projet et un deliverable désigne un résultat à fournir. Pour parler d'un retard, utilisez slip ; pour rattraper ce retard, utilisez catch up. Kick-off désigne le lancement du projet et s'emploie souvent devant meeting.",
+    "exemples": [
+     "The next milestone is the design review.",
+     "We need to agree on the project scope.",
+     "The team is working hard to catch up."
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "We must respect the delay.",
+     "juste": "We must meet the deadline.",
+     "pourquoi": "Pour respecter une date limite, on dit meet the deadline ; delay signifie retard."
+    },
+    {
+     "faux": "The planning has slipped by two days.",
+     "juste": "The schedule has slipped by two days.",
+     "pourquoi": "Schedule désigne ici le calendrier ; planning désigne plutôt l'activité de planification."
+    },
+    {
+     "faux": "We need to catch the delay.",
+     "juste": "We need to catch up.",
+     "pourquoi": "Catch up signifie rattraper son retard ; catch the delay est un calque."
+    }
+   ],
+   "phrases": [
+    "v1-01",
+    "v1-02",
+    "v1-03",
+    "v1-04",
+    "v1-05",
+    "v1-06",
+    "v1-07",
+    "v1-08",
+    "v1-09",
+    "v1-10",
+    "v1-11",
+    "v1-12",
+    "v1-13",
+    "v1-14",
+    "v1-15"
+   ],
+   "niveau": "B2"
+  },
+  {
+   "id": "v2",
+   "categorie": "vocabulaire",
+   "situation": "Budget et finances",
+   "titre": "Comprendre et expliquer les coûts",
+   "objectif": "Je sais demander un devis, suivre un budget et commenter la rentabilité d'un investissement.",
+   "lecon": {
+    "point": "Du devis au retour sur investissement",
+    "explication": "Une quote est un devis et une invoice est une facture. Allocate signifie affecter une somme à un usage précis ; spend signifie dépenser. Un cost overrun est un dépassement de coûts, tandis que cash flow désigne les flux de trésorerie. ROI signifie return on investment, soit le retour sur investissement.",
+    "exemples": [
+     "Please send us a quote for the installation.",
+     "We have allocated funds to network maintenance.",
+     "The project delivered a positive return on investment."
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "Please send your quotation for the payment already due.",
+     "juste": "Please send your invoice for the payment already due.",
+     "pourquoi": "Une facture demande le paiement d'une somme due ; un devis présente un prix proposé."
+    },
+    {
+     "faux": "We spent too much costs.",
+     "juste": "We spent too much money.",
+     "pourquoi": "On dépense de l'argent avec spend money ; on parle de coûts élevés avec high costs."
+    },
+    {
+     "faux": "We allocated a budget for upgrade the network.",
+     "juste": "We allocated a budget to upgrade the network.",
+     "pourquoi": "Pour exprimer le but, utilisez to suivi du verbe à l'infinitif."
+    }
+   ],
+   "phrases": [
+    "v2-01",
+    "v2-02",
+    "v2-03",
+    "v2-04",
+    "v2-05",
+    "v2-06",
+    "v2-07",
+    "v2-08",
+    "v2-09",
+    "v2-10",
+    "v2-11",
+    "v2-12",
+    "v2-13",
+    "v2-14",
+    "v2-15"
+   ],
+   "niveau": "B2"
+  },
+  {
+   "id": "v3",
+   "categorie": "vocabulaire",
+   "situation": "Équipe et recrutement",
+   "titre": "Recruter et accompagner une équipe",
+   "objectif": "Je sais présenter un besoin de recrutement, parler des compétences et organiser l'intégration d'un collègue.",
+   "lecon": {
+    "point": "Recrutement, intégration et évolution professionnelle",
+    "explication": "Hire signifie embaucher et apply for a job signifie postuler à un emploi. Skills désigne les compétences ; experience désigne l'expérience et reste généralement indénombrable dans ce sens. Onboarding couvre l'accueil et l'intégration d'une nouvelle recrue. Une appraisal est un entretien d'évaluation, et le notice period correspond à la période de préavis.",
+    "exemples": [
+     "We need to hire a network engineer.",
+     "Her technical skills match the role.",
+     "His notice period is three months."
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "She applied to the position.",
+     "juste": "She applied for the position.",
+     "pourquoi": "On postule à un poste avec apply for ; apply to introduit notamment l'organisme destinataire."
+    },
+    {
+     "faux": "He has many experience in recruitment.",
+     "juste": "He has extensive experience in recruitment.",
+     "pourquoi": "L'expérience professionnelle est indénombrable : utilisez extensive experience ou a lot of experience."
+    },
+    {
+     "faux": "We discussed about her appraisal.",
+     "juste": "We discussed her appraisal.",
+     "pourquoi": "Discuss prend directement son complément, sans about."
+    }
+   ],
+   "phrases": [
+    "v3-01",
+    "v3-02",
+    "v3-03",
+    "v3-04",
+    "v3-05",
+    "v3-06",
+    "v3-07",
+    "v3-08",
+    "v3-09",
+    "v3-10",
+    "v3-11",
+    "v3-12",
+    "v3-13",
+    "v3-14",
+    "v3-15"
+   ],
+   "niveau": "B2"
+  },
+  {
+   "id": "v4",
+   "categorie": "vocabulaire",
+   "situation": "Service client",
+   "titre": "Traiter les demandes et les réclamations",
+   "objectif": "Je sais répondre à une réclamation, suivre un ticket et proposer une solution au client.",
+   "lecon": {
+    "point": "De la réclamation à la résolution",
+    "explication": "Une complaint est une réclamation, tandis que complain est le verbe se plaindre. Un refund est un remboursement ; issue a refund signifie effectuer ce remboursement. Escalate an issue signifie transmettre un problème à un niveau de responsabilité supérieur. Follow up on a request signifie reprendre contact ou agir pour assurer le suivi d'une demande.",
+    "exemples": [
+     "We received a complaint about the installation.",
+     "Please follow up on the customer's request.",
+     "The team has resolved the support ticket."
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "The customer made a complain.",
+     "juste": "The customer made a complaint.",
+     "pourquoi": "Complaint est le nom ; complain est le verbe."
+    },
+    {
+     "faux": "We will refund you the invoice.",
+     "juste": "We will refund the amount you paid.",
+     "pourquoi": "On rembourse une somme ; invoice désigne le document de facturation."
+    },
+    {
+     "faux": "I will explain you the solution.",
+     "juste": "I will explain the solution to you.",
+     "pourquoi": "Explain se construit avec une chose expliquée, puis éventuellement to et la personne."
+    }
+   ],
+   "phrases": [
+    "v4-01",
+    "v4-02",
+    "v4-03",
+    "v4-04",
+    "v4-05",
+    "v4-06",
+    "v4-07",
+    "v4-08",
+    "v4-09",
+    "v4-10",
+    "v4-11",
+    "v4-12",
+    "v4-13",
+    "v4-14",
+    "v4-15"
+   ],
+   "niveau": "B2"
+  },
+  {
+   "id": "v5",
+   "categorie": "vocabulaire",
+   "situation": "Réseaux et télécoms",
+   "titre": "Décrire un déploiement et un incident réseau",
+   "objectif": "Je sais parler d'infrastructures télécoms, préparer une intervention et décrire une panne.",
+   "lecon": {
+    "point": "Le vocabulaire du terrain et du réseau",
+    "explication": "Fibre deployment désigne le déploiement de la fibre ; nous utilisons ici l'orthographe britannique fibre. Une outage est une interruption de service, tandis que bandwidth désigne la capacité de transmission disponible. Une site survey est une visite technique préalable et les ducts sont les fourreaux où passent les câbles. Splice signifie réaliser une épissure ; roll out signifie déployer progressivement un service ou un équipement.",
+    "exemples": [
+     "The site survey revealed a blocked duct.",
+     "We are rolling out the new service.",
+     "An outage affected several business customers."
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "The technician will pass the cable in the duct.",
+     "juste": "The technician will pull the cable through the duct.",
+     "pourquoi": "Pull a cable through a duct est une formulation naturelle pour tirer un câble dans un fourreau."
+    },
+    {
+     "faux": "We have an important network outage.",
+     "juste": "We have a major network outage.",
+     "pourquoi": "Major exprime l'ampleur d'une panne ; important évoque surtout son importance."
+    },
+    {
+     "faux": "We will roll out it tomorrow.",
+     "juste": "We will roll it out tomorrow.",
+     "pourquoi": "Avec le pronom it, celui-ci se place entre roll et out."
+    }
+   ],
+   "phrases": [
+    "v5-01",
+    "v5-02",
+    "v5-03",
+    "v5-04",
+    "v5-05",
+    "v5-06",
+    "v5-07",
+    "v5-08",
+    "v5-09",
+    "v5-10",
+    "v5-11",
+    "v5-12",
+    "v5-13",
+    "v5-14",
+    "v5-15"
+   ],
+   "niveau": "B2"
+  },
+  {
+   "id": "v6",
+   "categorie": "vocabulaire",
+   "situation": "Négociation et contrats",
+   "titre": "Négocier et formaliser un accord",
+   "objectif": "Je sais discuter des conditions, proposer un compromis et demander la validation d'un contrat.",
+   "lecon": {
+    "point": "De la proposition à l'accord contractuel",
+    "explication": "Terms désigne les conditions d'un accord et clause une disposition précise du contrat. Agree on introduit un point convenu, tandis que agree to peut introduire une condition acceptée ou une action. Une counter-offer est une contre-proposition. Sign off on signifie approuver formellement ; cette approbation ne désigne pas nécessairement la signature du contrat. Une penalty est une pénalité prévue en cas de manquement.",
+    "exemples": [
+     "We agreed on a revised delivery date.",
+     "The supplier accepted our counter-offer yesterday.",
+     "Legal must sign off on the final wording."
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "We are agree to these terms.",
+     "juste": "We agree to these terms.",
+     "pourquoi": "Agree est un verbe et ne prend pas be dans cette construction."
+    },
+    {
+     "faux": "We discussed about the penalty clause.",
+     "juste": "We discussed the penalty clause.",
+     "pourquoi": "Discuss prend un complément direct, sans about."
+    },
+    {
+     "faux": "They agreed to reduce their prices if we will sign today.",
+     "juste": "They agreed to reduce their prices if we sign today.",
+     "pourquoi": "Dans cette condition portant sur l'avenir, if est suivi du présent simple."
+    }
+   ],
+   "phrases": [
+    "v6-01",
+    "v6-02",
+    "v6-03",
+    "v6-04",
+    "v6-05",
+    "v6-06",
+    "v6-07",
+    "v6-08",
+    "v6-09",
+    "v6-10",
+    "v6-11",
+    "v6-12",
+    "v6-13",
+    "v6-14",
+    "v6-15"
+   ],
+   "niveau": "B2"
+  },
+  {
+   "id": "e1",
+   "categorie": "vocabulaire",
+   "niveau": "B2",
+   "situation": "Diplomatie professionnelle",
+   "titre": "Adoucir une demande, une critique ou un refus",
+   "objectif": "Je sais exprimer un désaccord, formuler une demande et refuser avec tact.",
+   "lecon": {
+    "point": "Atténuer le message sans perdre en clarté",
+    "explication": "Pour introduire une mauvaise nouvelle ou un refus, utilisez « I'm afraid » suivi d'une proposition. Pour suggérer une action sans l'imposer, employez « it might be worth » suivi d'un verbe en -ing. « Would it be possible to…? » et « I was wondering if you could… » permettent de formuler une demande avec tact. Ces expressions adoucissent le ton, mais votre message doit toujours préciser l'action ou la difficulté.",
+    "exemples": [
+     "I'm afraid the proposed date is no longer available.",
+     "It might be worth checking the access requirements.",
+     "I was wondering if you could review the revised scope."
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "It might be worth to check the figures.",
+     "juste": "It might be worth checking the figures.",
+     "pourquoi": "Après « worth », une action s'exprime avec un verbe en -ing."
+    },
+    {
+     "faux": "Would it be possible that you send the report?",
+     "juste": "Would it be possible for you to send the report?",
+     "pourquoi": "Pour demander à quelqu'un d'agir, utilisez « possible for someone to do something »."
+    },
+    {
+     "faux": "I was wondering if could you help.",
+     "juste": "I was wondering if you could help.",
+     "pourquoi": "Après « if », la question indirecte conserve l'ordre sujet puis auxiliaire."
+    }
+   ],
+   "phrases": [
+    "e1-01",
+    "e1-02",
+    "e1-03",
+    "e1-04",
+    "e1-05",
+    "e1-06",
+    "e1-07",
+    "e1-08",
+    "e1-09",
+    "e1-10",
+    "e1-11",
+    "e1-12",
+    "e1-13",
+    "e1-14",
+    "e1-15"
+   ]
+  },
+  {
+   "id": "e2",
+   "categorie": "vocabulaire",
+   "niveau": "B1",
+   "situation": "Échanges informels au travail",
+   "titre": "Créer et entretenir une relation professionnelle",
+   "objectif": "Je sais commencer, prolonger et terminer un échange informel avec un collègue ou un client.",
+   "lecon": {
+    "point": "Utiliser des formules courantes et relancer simplement",
+    "explication": "Pour prendre des nouvelles, utilisez une question courte comme « How are things? ». Rebondissez sur un sujet déjà évoqué avec « How did… go? », puis posez une question complémentaire si votre interlocuteur souhaite poursuivre. Pour parler d'une période qui va jusqu'au présent, « How has… been? » convient bien. Terminez l'échange avec une formule chaleureuse et, si nécessaire, une raison simple de partir.",
+    "exemples": [
+     "How are things in your team?",
+     "How did your workshop go yesterday?",
+     "It was good to catch up with you."
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "How do you do today?",
+     "juste": "How are you doing today?",
+     "pourquoi": "« How do you do? » est une formule de présentation très formelle, pas une question sur la forme de quelqu'un ; pour prendre des nouvelles, utilisez « How are you doing? »."
+    },
+    {
+     "faux": "How did your meeting went?",
+     "juste": "How did your meeting go?",
+     "pourquoi": "Après « did », le verbe reste à sa forme de base : « go »."
+    },
+    {
+     "faux": "I look forward to see you again.",
+     "juste": "I look forward to seeing you again.",
+     "pourquoi": "Dans « look forward to », « to » est une préposition : le verbe qui suit prend -ing."
+    }
+   ],
+   "phrases": [
+    "e2-01",
+    "e2-02",
+    "e2-03",
+    "e2-04",
+    "e2-05",
+    "e2-06",
+    "e2-07",
+    "e2-08",
+    "e2-09",
+    "e2-10",
+    "e2-11",
+    "e2-12",
+    "e2-13",
+    "e2-14",
+    "e2-15"
+   ]
+  },
+  {
+   "id": "e3",
+   "categorie": "vocabulaire",
+   "niveau": "B2",
+   "situation": "Présentation structurée",
+   "titre": "Guider son public dans une présentation",
+   "objectif": "Je sais annoncer un plan, relier les parties, illustrer une idée et résumer les points essentiels.",
+   "lecon": {
+    "point": "Rendre le fil de la présentation explicite",
+    "explication": "Annoncez le déroulement avec « I'll start by », suivi d'un verbe en -ing, puis indiquez les étapes suivantes. Utilisez « moving on to » pour changer de sujet et « as you can see » pour commenter un support visible. Introduisez un exemple avec « for example » ou une conséquence avec « this means that ». Terminez avec « to sum up » et les idées à retenir, sans ajouter un nouveau sujet.",
+    "exemples": [
+     "I'll start by outlining the main objectives.",
+     "Moving on to costs, we have two options.",
+     "To sum up, we need a decision today."
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "I'll start by explain the schedule.",
+     "juste": "I'll start by explaining the schedule.",
+     "pourquoi": "Après la préposition « by », le verbe prend la forme en -ing."
+    },
+    {
+     "faux": "As you can see it on this slide, costs have increased.",
+     "juste": "As you can see on this slide, costs have increased.",
+     "pourquoi": "La proposition qui suit exprime déjà ce que le public voit ; « it » est inutile ici."
+    },
+    {
+     "faux": "Let's move on the next topic.",
+     "juste": "Let's move on to the next topic.",
+     "pourquoi": "Pour passer au sujet suivant, l'expression complète est « move on to »."
+    }
+   ],
+   "phrases": [
+    "e3-01",
+    "e3-02",
+    "e3-03",
+    "e3-04",
+    "e3-05",
+    "e3-06",
+    "e3-07",
+    "e3-08",
+    "e3-09",
+    "e3-10",
+    "e3-11",
+    "e3-12",
+    "e3-13",
+    "e3-14",
+    "e3-15"
+   ]
+  },
+  {
+   "id": "e4",
+   "categorie": "vocabulaire",
+   "niveau": "B2",
+   "situation": "Correspondance professionnelle avancée",
+   "titre": "Relancer, recadrer et formaliser par mail",
+   "objectif": "Je sais rédiger un mail pour obtenir une réponse, clarifier les responsabilités et confirmer une décision.",
+   "lecon": {
+    "point": "Associer une intention claire à une formulation professionnelle",
+    "explication": "Pour relancer un sujet, utilisez « follow up on » en précisant le document ou la demande concernés. Pour rappeler une limite sans accuser, présentez le fait avec « falls outside the agreed scope » ou formulez l'action attendue avec « please ensure that ». Pour refuser, indiquez clairement ce que vous ne pouvez pas accepter et proposez une autre solution si elle existe. Pour faire remonter un problème ou consigner un accord, précisez le destinataire, la décision attendue ou les modalités convenues.",
+    "exemples": [
+     "I'm following up on the revised quotation.",
+     "This request falls outside the agreed scope.",
+     "This email confirms our agreement on the delivery date."
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "I'm following up to your request.",
+     "juste": "I'm following up on your request.",
+     "pourquoi": "Pour revenir sur une demande déjà évoquée, utilisez « follow up on »."
+    },
+    {
+     "faux": "Please find in attached the revised plan.",
+     "juste": "Please find attached the revised plan.",
+     "pourquoi": "La formule est « please find attached », sans « in »."
+    },
+    {
+     "faux": "Please confirm us your agreement.",
+     "juste": "Please confirm your agreement.",
+     "pourquoi": "« Confirm » prend directement la chose confirmée comme complément ; pour préciser le destinataire, ajoutez « to us » après ce complément."
+    }
+   ],
+   "phrases": [
+    "e4-01",
+    "e4-02",
+    "e4-03",
+    "e4-04",
+    "e4-05",
+    "e4-06",
+    "e4-07",
+    "e4-08",
+    "e4-09",
+    "e4-10",
+    "e4-11",
+    "e4-12",
+    "e4-13",
+    "e4-14",
+    "e4-15"
+   ]
+  },
+  {
+   "id": "r1",
+   "categorie": "vocabulaire",
+   "niveau": "B2",
+   "situation": "Réunions",
+   "titre": "Participer efficacement à une réunion",
+   "objectif": "Je sais interrompre poliment, exprimer un désaccord, recentrer la discussion, résumer et attribuer les actions.",
+   "lecon": {
+    "point": "Intervenir avec tact et faire avancer la discussion",
+    "explication": "Pour prendre la parole sans brusquer, utilisez une demande comme « Could I come in here? ». Pour exprimer un désaccord, reconnaissez d'abord le point de vue de l'autre, puis introduisez votre réserve avec « but ». Pour recentrer la discussion, proposez une action collective avec « Let's ». Terminez par une synthèse et attribuez chaque action à une personne ou à une équipe clairement désignée.",
+    "exemples": [
+     "Could I come in here with a quick question?",
+     "I see your point, but the deadline seems unrealistic.",
+     "Let's summarise the decisions before we assign the actions."
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "I am agree with your proposal.",
+     "juste": "I agree with your proposal.",
+     "pourquoi": "Agree est un verbe : il s'emploie directement avec le sujet, sans be."
+    },
+    {
+     "faux": "Let's discuss about the deployment schedule.",
+     "juste": "Let's discuss the deployment schedule.",
+     "pourquoi": "Discuss prend directement son complément, sans about."
+    },
+    {
+     "faux": "Who is responsible of this action?",
+     "juste": "Who is responsible for this action?",
+     "pourquoi": "L'expression correcte est responsible for."
+    }
+   ],
+   "phrases": [
+    "r1-01",
+    "r1-02",
+    "r1-03",
+    "r1-04",
+    "r1-05",
+    "r1-06",
+    "r1-07",
+    "r1-08",
+    "r1-09",
+    "r1-10",
+    "r1-11",
+    "r1-12",
+    "r1-13",
+    "r1-14",
+    "r1-15"
+   ]
+  },
+  {
+   "id": "r2",
+   "categorie": "vocabulaire",
+   "niveau": "B1",
+   "situation": "Appels et visioconférences",
+   "titre": "Communiquer clairement à distance",
+   "objectif": "Je sais signaler un problème technique, faire répéter, épeler, confirmer une information et terminer un appel.",
+   "lecon": {
+    "point": "Faire préciser une information et maintenir le contact",
+    "explication": "Utilisez « Can you…? » pour une demande simple et « Could you…? » pour une demande plus polie. Pour décrire un problème en cours, employez des expressions comme « You're breaking up » ou « My screen is frozen ». Pour épeler, annoncez les lettres une par une et utilisez « as in » pour donner un mot repère. Avant de terminer, reformulez les informations importantes afin de confirmer votre compréhension.",
+    "exemples": [
+     "Could you repeat the last part, please?",
+     "That's B as in Bravo, followed by T.",
+     "Let me confirm the date before we finish."
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "I don't listen you.",
+     "juste": "I can't hear you.",
+     "pourquoi": "Hear décrit le fait de percevoir un son ; listen to signifie écouter volontairement."
+    },
+    {
+     "faux": "Could you repeat me the address?",
+     "juste": "Could you repeat the address for me?",
+     "pourquoi": "La personne qui bénéficie de la répétition se place après for, pas directement après repeat."
+    },
+    {
+     "faux": "I will send you an invitation for the next reunion.",
+     "juste": "I will send you an invitation for the next meeting.",
+     "pourquoi": "Une réunion de travail se dit meeting ; reunion désigne des retrouvailles."
+    }
+   ],
+   "phrases": [
+    "r2-01",
+    "r2-02",
+    "r2-03",
+    "r2-04",
+    "r2-05",
+    "r2-06",
+    "r2-07",
+    "r2-08",
+    "r2-09",
+    "r2-10",
+    "r2-11",
+    "r2-12",
+    "r2-13",
+    "r2-14",
+    "r2-15"
+   ]
+  },
+  {
+   "id": "r3",
+   "categorie": "vocabulaire",
+   "niveau": "C1",
+   "situation": "Négocier et convaincre",
+   "titre": "Défendre une proposition et construire un compromis",
+   "objectif": "Je sais argumenter, faire une concession, proposer un compromis et poser des conditions précises.",
+   "lecon": {
+    "point": "Relier arguments, concessions et conditions",
+    "explication": "Présentez votre proposition en reliant son intérêt à un résultat concret pour votre interlocuteur. Introduisez une concession avec « although » ou « while », puis précisez la limite de votre accord. Pour négocier un échange, utilisez « in return for » ; pour poser une condition, utilisez « provided that ». Dans une condition portant sur l'avenir, le présent suit normalement « provided that », même si la proposition principale contient « will ». Distinguez une offre hypothétique avec « could » d'un engagement ferme avec « will ».",
+    "exemples": [
+     "Although the initial cost is higher, this option reduces maintenance costs.",
+     "We could extend the warranty in return for a longer contract.",
+     "We will reserve the team provided that you confirm the scope."
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "We suggest to extend the pilot.",
+     "juste": "We suggest extending the pilot.",
+     "pourquoi": "Suggest est suivi d'une forme en -ing ou d'une proposition, pas directement de to suivi d'un verbe."
+    },
+    {
+     "faux": "We can agree provided that you will confirm today.",
+     "juste": "We can agree provided that you confirm today.",
+     "pourquoi": "Pour cette condition future, on utilise le présent après provided that."
+    },
+    {
+     "faux": "Despite the price is higher, the proposal offers better value.",
+     "juste": "Although the price is higher, the proposal offers better value.",
+     "pourquoi": "Although introduit une proposition ; despite doit être suivi d'un nom ou d'une forme en -ing."
+    }
+   ],
+   "phrases": [
+    "r3-01",
+    "r3-02",
+    "r3-03",
+    "r3-04",
+    "r3-05",
+    "r3-06",
+    "r3-07",
+    "r3-08",
+    "r3-09",
+    "r3-10",
+    "r3-11",
+    "r3-12",
+    "r3-13",
+    "r3-14",
+    "r3-15"
+   ]
+  },
+  {
+   "id": "r4",
+   "categorie": "vocabulaire",
+   "niveau": "B2",
+   "situation": "Résolution de problèmes",
+   "titre": "Traiter un incident avec un client ou un sous-traitant",
+   "objectif": "Je sais décrire un problème, reconnaître la gêne occasionnée, proposer une solution et formuler un engagement précis.",
+   "lecon": {
+    "point": "Distinguer les faits, les pistes et les engagements",
+    "explication": "Décrivez d'abord les faits observés, sans présenter une cause supposée comme certaine. Pour reconnaître la gêne occasionnée sans attribuer la responsabilité, utilisez « I'm sorry for the inconvenience ». Présentez une solution possible avec « could » et une capacité disponible avec « can ». Réservez « will » aux engagements que vous pouvez tenir et indiquez une échéance précise avec « by ». Si la cause reste incertaine, dites-le clairement avec une expression comme « We haven't confirmed the cause yet ».",
+    "exemples": [
+     "The monitoring system has detected intermittent connection failures.",
+     "I'm sorry for the inconvenience this has caused.",
+     "We will send you a progress update by noon."
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "We have detected a problem since Monday.",
+     "juste": "We detected a problem on Monday.",
+     "pourquoi": "« Detect » décrit un événement ponctuel : il ne se combine pas avec « since ». Soit la date au prétérit : « We detected a problem on Monday », soit un état qui dure : « There has been a problem since Monday »."
+    },
+    {
+     "faux": "We apologise for cause this delay.",
+     "juste": "We apologise for causing this delay.",
+     "pourquoi": "Après la préposition for, le verbe prend la forme en -ing ; cette formulation reconnaît aussi la responsabilité du retard."
+    },
+    {
+     "faux": "We will explain you the next steps.",
+     "juste": "We will explain the next steps to you.",
+     "pourquoi": "Avec explain, le destinataire est introduit par to."
+    }
+   ],
+   "phrases": [
+    "r4-01",
+    "r4-02",
+    "r4-03",
+    "r4-04",
+    "r4-05",
+    "r4-06",
+    "r4-07",
+    "r4-08",
+    "r4-09",
+    "r4-10",
+    "r4-11",
+    "r4-12",
+    "r4-13",
+    "r4-14",
+    "r4-15"
+   ]
+  },
+  {
+   "id": "a1",
+   "categorie": "grammaire",
+   "niveau": "B2",
+   "situation": "Phrasal verbs du travail",
+   "titre": "Organiser, suivre et résoudre",
+   "objectif": "Je sais utiliser les phrasal verbs courants du travail et placer correctement leurs compléments.",
+   "lecon": {
+    "point": "Verbes à particule : sens et place du complément",
+    "explication": "Un phrasal verb associe un verbe à une ou plusieurs particules, avec un sens parfois différent du verbe seul. Avec un verbe séparable comme set up, un nom peut aller avant ou après la particule : set up the meeting ou set the meeting up. Un pronom se place obligatoirement entre les deux : set it up. Avec un verbe inséparable comme run into ou come up with, le complément reste après l'ensemble du verbe. Apprenez chaque expression avec son sens et sa construction.",
+    "exemples": [
+     "Please set up a meeting with the contractor.",
+     "We have a plan, but we need to carry it out.",
+     "The engineers came up with a practical solution."
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "Please set up it before lunch.",
+     "juste": "Please set it up before lunch.",
+     "pourquoi": "Avec set up, le pronom complément se place entre le verbe et la particule."
+    },
+    {
+     "faux": "We ran a problem into during testing.",
+     "juste": "We ran into a problem during testing.",
+     "pourquoi": "Run into est inséparable : le complément suit into."
+    },
+    {
+     "faux": "She came up a solution.",
+     "juste": "She came up with a solution.",
+     "pourquoi": "L'expression come up with conserve ses deux particules devant le complément."
+    }
+   ],
+   "phrases": [
+    "a1-01",
+    "a1-02",
+    "a1-03",
+    "a1-04",
+    "a1-05",
+    "a1-06",
+    "a1-07",
+    "a1-08",
+    "a1-09",
+    "a1-10",
+    "a1-11",
+    "a1-12",
+    "a1-13",
+    "a1-14",
+    "a1-15"
+   ]
+  },
+  {
+   "id": "a2",
+   "categorie": "vocabulaire",
+   "niveau": "C1",
+   "situation": "Expressions idiomatiques au bureau",
+   "titre": "Comprendre les expressions et choisir le bon registre",
+   "objectif": "Je sais comprendre et employer des expressions idiomatiques professionnelles en tenant compte du registre.",
+   "lecon": {
+    "point": "Sens figuré, construction et registre",
+    "explication": "Une expression idiomatique se comprend comme un ensemble : traduire chaque mot donne souvent un résultat trompeur. On the same page indique une compréhension commune, tandis que a ballpark figure désigne une estimation approximative. Ces deux expressions, comme touch base, conviennent surtout aux échanges professionnels courants et plutôt informels. Dans un document formel, préférez des formulations explicites comme share the same understanding, an approximate estimate ou discuss briefly. Le contexte précise le sens de certaines expressions : the bottom line peut désigner le résultat financier ou le point essentiel.",
+    "exemples": [
+     "Let's make sure we're on the same page.",
+     "Could you give us a ballpark figure?",
+     "The bottom line is that we need approval."
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "We are on the same sheet about the schedule.",
+     "juste": "We are on the same page about the schedule.",
+     "pourquoi": "L'expression consacrée utilise page, et non sheet."
+    },
+    {
+     "faux": "Could you give me an approximative figure?",
+     "juste": "Could you give me a ballpark figure?",
+     "pourquoi": "Approximative est un faux ami rare ; on dit approximate, ou a ballpark figure."
+    },
+    {
+     "faux": "Let's touch the base tomorrow.",
+     "juste": "Let's touch base tomorrow.",
+     "pourquoi": "Dans cette expression signifiant faire un point rapide, base s'emploie sans article."
+    }
+   ],
+   "phrases": [
+    "a2-01",
+    "a2-02",
+    "a2-03",
+    "a2-04",
+    "a2-05",
+    "a2-06",
+    "a2-07",
+    "a2-08",
+    "a2-09",
+    "a2-10",
+    "a2-11",
+    "a2-12",
+    "a2-13",
+    "a2-14",
+    "a2-15"
+   ]
+  },
+  {
+   "id": "a3",
+   "categorie": "grammaire",
+   "niveau": "C1",
+   "situation": "Structures avancées et mise en relief",
+   "titre": "Insister, poser une condition et exprimer un regret",
+   "objectif": "Je sais mettre une information en relief et exprimer des conditions ou des regrets avec des structures avancées.",
+   "lecon": {
+    "point": "Inversion, phrases clivées, conditionnels mixtes et souhaits",
+    "explication": "Après Not only ou Rarely en tête de proposition, placez l'auxiliaire avant le sujet : Rarely do we see this ; sans auxiliaire existant, ajoutez do, does ou did. Should you need… remplace If you should need… pour présenter une éventualité dans un registre formel. Les phrases clivées mettent un élément en relief : What we need is… ou It was the supplier that…. Un conditionnel mixte relie des moments différents : If we had tested it, it would work now ; If she knew the system, she would have spotted the fault yesterday. Après wish ou if only, le prétérit exprime un souhait contraire au présent, le past perfect un regret passé, et would un changement souhaité.",
+    "exemples": [
+     "Not only did we finish early, but we also reduced costs.",
+     "What we need is a clear decision.",
+     "If we had ordered earlier, the equipment would be here now."
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "Rarely we encounter such complex faults.",
+     "juste": "Rarely do we encounter such complex faults.",
+     "pourquoi": "Rarely placé en tête impose ici l'auxiliaire do avant le sujet."
+    },
+    {
+     "faux": "What we need it is a decision.",
+     "juste": "What we need is a decision.",
+     "pourquoi": "What we need constitue déjà le sujet de is ; it serait un sujet supplémentaire."
+    },
+    {
+     "faux": "I wish we have checked the drawings.",
+     "juste": "I wish we had checked the drawings.",
+     "pourquoi": "Le regret concernant une action passée se construit avec wish et le past perfect."
+    }
+   ],
+   "phrases": [
+    "a3-01",
+    "a3-02",
+    "a3-03",
+    "a3-04",
+    "a3-05",
+    "a3-06",
+    "a3-07",
+    "a3-08",
+    "a3-09",
+    "a3-10",
+    "a3-11",
+    "a3-12",
+    "a3-13",
+    "a3-14",
+    "a3-15"
+   ]
+  },
+  {
+   "id": "a4",
+   "categorie": "grammaire",
+   "niveau": "B2",
+   "situation": "Mots de liaison et logique",
+   "titre": "Relier les idées dans les échanges professionnels",
+   "objectif": "Je sais exprimer une opposition, une conséquence ou un ajout avec une construction et une ponctuation adaptées.",
+   "lecon": {
+    "point": "Choisir le connecteur et construire la suite",
+    "explication": "Although et whereas introduisent une proposition avec un sujet et un verbe : although it rained ; whereas compare deux situations en les opposant. Despite est suivi d'un nom, d'un pronom ou d'une forme en -ing : despite the rain, despite working late. However marque une opposition ; therefore et as a result présentent une conséquence ; in addition ajoute une information. En début de phrase, ces quatre expressions sont normalement suivies d'une virgule. Pour relier deux propositions autonomes avec however ou therefore dans une même phrase, placez un point-virgule avant le connecteur et une virgule après.",
+    "exemples": [
+     "Although the site is ready, we cannot start.",
+     "The site is ready. However, access is restricted.",
+     "Despite the delay, we met the deadline."
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "Despite it was raining, we inspected the site.",
+     "juste": "Although it was raining, we inspected the site.",
+     "pourquoi": "Une proposition avec sujet et verbe peut suivre although ; malgré la pluie se traduit par despite the rain."
+    },
+    {
+     "faux": "Although the site is ready, but we cannot start.",
+     "juste": "Although the site is ready, we cannot start.",
+     "pourquoi": "Although établit déjà l'opposition ; on n'ajoute pas but pour relier ces mêmes propositions."
+    },
+    {
+     "faux": "The permit expired, therefore we stopped work.",
+     "juste": "The permit expired; therefore, we stopped work.",
+     "pourquoi": "Une simple virgule ne suffit pas entre ces deux propositions autonomes ; utilisez un point ou un point-virgule."
+    }
+   ],
+   "phrases": [
+    "a4-01",
+    "a4-02",
+    "a4-03",
+    "a4-04",
+    "a4-05",
+    "a4-06",
+    "a4-07",
+    "a4-08",
+    "a4-09",
+    "a4-10",
+    "a4-11",
+    "a4-12",
+    "a4-13",
+    "a4-14",
+    "a4-15"
+   ]
+  },
+  {
+   "id": "k1",
+   "categorie": "grammaire",
+   "niveau": "C1",
+   "situation": "Concession et réserve",
+   "titre": "Nuancer une position et construire une argumentation",
+   "objectif": "Je sais reconnaître un argument, exprimer une réserve et défendre une position avec précision.",
+   "lecon": {
+    "point": "Concession, contraste, atténuation et restriction",
+    "explication": "While peut introduire une concession, alors que whereas souligne surtout un contraste entre deux faits. Admittedly reconnaît une limite avant une contrepartie ; granted that et much as introduisent une concession plus appuyée, much as exprimant souvent une attitude personnelle. It would appear that, to some extent et arguably atténuent une affirmation, mais ne remplacent pas les éléments qui la justifient. Pour limiter une conclusion, utilisez notamment only insofar as, provided that ou does not necessarily mean that, selon le lien logique recherché.",
+    "exemples": [
+     "While the proposal is credible, its assumptions require further scrutiny.",
+     "Admittedly, the trial was limited; nevertheless, the findings warrant further investigation.",
+     "The approach is defensible only insofar as the underlying assumptions remain valid."
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "Despite the supplier has improved, concerns remain.",
+     "juste": "Although the supplier has improved, concerns remain.",
+     "pourquoi": "Despite est suivi d'un nom ou d'une forme en -ing ; although introduit une proposition avec sujet et verbe."
+    },
+    {
+     "faux": "Much as we value the offer, but we cannot accept it.",
+     "juste": "Much as we value the offer, we cannot accept it.",
+     "pourquoi": "Much as introduit déjà la concession : ajouter but devant la principale crée une double articulation incorrecte."
+    },
+    {
+     "faux": "It would appear that the results are arguably certainly conclusive.",
+     "juste": "It would appear that the results are conclusive.",
+     "pourquoi": "L'accumulation d'arguably et de certainly rend le degré de certitude contradictoire ; choisissez une réserve cohérente."
+    }
+   ],
+   "phrases": [
+    "k1-01",
+    "k1-02",
+    "k1-03",
+    "k1-04",
+    "k1-05",
+    "k1-06",
+    "k1-07",
+    "k1-08",
+    "k1-09",
+    "k1-10",
+    "k1-11",
+    "k1-12",
+    "k1-13",
+    "k1-14",
+    "k1-15"
+   ]
+  },
+  {
+   "id": "k2",
+   "categorie": "vocabulaire",
+   "niveau": "C1",
+   "situation": "Rapport et synthèse",
+   "titre": "Rédiger une analyse précise et des recommandations étayées",
+   "objectif": "Je sais synthétiser des constats, présenter leurs implications et formuler des recommandations dans un rapport professionnel.",
+   "lecon": {
+    "point": "Nominalisation et formulations de rapport",
+    "explication": "La nominalisation transforme une action en nom, comme implement en implementation, pour mettre l'accent sur un processus ou un résultat. Les prépositions dépendent du nom : the implementation of a procedure, a reduction in costs et compliance with requirements. Pour recommander une action, utilisez we would recommend that suivi du sujet et de la base verbale, ou it is advisable to suivi de l'infinitif. Gardez un acteur explicite lorsque son identité compte : trop de nominalisations peuvent masquer les responsabilités.",
+    "exemples": [
+     "The implementation of revised controls requires additional resources.",
+     "The review identified a reduction in operating expenditure.",
+     "We would recommend that the steering committee approve a limited trial."
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "The report highlights a reduction on operating costs.",
+     "juste": "The report highlights a reduction in operating costs.",
+     "pourquoi": "Pour désigner la grandeur qui diminue, reduction in est la formulation usuelle (reduction of est possible) ; reduction on ne convient pas."
+    },
+    {
+     "faux": "We would recommend the committee to approve the proposal.",
+     "juste": "We would recommend that the committee approve the proposal.",
+     "pourquoi": "À l'écrit formel, recommend that + sujet + base verbale est la tournure de référence ; recommend someone to do est admis par certains dictionnaires britanniques mais sonne moins soutenu."
+    },
+    {
+     "faux": "It is advisable reviewing the assumptions.",
+     "juste": "It is advisable to review the assumptions.",
+     "pourquoi": "Dans cette construction impersonnelle, advisable est suivi de to et de la base verbale."
+    }
+   ],
+   "phrases": [
+    "k2-01",
+    "k2-02",
+    "k2-03",
+    "k2-04",
+    "k2-05",
+    "k2-06",
+    "k2-07",
+    "k2-08",
+    "k2-09",
+    "k2-10",
+    "k2-11",
+    "k2-12",
+    "k2-13",
+    "k2-14",
+    "k2-15"
+   ]
+  },
+  {
+   "id": "k3",
+   "categorie": "vocabulaire",
+   "niveau": "C1",
+   "situation": "Feedback et désaccord",
+   "titre": "Exprimer un désaccord ferme sans détériorer la relation",
+   "objectif": "Je sais formuler un retour difficile, reconnaître un point valable et maintenir une limite avec tact.",
+   "lecon": {
+    "point": "Reconnaissance, constat précis et demande concrète",
+    "explication": "Pour un retour difficile, distinguez l'intention de la personne, le comportement observé et ses conséquences. Des formulations comme I take your point ou I appreciate the rationale reconnaissent un argument sans annoncer un accord. I remain concerned et I would be reluctant to permettent ensuite de maintenir une réserve avec tact. Terminez par une demande précise ; une formulation polie peut rester ferme et ne doit pas rendre la suite attendue ambiguë.",
+    "exemples": [
+     "I appreciate the effort, but the analysis needs a clearer recommendation.",
+     "I take your point; my concern is the impact on delivery.",
+     "Could we agree on a clearer escalation process before proceeding?"
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "I am agree with your concern.",
+     "juste": "I share your concern.",
+     "pourquoi": "Agree est un verbe et ne se construit pas avec am ; share your concern est une formulation naturelle pour reconnaître une inquiétude."
+    },
+    {
+     "faux": "I would appreciate that you clarify ownership.",
+     "juste": "I would appreciate it if you could clarify ownership.",
+     "pourquoi": "Pour une demande polie, utilisez appreciate it if suivi d'une proposition, plutôt que le calque appreciate that you."
+    },
+    {
+     "faux": "We need to discuss about your approach.",
+     "juste": "We need to discuss your approach.",
+     "pourquoi": "Discuss prend directement son complément ; about s'emploie avec talk, mais pas dans cette construction avec discuss."
+    }
+   ],
+   "phrases": [
+    "k3-01",
+    "k3-02",
+    "k3-03",
+    "k3-04",
+    "k3-05",
+    "k3-06",
+    "k3-07",
+    "k3-08",
+    "k3-09",
+    "k3-10",
+    "k3-11",
+    "k3-12",
+    "k3-13",
+    "k3-14",
+    "k3-15"
+   ]
+  },
+  {
+   "id": "k4",
+   "categorie": "vocabulaire",
+   "niveau": "C1",
+   "situation": "Conviction et mobilisation",
+   "titre": "Donner du sens et obtenir un engagement concret",
+   "objectif": "Je sais présenter des enjeux, défendre une orientation et mobiliser une équipe sans promettre excessivement.",
+   "lecon": {
+    "point": "Persuasion mesurée et appel à l'action",
+    "explication": "Une formulation persuasive relie une action concrète à un bénéfice crédible pour l'équipe, le projet ou le client. Des expressions comme put us in a stronger position et give us a clearer basis présentent un avantage sans garantir le résultat. Pour mobiliser, employez notamment commit to suivi d'un nom ou d'une forme en -ing, take ownership of et build on. Rendez l'appel à l'action observable : précisez ce qui doit être fait, par qui et pour quelle échéance lorsque ces éléments sont connus.",
+    "exemples": [
+     "A shared baseline will give us a clearer basis for decisions.",
+     "We need each workstream to take ownership of its dependencies.",
+     "Let us build on the pilot findings and agree on the next steps."
+    ]
+   },
+   "erreurs": [
+    {
+     "faux": "We are committed to deliver a reliable service.",
+     "juste": "We are committed to delivering a reliable service.",
+     "pourquoi": "Dans be committed to, to est une préposition : le verbe qui suit prend la forme en -ing. Commit to + base verbale se rencontre souvent en anglais d'entreprise, mais la norme (et le TOEIC) attend la forme en -ing."
+    },
+    {
+     "faux": "This will allow to reduce rework.",
+     "juste": "This will allow us to reduce rework.",
+     "pourquoi": "À la voix active, allow suivi d'un infinitif demande un complément qui désigne qui peut agir."
+    },
+    {
+     "faux": "Let us focus on the way how we can improve.",
+     "juste": "Let us focus on how we can improve.",
+     "pourquoi": "How introduit déjà la manière ; ajouter the way devant how crée une construction redondante non standard."
+    }
+   ],
+   "phrases": [
+    "k4-01",
+    "k4-02",
+    "k4-03",
+    "k4-04",
+    "k4-05",
+    "k4-06",
+    "k4-07",
+    "k4-08",
+    "k4-09",
+    "k4-10",
+    "k4-11",
+    "k4-12",
+    "k4-13",
+    "k4-14",
+    "k4-15"
+   ]
+  }
+ ]
+}

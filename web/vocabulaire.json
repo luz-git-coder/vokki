@@ -1,0 +1,4216 @@
+{
+ "mots": [
+  {
+   "id": "w001",
+   "theme": "Réunions",
+   "en": "to chair a meeting",
+   "fr": "présider une réunion",
+   "exemple": "She agreed to chair a meeting about deployment risks.",
+   "exemple_fr": "Elle a accepté de présider une réunion sur les risques du déploiement."
+  },
+  {
+   "id": "w002",
+   "theme": "Réunions",
+   "en": "the meeting agenda",
+   "fr": "l’ordre du jour",
+   "exemple": "Please share the meeting agenda before our weekly call.",
+   "exemple_fr": "Merci de partager l’ordre du jour avant notre appel hebdomadaire."
+  },
+  {
+   "id": "w003",
+   "theme": "Réunions",
+   "en": "action items",
+   "fr": "les actions à réaliser",
+   "exemple": "We reviewed all action items before closing the session.",
+   "exemple_fr": "Nous avons passé en revue toutes les actions à réaliser avant de terminer la séance."
+  },
+  {
+   "id": "w004",
+   "theme": "Réunions",
+   "en": "the minutes",
+   "fr": "le compte rendu de réunion",
+   "exemple": "Please send the minutes to everyone who attended yesterday.",
+   "exemple_fr": "Merci d’envoyer le compte rendu à toutes les personnes présentes hier.",
+   "piege": "Dans ce contexte, « minutes » signifie compte rendu, pas durée."
+  },
+  {
+   "id": "w005",
+   "theme": "Réunions",
+   "en": "to take the floor",
+   "fr": "prendre la parole",
+   "exemple": "I would like to take the floor after your presentation.",
+   "exemple_fr": "J’aimerais prendre la parole après votre présentation."
+  },
+  {
+   "id": "w006",
+   "theme": "Réunions",
+   "en": "a follow-up meeting",
+   "fr": "une réunion de suivi",
+   "exemple": "We scheduled a follow-up meeting to review the proposed changes.",
+   "exemple_fr": "Nous avons prévu une réunion de suivi pour examiner les modifications proposées."
+  },
+  {
+   "id": "w007",
+   "theme": "Réunions",
+   "en": "to reach a consensus",
+   "fr": "parvenir à un consensus",
+   "exemple": "We need to reach a consensus before approving this proposal.",
+   "exemple_fr": "Nous devons parvenir à un consensus avant d’approuver cette proposition."
+  },
+  {
+   "id": "w008",
+   "theme": "Réunions",
+   "en": "a time slot",
+   "fr": "un créneau horaire",
+   "exemple": "Please suggest a time slot that suits both teams.",
+   "exemple_fr": "Merci de proposer un créneau horaire qui convienne aux deux équipes."
+  },
+  {
+   "id": "w009",
+   "theme": "Réunions",
+   "en": "to postpone the meeting",
+   "fr": "reporter la réunion",
+   "exemple": "We had to postpone the meeting because several participants were unavailable.",
+   "exemple_fr": "Nous avons dû reporter la réunion car plusieurs participants étaient indisponibles."
+  },
+  {
+   "id": "w010",
+   "theme": "Réunions",
+   "en": "to bring the meeting forward",
+   "fr": "avancer la réunion",
+   "exemple": "Can we agree to bring the meeting forward by one hour?",
+   "exemple_fr": "Pouvons-nous convenir d’avancer la réunion d’une heure ?",
+   "piege": "« Bring forward » signifie avancer dans le temps, et non reporter à plus tard."
+  },
+  {
+   "id": "w011",
+   "theme": "Réunions",
+   "en": "a steering committee",
+   "fr": "un comité de pilotage",
+   "exemple": "We need a steering committee to approve major project changes.",
+   "exemple_fr": "Nous avons besoin d’un comité de pilotage pour approuver les changements majeurs du projet."
+  },
+  {
+   "id": "w012",
+   "theme": "Réunions",
+   "en": "a status update",
+   "fr": "un point d’avancement",
+   "exemple": "Each team leader will give a status update tomorrow.",
+   "exemple_fr": "Chaque responsable d’équipe fera un point d’avancement demain."
+  },
+  {
+   "id": "w013",
+   "theme": "Réunions",
+   "en": "to stick to the agenda",
+   "fr": "s’en tenir à l’ordre du jour",
+   "exemple": "We need to stick to the agenda and finish on time.",
+   "exemple_fr": "Nous devons nous en tenir à l’ordre du jour et terminer à l’heure."
+  },
+  {
+   "id": "w014",
+   "theme": "Réunions",
+   "en": "to raise a concern",
+   "fr": "exprimer une préoccupation",
+   "exemple": "I would like to raise a concern about site access.",
+   "exemple_fr": "J’aimerais exprimer une préoccupation concernant l’accès au site."
+  },
+  {
+   "id": "w015",
+   "theme": "Réunions",
+   "en": "to clarify a point",
+   "fr": "clarifier un point",
+   "exemple": "Could you pause to clarify a point about the schedule?",
+   "exemple_fr": "Pourriez-vous vous arrêter pour clarifier un point concernant le planning ?"
+  },
+  {
+   "id": "w016",
+   "theme": "Réunions",
+   "en": "a round-table discussion",
+   "fr": "une discussion en table ronde",
+   "exemple": "We organised a round-table discussion to compare regional deployment challenges.",
+   "exemple_fr": "Nous avons organisé une discussion en table ronde pour comparer les difficultés de déploiement régionales."
+  },
+  {
+   "id": "w017",
+   "theme": "Réunions",
+   "en": "a decision log",
+   "fr": "un registre des décisions",
+   "exemple": "We maintain a decision log to record all approved changes.",
+   "exemple_fr": "Nous tenons un registre des décisions pour consigner tous les changements approuvés."
+  },
+  {
+   "id": "w018",
+   "theme": "Réunions",
+   "en": "to summarise the discussion",
+   "fr": "résumer les échanges",
+   "exemple": "Please take two minutes to summarise the discussion for everyone.",
+   "exemple_fr": "Merci de prendre deux minutes pour résumer les échanges à tous."
+  },
+  {
+   "id": "w019",
+   "theme": "Réunions",
+   "en": "a breakout session",
+   "fr": "une séance en sous-groupe",
+   "exemple": "Each department joined a breakout session to discuss practical solutions.",
+   "exemple_fr": "Chaque service a participé à une séance en sous-groupe pour discuter de solutions pratiques."
+  },
+  {
+   "id": "w020",
+   "theme": "Réunions",
+   "en": "to invite feedback",
+   "fr": "solliciter des retours",
+   "exemple": "We plan to invite feedback after presenting the revised schedule.",
+   "exemple_fr": "Nous prévoyons de solliciter des retours après avoir présenté le planning révisé."
+  },
+  {
+   "id": "w021",
+   "theme": "Réunions",
+   "en": "a show of hands",
+   "fr": "un vote à main levée",
+   "exemple": "The chair requested a show of hands before recording the decision.",
+   "exemple_fr": "La personne présidant la réunion a demandé un vote à main levée avant de consigner la décision."
+  },
+  {
+   "id": "w022",
+   "theme": "Réunions",
+   "en": "to adjourn the meeting",
+   "fr": "lever la séance",
+   "exemple": "We agreed to adjourn the meeting after approving all actions.",
+   "exemple_fr": "Nous avons convenu de lever la séance après avoir approuvé toutes les actions."
+  },
+  {
+   "id": "w023",
+   "theme": "Réunions",
+   "en": "a standing item",
+   "fr": "un point récurrent à l’ordre du jour",
+   "exemple": "Safety remains a standing item on our weekly team agenda.",
+   "exemple_fr": "La sécurité reste un point récurrent à l’ordre du jour de notre réunion hebdomadaire."
+  },
+  {
+   "id": "w024",
+   "theme": "Réunions",
+   "en": "to circulate the agenda",
+   "fr": "diffuser l’ordre du jour",
+   "exemple": "Please remember to circulate the agenda before Friday afternoon.",
+   "exemple_fr": "Merci de penser à diffuser l’ordre du jour avant vendredi après-midi."
+  },
+  {
+   "id": "w025",
+   "theme": "Réunions",
+   "en": "a scheduling conflict",
+   "fr": "un conflit d’agenda",
+   "exemple": "I cannot attend because I have a scheduling conflict.",
+   "exemple_fr": "Je ne peux pas participer car j’ai un conflit d’agenda."
+  },
+  {
+   "id": "w026",
+   "theme": "Réunions",
+   "en": "to keep the discussion focused",
+   "fr": "maintenir les échanges centrés sur le sujet",
+   "exemple": "The facilitator tried to keep the discussion focused on delivery risks.",
+   "exemple_fr": "L’animateur a essayé de maintenir les échanges centrés sur les risques de livraison."
+  },
+  {
+   "id": "w027",
+   "theme": "Réunions",
+   "en": "a pre-read",
+   "fr": "un document à lire avant la réunion",
+   "exemple": "Please send a pre-read so participants can prepare their questions.",
+   "exemple_fr": "Merci d’envoyer un document préparatoire pour que les participants puissent préparer leurs questions."
+  },
+  {
+   "id": "w028",
+   "theme": "Réunions",
+   "en": "to second a proposal",
+   "fr": "appuyer formellement une proposition",
+   "exemple": "Another committee member needs to second a proposal before voting.",
+   "exemple_fr": "Un autre membre du comité doit appuyer formellement une proposition avant le vote."
+  },
+  {
+   "id": "w029",
+   "theme": "Réunions",
+   "en": "the next steps",
+   "fr": "les prochaines étapes",
+   "exemple": "Before we finish, let us agree on the next steps.",
+   "exemple_fr": "Avant de terminer, mettons-nous d’accord sur les prochaines étapes."
+  },
+  {
+   "id": "w030",
+   "theme": "Réunions",
+   "en": "to record a decision",
+   "fr": "consigner une décision",
+   "exemple": "Please use the shared document to record a decision immediately.",
+   "exemple_fr": "Merci d’utiliser le document partagé pour consigner immédiatement une décision."
+  },
+  {
+   "id": "w031",
+   "theme": "Gestion de projet",
+   "en": "the project scope",
+   "fr": "le périmètre du projet",
+   "exemple": "We must define the project scope before estimating delivery costs.",
+   "exemple_fr": "Nous devons définir le périmètre du projet avant d’estimer les coûts de réalisation."
+  },
+  {
+   "id": "w032",
+   "theme": "Gestion de projet",
+   "en": "a deliverable",
+   "fr": "un livrable",
+   "exemple": "Each work package must produce a deliverable the customer can review.",
+   "exemple_fr": "Chaque lot de travaux doit produire un livrable que le client peut examiner."
+  },
+  {
+   "id": "w033",
+   "theme": "Gestion de projet",
+   "en": "a milestone",
+   "fr": "un jalon",
+   "exemple": "We reached a milestone when the first site became operational.",
+   "exemple_fr": "Nous avons franchi un jalon lorsque le premier site est devenu opérationnel."
+  },
+  {
+   "id": "w034",
+   "theme": "Gestion de projet",
+   "en": "the critical path",
+   "fr": "le chemin critique",
+   "exemple": "Any delay on the critical path could postpone final delivery.",
+   "exemple_fr": "Tout retard sur le chemin critique pourrait repousser la livraison finale."
+  },
+  {
+   "id": "w035",
+   "theme": "Gestion de projet",
+   "en": "a dependency",
+   "fr": "une dépendance entre tâches",
+   "exemple": "There is a dependency between equipment delivery and site installation.",
+   "exemple_fr": "Il existe une dépendance entre la livraison du matériel et l’installation sur site."
+  },
+  {
+   "id": "w036",
+   "theme": "Gestion de projet",
+   "en": "a work breakdown structure",
+   "fr": "une structure de découpage du projet",
+   "exemple": "We created a work breakdown structure to organise the deployment activities.",
+   "exemple_fr": "Nous avons créé une structure de découpage du projet pour organiser les activités de déploiement."
+  },
+  {
+   "id": "w037",
+   "theme": "Gestion de projet",
+   "en": "a baseline",
+   "fr": "une référence approuvée du projet",
+   "exemple": "The approved schedule provides a baseline for measuring future delays.",
+   "exemple_fr": "Le planning approuvé fournit une référence pour mesurer les retards futurs."
+  },
+  {
+   "id": "w038",
+   "theme": "Gestion de projet",
+   "en": "scope creep",
+   "fr": "la dérive du périmètre",
+   "exemple": "Unapproved customer requests can cause scope creep during network deployment.",
+   "exemple_fr": "Des demandes client non approuvées peuvent entraîner une dérive du périmètre pendant le déploiement réseau."
+  },
+  {
+   "id": "w039",
+   "theme": "Gestion de projet",
+   "en": "a risk register",
+   "fr": "un registre des risques",
+   "exemple": "We update a risk register after every project review.",
+   "exemple_fr": "Nous mettons à jour un registre des risques après chaque revue de projet."
+  },
+  {
+   "id": "w040",
+   "theme": "Gestion de projet",
+   "en": "a mitigation plan",
+   "fr": "un plan de réduction des risques",
+   "exemple": "We prepared a mitigation plan for potential equipment delivery delays.",
+   "exemple_fr": "Nous avons préparé un plan de réduction des risques pour les éventuels retards de livraison du matériel."
+  },
+  {
+   "id": "w041",
+   "theme": "Gestion de projet",
+   "en": "a contingency plan",
+   "fr": "un plan de secours",
+   "exemple": "We need a contingency plan in case the supplier withdraws.",
+   "exemple_fr": "Nous avons besoin d’un plan de secours au cas où le fournisseur se retirerait."
+  },
+  {
+   "id": "w042",
+   "theme": "Gestion de projet",
+   "en": "a stakeholder",
+   "fr": "une partie prenante",
+   "exemple": "Each department nominated a stakeholder to review the proposed changes.",
+   "exemple_fr": "Chaque service a désigné une partie prenante pour examiner les modifications proposées."
+  },
+  {
+   "id": "w043",
+   "theme": "Gestion de projet",
+   "en": "a change request",
+   "fr": "une demande de changement",
+   "exemple": "Please submit a change request before modifying the approved design.",
+   "exemple_fr": "Merci de soumettre une demande de changement avant de modifier la conception approuvée."
+  },
+  {
+   "id": "w044",
+   "theme": "Gestion de projet",
+   "en": "to track progress",
+   "fr": "suivre l’avancement",
+   "exemple": "We use a shared dashboard to track progress across regions.",
+   "exemple_fr": "Nous utilisons un tableau de bord partagé pour suivre l’avancement dans les régions."
+  },
+  {
+   "id": "w045",
+   "theme": "Gestion de projet",
+   "en": "to meet a deadline",
+   "fr": "respecter une échéance",
+   "exemple": "The team worked together to meet a deadline for site acceptance.",
+   "exemple_fr": "L’équipe a travaillé ensemble pour respecter une échéance de réception du site."
+  },
+  {
+   "id": "w046",
+   "theme": "Gestion de projet",
+   "en": "to fall behind schedule",
+   "fr": "prendre du retard sur le planning",
+   "exemple": "We may start to fall behind schedule without additional technicians.",
+   "exemple_fr": "Nous pourrions commencer à prendre du retard sur le planning sans techniciens supplémentaires."
+  },
+  {
+   "id": "w047",
+   "theme": "Gestion de projet",
+   "en": "to stay on track",
+   "fr": "rester en bonne voie",
+   "exemple": "We need clear priorities to stay on track this month.",
+   "exemple_fr": "Nous avons besoin de priorités claires pour rester en bonne voie ce mois-ci."
+  },
+  {
+   "id": "w048",
+   "theme": "Gestion de projet",
+   "en": "a project handover",
+   "fr": "un transfert de responsabilité du projet",
+   "exemple": "We arranged a project handover before the support team took responsibility.",
+   "exemple_fr": "Nous avons organisé un transfert du projet avant sa prise en charge par l’équipe support."
+  },
+  {
+   "id": "w049",
+   "theme": "Gestion de projet",
+   "en": "lessons learned",
+   "fr": "les enseignements tirés",
+   "exemple": "We documented lessons learned after completing the first deployment phase.",
+   "exemple_fr": "Nous avons consigné les enseignements tirés après avoir terminé la première phase de déploiement."
+  },
+  {
+   "id": "w050",
+   "theme": "Gestion de projet",
+   "en": "a resource plan",
+   "fr": "un plan de ressources",
+   "exemple": "We need a resource plan covering every installation team.",
+   "exemple_fr": "Nous avons besoin d’un plan de ressources couvrant chaque équipe d’installation."
+  },
+  {
+   "id": "w051",
+   "theme": "Gestion de projet",
+   "en": "a bottleneck",
+   "fr": "un goulot d’étranglement",
+   "exemple": "Limited testing capacity has become a bottleneck for the entire project.",
+   "exemple_fr": "La capacité de test limitée est devenue un goulot d’étranglement pour tout le projet."
+  },
+  {
+   "id": "w052",
+   "theme": "Gestion de projet",
+   "en": "a workstream",
+   "fr": "un volet du projet",
+   "exemple": "Each manager leads a workstream with clear objectives and deadlines.",
+   "exemple_fr": "Chaque responsable pilote un volet du projet avec des objectifs et des échéances clairs."
+  },
+  {
+   "id": "w053",
+   "theme": "Gestion de projet",
+   "en": "a rollout plan",
+   "fr": "un plan de déploiement",
+   "exemple": "We developed a rollout plan covering rural and urban sites.",
+   "exemple_fr": "Nous avons élaboré un plan de déploiement couvrant les sites ruraux et urbains."
+  },
+  {
+   "id": "w054",
+   "theme": "Gestion de projet",
+   "en": "acceptance criteria",
+   "fr": "les critères de réception",
+   "exemple": "The customer approved our acceptance criteria before testing began.",
+   "exemple_fr": "Le client a approuvé nos critères de réception avant le début des tests."
+  },
+  {
+   "id": "w055",
+   "theme": "Gestion de projet",
+   "en": "a feasibility study",
+   "fr": "une étude de faisabilité",
+   "exemple": "We commissioned a feasibility study before selecting the final route.",
+   "exemple_fr": "Nous avons commandé une étude de faisabilité avant de choisir le tracé définitif."
+  },
+  {
+   "id": "w056",
+   "theme": "Gestion de projet",
+   "en": "an issue log",
+   "fr": "un registre des problèmes",
+   "exemple": "We maintain an issue log to track unresolved installation problems.",
+   "exemple_fr": "Nous tenons un registre des problèmes pour suivre les difficultés d’installation non résolues."
+  },
+  {
+   "id": "w057",
+   "theme": "Gestion de projet",
+   "en": "a project charter",
+   "fr": "une charte de projet",
+   "exemple": "The sponsor approved a project charter defining objectives and responsibilities.",
+   "exemple_fr": "Le commanditaire a approuvé une charte de projet définissant les objectifs et les responsabilités."
+  },
+  {
+   "id": "w058",
+   "theme": "Gestion de projet",
+   "en": "a stage gate",
+   "fr": "un point de validation entre phases",
+   "exemple": "The project must pass a stage gate before installation begins.",
+   "exemple_fr": "Le projet doit franchir un point de validation avant le début de l’installation."
+  },
+  {
+   "id": "w059",
+   "theme": "Gestion de projet",
+   "en": "a responsibility matrix",
+   "fr": "une matrice des responsabilités",
+   "exemple": "We shared a responsibility matrix to clarify ownership across teams.",
+   "exemple_fr": "Nous avons partagé une matrice des responsabilités pour clarifier les rôles entre équipes."
+  },
+  {
+   "id": "w060",
+   "theme": "Gestion de projet",
+   "en": "a recovery plan",
+   "fr": "un plan de rattrapage",
+   "exemple": "The contractor submitted a recovery plan after missing two milestones.",
+   "exemple_fr": "Le prestataire a présenté un plan de rattrapage après avoir manqué deux jalons."
+  },
+  {
+   "id": "w061",
+   "theme": "Budget et finances",
+   "en": "a cost estimate",
+   "fr": "une estimation des coûts",
+   "exemple": "Please prepare a cost estimate before we approve the work.",
+   "exemple_fr": "Merci de préparer une estimation des coûts avant que nous approuvions les travaux."
+  },
+  {
+   "id": "w062",
+   "theme": "Budget et finances",
+   "en": "a budget overrun",
+   "fr": "un dépassement de budget",
+   "exemple": "Additional civil works caused a budget overrun during the deployment.",
+   "exemple_fr": "Des travaux de génie civil supplémentaires ont provoqué un dépassement de budget pendant le déploiement."
+  },
+  {
+   "id": "w063",
+   "theme": "Budget et finances",
+   "en": "a cost breakdown",
+   "fr": "une ventilation des coûts",
+   "exemple": "The finance team requested a cost breakdown for each site.",
+   "exemple_fr": "L’équipe financière a demandé une ventilation des coûts pour chaque site."
+  },
+  {
+   "id": "w064",
+   "theme": "Budget et finances",
+   "en": "cash flow",
+   "fr": "les flux de trésorerie",
+   "exemple": "Late customer payments can affect cash flow during large deployments.",
+   "exemple_fr": "Les paiements tardifs des clients peuvent affecter les flux de trésorerie pendant les grands déploiements."
+  },
+  {
+   "id": "w065",
+   "theme": "Budget et finances",
+   "en": "a profit margin",
+   "fr": "une marge bénéficiaire",
+   "exemple": "We need a profit margin that covers unexpected delivery costs.",
+   "exemple_fr": "Nous avons besoin d’une marge bénéficiaire couvrant les coûts de réalisation imprévus."
+  },
+  {
+   "id": "w066",
+   "theme": "Budget et finances",
+   "en": "a financial forecast",
+   "fr": "une prévision financière",
+   "exemple": "We update a financial forecast after reviewing actual project spending.",
+   "exemple_fr": "Nous mettons à jour une prévision financière après examen des dépenses réelles du projet."
+  },
+  {
+   "id": "w067",
+   "theme": "Budget et finances",
+   "en": "actual costs",
+   "fr": "les coûts réels",
+   "exemple": "Please compare actual costs with the approved budget each month.",
+   "exemple_fr": "Merci de comparer chaque mois les coûts réels au budget approuvé.",
+   "piege": "« Actual » signifie réel, et non actuel."
+  },
+  {
+   "id": "w068",
+   "theme": "Budget et finances",
+   "en": "committed costs",
+   "fr": "les coûts engagés",
+   "exemple": "Our committed costs include equipment ordered but not yet delivered.",
+   "exemple_fr": "Nos coûts engagés comprennent le matériel commandé mais pas encore livré."
+  },
+  {
+   "id": "w069",
+   "theme": "Budget et finances",
+   "en": "capital expenditure",
+   "fr": "les dépenses d’investissement",
+   "exemple": "The new network equipment will increase capital expenditure this year.",
+   "exemple_fr": "Le nouveau matériel réseau augmentera les dépenses d’investissement cette année."
+  },
+  {
+   "id": "w070",
+   "theme": "Budget et finances",
+   "en": "operating expenditure",
+   "fr": "les dépenses d’exploitation",
+   "exemple": "Regular maintenance and electricity bills are included in operating expenditure.",
+   "exemple_fr": "La maintenance régulière et les factures d’électricité sont incluses dans les dépenses d’exploitation."
+  },
+  {
+   "id": "w071",
+   "theme": "Budget et finances",
+   "en": "a purchase order",
+   "fr": "un bon de commande",
+   "exemple": "The supplier requires a purchase order before shipping any equipment.",
+   "exemple_fr": "Le fournisseur exige un bon de commande avant d’expédier du matériel."
+  },
+  {
+   "id": "w072",
+   "theme": "Budget et finances",
+   "en": "an outstanding invoice",
+   "fr": "une facture restant à payer",
+   "exemple": "Please contact finance about an outstanding invoice from our contractor.",
+   "exemple_fr": "Merci de contacter la comptabilité au sujet d’une facture de notre prestataire restant à payer.",
+   "piege": "Une facture « outstanding » reste à payer, mais n’est pas nécessairement en retard."
+  },
+  {
+   "id": "w073",
+   "theme": "Budget et finances",
+   "en": "payment terms",
+   "fr": "les conditions de paiement",
+   "exemple": "We agreed payment terms before signing the equipment supply contract.",
+   "exemple_fr": "Nous avons convenu des conditions de paiement avant de signer le contrat de fourniture du matériel."
+  },
+  {
+   "id": "w074",
+   "theme": "Budget et finances",
+   "en": "a down payment",
+   "fr": "un acompte",
+   "exemple": "The supplier requested a down payment before starting production.",
+   "exemple_fr": "Le fournisseur a demandé un acompte avant de commencer la production."
+  },
+  {
+   "id": "w075",
+   "theme": "Budget et finances",
+   "en": "a credit note",
+   "fr": "un avoir",
+   "exemple": "The supplier issued a credit note for the damaged equipment.",
+   "exemple_fr": "Le fournisseur a émis un avoir pour le matériel endommagé."
+  },
+  {
+   "id": "w076",
+   "theme": "Budget et finances",
+   "en": "a budget allocation",
+   "fr": "une enveloppe budgétaire attribuée",
+   "exemple": "Each region received a budget allocation for urgent network repairs.",
+   "exemple_fr": "Chaque région a reçu une enveloppe budgétaire pour les réparations réseau urgentes."
+  },
+  {
+   "id": "w077",
+   "theme": "Budget et finances",
+   "en": "a contingency reserve",
+   "fr": "une réserve pour aléas",
+   "exemple": "We included a contingency reserve to cover identified project risks.",
+   "exemple_fr": "Nous avons inclus une réserve pour aléas afin de couvrir les risques identifiés du projet."
+  },
+  {
+   "id": "w078",
+   "theme": "Budget et finances",
+   "en": "a budget variance",
+   "fr": "un écart budgétaire",
+   "exemple": "The monthly report shows a budget variance for installation labour.",
+   "exemple_fr": "Le rapport mensuel présente un écart budgétaire sur la main-d’œuvre d’installation."
+  },
+  {
+   "id": "w079",
+   "theme": "Budget et finances",
+   "en": "to break even",
+   "fr": "atteindre le seuil de rentabilité",
+   "exemple": "We expect this service to break even within two years.",
+   "exemple_fr": "Nous prévoyons que ce service atteindra son seuil de rentabilité dans les deux ans."
+  },
+  {
+   "id": "w080",
+   "theme": "Budget et finances",
+   "en": "a return on investment",
+   "fr": "un retour sur investissement",
+   "exemple": "Management expects a return on investment within three financial years.",
+   "exemple_fr": "La direction attend un retour sur investissement dans un délai de trois exercices."
+  },
+  {
+   "id": "w081",
+   "theme": "Budget et finances",
+   "en": "a payback period",
+   "fr": "un délai de récupération de l’investissement",
+   "exemple": "The proposal assumes a payback period of four years.",
+   "exemple_fr": "La proposition repose sur un délai de récupération de l’investissement de quatre ans."
+  },
+  {
+   "id": "w082",
+   "theme": "Budget et finances",
+   "en": "overhead costs",
+   "fr": "les frais généraux",
+   "exemple": "We allocate overhead costs across all active deployment projects.",
+   "exemple_fr": "Nous répartissons les frais généraux entre tous les projets de déploiement en cours."
+  },
+  {
+   "id": "w083",
+   "theme": "Budget et finances",
+   "en": "a unit cost",
+   "fr": "un coût unitaire",
+   "exemple": "Please calculate a unit cost for each installed connection.",
+   "exemple_fr": "Merci de calculer un coût unitaire pour chaque raccordement installé."
+  },
+  {
+   "id": "w084",
+   "theme": "Budget et finances",
+   "en": "a cost centre",
+   "fr": "un centre de coûts",
+   "exemple": "Every expense must be assigned to a cost centre.",
+   "exemple_fr": "Chaque dépense doit être affectée à un centre de coûts."
+  },
+  {
+   "id": "w085",
+   "theme": "Budget et finances",
+   "en": "to accrue costs",
+   "fr": "comptabiliser des charges à payer",
+   "exemple": "Finance needs to accrue costs for services received before invoicing.",
+   "exemple_fr": "La comptabilité doit constater des charges à payer pour les services reçus avant facturation."
+  },
+  {
+   "id": "w086",
+   "theme": "Budget et finances",
+   "en": "an expense claim",
+   "fr": "une note de frais",
+   "exemple": "Please submit an expense claim after your site visit.",
+   "exemple_fr": "Merci de soumettre une note de frais après votre visite de site."
+  },
+  {
+   "id": "w087",
+   "theme": "Budget et finances",
+   "en": "a billing discrepancy",
+   "fr": "une anomalie de facturation",
+   "exemple": "We identified a billing discrepancy between the invoice and quotation.",
+   "exemple_fr": "Nous avons repéré une anomalie de facturation entre la facture et le devis."
+  },
+  {
+   "id": "w088",
+   "theme": "Budget et finances",
+   "en": "a funding shortfall",
+   "fr": "un manque de financement",
+   "exemple": "The project faces a funding shortfall after unexpected construction costs.",
+   "exemple_fr": "Le projet fait face à un manque de financement après des coûts de construction imprévus."
+  },
+  {
+   "id": "w089",
+   "theme": "Budget et finances",
+   "en": "cost savings",
+   "fr": "les économies réalisées",
+   "exemple": "Shared transport arrangements generated cost savings across three regional teams.",
+   "exemple_fr": "La mutualisation des transports a généré des économies pour trois équipes régionales."
+  },
+  {
+   "id": "w090",
+   "theme": "Budget et finances",
+   "en": "the total cost of ownership",
+   "fr": "le coût total de possession",
+   "exemple": "We compared the total cost of ownership of both solutions.",
+   "exemple_fr": "Nous avons comparé le coût total de possession des deux solutions."
+  },
+  {
+   "id": "w091",
+   "theme": "Ressources humaines",
+   "en": "a job description",
+   "fr": "une fiche de poste",
+   "exemple": "Please update a job description before advertising the technician position.",
+   "exemple_fr": "Merci de mettre à jour une fiche de poste avant de publier l’offre de technicien."
+  },
+  {
+   "id": "w092",
+   "theme": "Ressources humaines",
+   "en": "a skills gap",
+   "fr": "un écart de compétences",
+   "exemple": "The assessment revealed a skills gap in network troubleshooting.",
+   "exemple_fr": "L’évaluation a révélé un écart de compétences en dépannage réseau."
+  },
+  {
+   "id": "w093",
+   "theme": "Ressources humaines",
+   "en": "a training programme",
+   "fr": "un programme de formation",
+   "exemple": "We developed a training programme for newly recruited field technicians.",
+   "exemple_fr": "Nous avons élaboré un programme de formation pour les techniciens terrain nouvellement recrutés."
+  },
+  {
+   "id": "w094",
+   "theme": "Ressources humaines",
+   "en": "a performance review",
+   "fr": "un entretien d’évaluation",
+   "exemple": "Each employee receives a performance review with their line manager.",
+   "exemple_fr": "Chaque salarié bénéficie d’un entretien d’évaluation avec son responsable hiérarchique."
+  },
+  {
+   "id": "w095",
+   "theme": "Ressources humaines",
+   "en": "a line manager",
+   "fr": "un responsable hiérarchique direct",
+   "exemple": "Please ask a line manager to approve your leave request.",
+   "exemple_fr": "Merci de demander à un responsable hiérarchique d’approuver votre demande de congé."
+  },
+  {
+   "id": "w096",
+   "theme": "Ressources humaines",
+   "en": "a probationary period",
+   "fr": "une période d’essai",
+   "exemple": "The contract includes a probationary period with regular feedback sessions.",
+   "exemple_fr": "Le contrat comprend une période d’essai avec des points de suivi réguliers."
+  },
+  {
+   "id": "w097",
+   "theme": "Ressources humaines",
+   "en": "a notice period",
+   "fr": "un préavis",
+   "exemple": "My contract requires a notice period before I leave.",
+   "exemple_fr": "Mon contrat impose un préavis avant mon départ."
+  },
+  {
+   "id": "w098",
+   "theme": "Ressources humaines",
+   "en": "staff turnover",
+   "fr": "la rotation du personnel",
+   "exemple": "High staff turnover has increased recruitment and training costs.",
+   "exemple_fr": "Une forte rotation du personnel a augmenté les coûts de recrutement et de formation."
+  },
+  {
+   "id": "w099",
+   "theme": "Ressources humaines",
+   "en": "a retention plan",
+   "fr": "un plan de fidélisation du personnel",
+   "exemple": "We introduced a retention plan for experienced network engineers.",
+   "exemple_fr": "Nous avons mis en place un plan de fidélisation pour les ingénieurs réseau expérimentés."
+  },
+  {
+   "id": "w100",
+   "theme": "Ressources humaines",
+   "en": "a workload",
+   "fr": "une charge de travail",
+   "exemple": "The team reported a workload that exceeded its available capacity.",
+   "exemple_fr": "L’équipe a signalé une charge de travail dépassant sa capacité disponible."
+  },
+  {
+   "id": "w101",
+   "theme": "Ressources humaines",
+   "en": "a staffing shortage",
+   "fr": "un manque de personnel",
+   "exemple": "A regional manager reported a staffing shortage during peak deployment.",
+   "exemple_fr": "Un responsable régional a signalé un manque de personnel au pic du déploiement."
+  },
+  {
+   "id": "w102",
+   "theme": "Ressources humaines",
+   "en": "a headcount",
+   "fr": "un effectif exprimé en nombre de personnes",
+   "exemple": "The department has a headcount of twelve permanent employees.",
+   "exemple_fr": "Le service compte un effectif de douze salariés permanents."
+  },
+  {
+   "id": "w103",
+   "theme": "Ressources humaines",
+   "en": "an onboarding process",
+   "fr": "un parcours d’intégration",
+   "exemple": "We designed an onboarding process for all new project coordinators.",
+   "exemple_fr": "Nous avons conçu un parcours d’intégration pour tous les nouveaux coordinateurs de projet."
+  },
+  {
+   "id": "w104",
+   "theme": "Ressources humaines",
+   "en": "a handover period",
+   "fr": "une période de passation",
+   "exemple": "We arranged a handover period before the coordinator changed roles.",
+   "exemple_fr": "Nous avons prévu une période de passation avant le changement de poste du coordinateur."
+  },
+  {
+   "id": "w105",
+   "theme": "Ressources humaines",
+   "en": "a fixed-term contract",
+   "fr": "un contrat à durée déterminée",
+   "exemple": "The technician accepted a fixed-term contract for the deployment phase.",
+   "exemple_fr": "Le technicien a accepté un contrat à durée déterminée pour la phase de déploiement."
+  },
+  {
+   "id": "w106",
+   "theme": "Ressources humaines",
+   "en": "a permanent position",
+   "fr": "un poste permanent",
+   "exemple": "We offered a permanent position to the experienced site supervisor.",
+   "exemple_fr": "Nous avons proposé un poste permanent au chef de chantier expérimenté."
+  },
+  {
+   "id": "w107",
+   "theme": "Ressources humaines",
+   "en": "a job applicant",
+   "fr": "un candidat à un poste",
+   "exemple": "We interviewed a job applicant with extensive fibre installation experience.",
+   "exemple_fr": "Nous avons reçu un candidat ayant une grande expérience de l’installation de fibre."
+  },
+  {
+   "id": "w108",
+   "theme": "Ressources humaines",
+   "en": "a reference check",
+   "fr": "une prise de références professionnelles",
+   "exemple": "The recruiter completed a reference check before making the offer.",
+   "exemple_fr": "Le recruteur a effectué une prise de références avant de faire l’offre."
+  },
+  {
+   "id": "w109",
+   "theme": "Ressources humaines",
+   "en": "a salary range",
+   "fr": "une fourchette de salaire",
+   "exemple": "The advertisement includes a salary range for the project role.",
+   "exemple_fr": "L’annonce comprend une fourchette de salaire pour le poste au sein du projet."
+  },
+  {
+   "id": "w110",
+   "theme": "Ressources humaines",
+   "en": "overtime pay",
+   "fr": "la rémunération des heures supplémentaires",
+   "exemple": "The agreement specifies overtime pay for authorised weekend installation work.",
+   "exemple_fr": "L’accord précise la rémunération des heures supplémentaires pour les installations autorisées le week-end."
+  },
+  {
+   "id": "w111",
+   "theme": "Ressources humaines",
+   "en": "annual leave",
+   "fr": "les congés annuels",
+   "exemple": "Please schedule annual leave around the main deployment milestones.",
+   "exemple_fr": "Merci de planifier vos congés annuels en tenant compte des principaux jalons du déploiement."
+  },
+  {
+   "id": "w112",
+   "theme": "Ressources humaines",
+   "en": "sick leave",
+   "fr": "un congé maladie",
+   "exemple": "Two technicians are on sick leave until next week.",
+   "exemple_fr": "Deux techniciens sont en congé maladie jusqu’à la semaine prochaine."
+  },
+  {
+   "id": "w113",
+   "theme": "Ressources humaines",
+   "en": "a shift pattern",
+   "fr": "un cycle de travail en équipes",
+   "exemple": "We introduced a shift pattern covering evening maintenance windows.",
+   "exemple_fr": "Nous avons mis en place un cycle de travail couvrant les créneaux de maintenance du soir."
+  },
+  {
+   "id": "w114",
+   "theme": "Ressources humaines",
+   "en": "an appraisal objective",
+   "fr": "un objectif d’évaluation professionnelle",
+   "exemple": "We agreed an appraisal objective focused on improving contractor coordination.",
+   "exemple_fr": "Nous avons convenu d’un objectif d’évaluation axé sur l’amélioration de la coordination des prestataires."
+  },
+  {
+   "id": "w115",
+   "theme": "Ressources humaines",
+   "en": "a development plan",
+   "fr": "un plan de développement des compétences",
+   "exemple": "Each engineer prepared a development plan with specific learning goals.",
+   "exemple_fr": "Chaque ingénieur a préparé un plan de développement avec des objectifs d’apprentissage précis."
+  },
+  {
+   "id": "w116",
+   "theme": "Ressources humaines",
+   "en": "a succession plan",
+   "fr": "un plan de succession",
+   "exemple": "Management approved a succession plan for several key operational roles.",
+   "exemple_fr": "La direction a approuvé un plan de succession pour plusieurs fonctions opérationnelles essentielles."
+  },
+  {
+   "id": "w117",
+   "theme": "Ressources humaines",
+   "en": "employee engagement",
+   "fr": "l’implication des salariés",
+   "exemple": "Regular feedback sessions can improve employee engagement across remote teams.",
+   "exemple_fr": "Des échanges réguliers peuvent améliorer l’implication des salariés dans les équipes à distance."
+  },
+  {
+   "id": "w118",
+   "theme": "Ressources humaines",
+   "en": "a grievance procedure",
+   "fr": "une procédure de réclamation interne",
+   "exemple": "The handbook explains a grievance procedure for workplace complaints.",
+   "exemple_fr": "Le guide explique une procédure de réclamation interne pour les problèmes au travail."
+  },
+  {
+   "id": "w119",
+   "theme": "Ressources humaines",
+   "en": "a disciplinary hearing",
+   "fr": "un entretien disciplinaire",
+   "exemple": "The employee received written notice of a disciplinary hearing.",
+   "exemple_fr": "Le salarié a reçu une convocation écrite à un entretien disciplinaire."
+  },
+  {
+   "id": "w120",
+   "theme": "Ressources humaines",
+   "en": "a flexible working arrangement",
+   "fr": "une organisation flexible du travail",
+   "exemple": "We agreed a flexible working arrangement for the support coordinator.",
+   "exemple_fr": "Nous avons convenu d’une organisation flexible du travail pour le coordinateur du support."
+  },
+  {
+   "id": "w121",
+   "theme": "Service client",
+   "en": "a customer complaint",
+   "fr": "une réclamation client",
+   "exemple": "We received a customer complaint about repeated connection failures.",
+   "exemple_fr": "Nous avons reçu une réclamation client concernant des coupures de connexion répétées."
+  },
+  {
+   "id": "w122",
+   "theme": "Service client",
+   "en": "a support ticket",
+   "fr": "un ticket d’assistance",
+   "exemple": "Please open a support ticket for the faulty connection.",
+   "exemple_fr": "Merci d’ouvrir un ticket d’assistance pour la connexion défectueuse."
+  },
+  {
+   "id": "w123",
+   "theme": "Service client",
+   "en": "a service request",
+   "fr": "une demande de service",
+   "exemple": "The customer submitted a service request for additional network capacity.",
+   "exemple_fr": "Le client a soumis une demande de service pour obtenir une capacité réseau supplémentaire."
+  },
+  {
+   "id": "w124",
+   "theme": "Service client",
+   "en": "a response time",
+   "fr": "un délai de réponse",
+   "exemple": "The contract specifies a response time for every priority level.",
+   "exemple_fr": "Le contrat précise un délai de réponse pour chaque niveau de priorité."
+  },
+  {
+   "id": "w125",
+   "theme": "Service client",
+   "en": "a resolution time",
+   "fr": "un délai de résolution",
+   "exemple": "We agreed a resolution time for incidents affecting critical services.",
+   "exemple_fr": "Nous avons convenu d’un délai de résolution pour les incidents touchant les services critiques."
+  },
+  {
+   "id": "w126",
+   "theme": "Service client",
+   "en": "an escalation procedure",
+   "fr": "une procédure de remontée vers un niveau supérieur",
+   "exemple": "Please follow an escalation procedure when urgent tickets remain unresolved.",
+   "exemple_fr": "Merci de suivre une procédure de remontée lorsque des tickets urgents restent non résolus."
+  },
+  {
+   "id": "w127",
+   "theme": "Service client",
+   "en": "a service outage",
+   "fr": "une interruption de service",
+   "exemple": "We informed every affected customer about a service outage.",
+   "exemple_fr": "Nous avons informé chaque client concerné d’une interruption de service."
+  },
+  {
+   "id": "w128",
+   "theme": "Service client",
+   "en": "a workaround",
+   "fr": "une solution de contournement",
+   "exemple": "The support team provided a workaround while engineers investigated.",
+   "exemple_fr": "L’équipe support a fourni une solution de contournement pendant l’enquête des ingénieurs."
+  },
+  {
+   "id": "w129",
+   "theme": "Service client",
+   "en": "a root cause",
+   "fr": "une cause profonde",
+   "exemple": "The investigation identified a root cause linked to faulty wiring.",
+   "exemple_fr": "L’enquête a identifié une cause profonde liée à un câblage défectueux."
+  },
+  {
+   "id": "w130",
+   "theme": "Service client",
+   "en": "customer satisfaction",
+   "fr": "la satisfaction client",
+   "exemple": "We measure customer satisfaction after every completed installation visit.",
+   "exemple_fr": "Nous mesurons la satisfaction client après chaque intervention d’installation terminée."
+  },
+  {
+   "id": "w131",
+   "theme": "Service client",
+   "en": "a first-time fix",
+   "fr": "une résolution dès la première intervention",
+   "exemple": "The technician achieved a first-time fix by replacing the connector.",
+   "exemple_fr": "Le technicien a résolu le problème dès la première intervention en remplaçant le connecteur."
+  },
+  {
+   "id": "w132",
+   "theme": "Service client",
+   "en": "a repeat call",
+   "fr": "un nouvel appel pour le même problème",
+   "exemple": "We received a repeat call about the unresolved billing issue.",
+   "exemple_fr": "Nous avons reçu un nouvel appel concernant le problème de facturation non résolu."
+  },
+  {
+   "id": "w133",
+   "theme": "Service client",
+   "en": "a service credit",
+   "fr": "un avoir pour non-respect du niveau de service",
+   "exemple": "The customer received a service credit after the prolonged outage.",
+   "exemple_fr": "Le client a reçu un avoir après l’interruption prolongée du service."
+  },
+  {
+   "id": "w134",
+   "theme": "Service client",
+   "en": "a customer-facing role",
+   "fr": "un poste en contact avec les clients",
+   "exemple": "This position is a customer-facing role requiring clear communication skills.",
+   "exemple_fr": "Ce poste implique un contact avec les clients et exige une communication claire."
+  },
+  {
+   "id": "w135",
+   "theme": "Service client",
+   "en": "to acknowledge receipt",
+   "fr": "accuser réception",
+   "exemple": "Please remember to acknowledge receipt of every formal customer complaint.",
+   "exemple_fr": "Merci de penser à accuser réception de chaque réclamation client formelle."
+  },
+  {
+   "id": "w136",
+   "theme": "Service client",
+   "en": "to manage expectations",
+   "fr": "aligner les attentes sur ce qui est réalisable",
+   "exemple": "We need to manage expectations before announcing the repair schedule.",
+   "exemple_fr": "Nous devons aligner les attentes sur ce qui est réalisable avant d’annoncer le calendrier de réparation."
+  },
+  {
+   "id": "w137",
+   "theme": "Service client",
+   "en": "to restore service",
+   "fr": "rétablir le service",
+   "exemple": "Engineers worked overnight to restore service across the affected area.",
+   "exemple_fr": "Les ingénieurs ont travaillé toute la nuit pour rétablir le service dans la zone touchée."
+  },
+  {
+   "id": "w138",
+   "theme": "Service client",
+   "en": "to keep the customer informed",
+   "fr": "tenir le client informé",
+   "exemple": "Please remember to keep the customer informed throughout the investigation.",
+   "exemple_fr": "Merci de penser à tenir le client informé tout au long de l’enquête."
+  },
+  {
+   "id": "w139",
+   "theme": "Service client",
+   "en": "an appointment window",
+   "fr": "un créneau de rendez-vous",
+   "exemple": "We offered an appointment window for the technician's next visit.",
+   "exemple_fr": "Nous avons proposé un créneau de rendez-vous pour la prochaine visite du technicien."
+  },
+  {
+   "id": "w140",
+   "theme": "Service client",
+   "en": "a missed appointment",
+   "fr": "un rendez-vous manqué",
+   "exemple": "The customer requested compensation after a missed appointment yesterday.",
+   "exemple_fr": "Le client a demandé un dédommagement après un rendez-vous manqué hier."
+  },
+  {
+   "id": "w141",
+   "theme": "Service client",
+   "en": "a satisfaction survey",
+   "fr": "une enquête de satisfaction",
+   "exemple": "We sent a satisfaction survey after closing the support ticket.",
+   "exemple_fr": "Nous avons envoyé une enquête de satisfaction après avoir clôturé le ticket d’assistance."
+  },
+  {
+   "id": "w142",
+   "theme": "Service client",
+   "en": "a complaint handler",
+   "fr": "une personne chargée des réclamations",
+   "exemple": "We assigned a complaint handler to coordinate the customer's case.",
+   "exemple_fr": "Nous avons désigné une personne chargée des réclamations pour coordonner le dossier du client."
+  },
+  {
+   "id": "w143",
+   "theme": "Service client",
+   "en": "a troubleshooting guide",
+   "fr": "un guide de dépannage",
+   "exemple": "The agent followed a troubleshooting guide during the support call.",
+   "exemple_fr": "L’agent a suivi un guide de dépannage pendant l’appel d’assistance."
+  },
+  {
+   "id": "w144",
+   "theme": "Service client",
+   "en": "a knowledge base",
+   "fr": "une base de connaissances",
+   "exemple": "Our agents use a knowledge base to answer technical questions.",
+   "exemple_fr": "Nos agents utilisent une base de connaissances pour répondre aux questions techniques."
+  },
+  {
+   "id": "w145",
+   "theme": "Service client",
+   "en": "a case history",
+   "fr": "un historique de dossier",
+   "exemple": "Please review a case history before contacting the customer again.",
+   "exemple_fr": "Merci de consulter l’historique du dossier avant de recontacter le client."
+  },
+  {
+   "id": "w146",
+   "theme": "Service client",
+   "en": "a goodwill gesture",
+   "fr": "un geste commercial",
+   "exemple": "We offered a goodwill gesture after the delayed installation.",
+   "exemple_fr": "Nous avons proposé un geste commercial après le retard d’installation."
+  },
+  {
+   "id": "w147",
+   "theme": "Service client",
+   "en": "a refund request",
+   "fr": "une demande de remboursement",
+   "exemple": "The billing team reviewed a refund request for duplicate charges.",
+   "exemple_fr": "L’équipe de facturation a examiné une demande de remboursement pour des frais facturés en double."
+  },
+  {
+   "id": "w148",
+   "theme": "Service client",
+   "en": "a customer retention offer",
+   "fr": "une offre de fidélisation client",
+   "exemple": "The agent proposed a customer retention offer during the call.",
+   "exemple_fr": "L’agent a proposé une offre de fidélisation client pendant l’appel."
+  },
+  {
+   "id": "w149",
+   "theme": "Service client",
+   "en": "a service improvement plan",
+   "fr": "un plan d’amélioration du service",
+   "exemple": "We presented a service improvement plan after reviewing recurring complaints.",
+   "exemple_fr": "Nous avons présenté un plan d’amélioration du service après examen des réclamations récurrentes."
+  },
+  {
+   "id": "w150",
+   "theme": "Service client",
+   "en": "to close the ticket",
+   "fr": "clôturer le ticket",
+   "exemple": "Please confirm service restoration before agreeing to close the ticket.",
+   "exemple_fr": "Merci de confirmer le rétablissement du service avant d’accepter de clôturer le ticket."
+  },
+  {
+   "id": "w151",
+   "theme": "IT et télécoms",
+   "en": "network coverage",
+   "fr": "la couverture réseau",
+   "exemple": "We measured network coverage before approving the new antenna location.",
+   "exemple_fr": "Nous avons mesuré la couverture réseau avant d’approuver le nouvel emplacement de l’antenne."
+  },
+  {
+   "id": "w152",
+   "theme": "IT et télécoms",
+   "en": "available bandwidth",
+   "fr": "la bande passante disponible",
+   "exemple": "We checked available bandwidth before adding more video conference users.",
+   "exemple_fr": "Nous avons examiné la bande passante disponible avant d’ajouter des utilisateurs en visioconférence."
+  },
+  {
+   "id": "w153",
+   "theme": "IT et télécoms",
+   "en": "network latency",
+   "fr": "la latence réseau",
+   "exemple": "High network latency can affect voice quality during customer calls.",
+   "exemple_fr": "Une latence réseau élevée peut affecter la qualité vocale pendant les appels clients."
+  },
+  {
+   "id": "w154",
+   "theme": "IT et télécoms",
+   "en": "packet loss",
+   "fr": "la perte de paquets",
+   "exemple": "The monitoring tool detected packet loss on the backup connection.",
+   "exemple_fr": "L’outil de supervision a détecté une perte de paquets sur la connexion de secours."
+  },
+  {
+   "id": "w155",
+   "theme": "IT et télécoms",
+   "en": "a fibre splice",
+   "fr": "une épissure de fibre optique",
+   "exemple": "The technician inspected a fibre splice inside the distribution cabinet.",
+   "exemple_fr": "Le technicien a inspecté une épissure de fibre dans l’armoire de distribution."
+  },
+  {
+   "id": "w156",
+   "theme": "IT et télécoms",
+   "en": "a network switch",
+   "fr": "un commutateur réseau",
+   "exemple": "We installed a network switch to connect the office devices.",
+   "exemple_fr": "Nous avons installé un commutateur réseau pour relier les équipements du bureau."
+  },
+  {
+   "id": "w157",
+   "theme": "IT et télécoms",
+   "en": "a wireless access point",
+   "fr": "un point d’accès sans fil",
+   "exemple": "We added a wireless access point near the training room.",
+   "exemple_fr": "Nous avons ajouté un point d’accès sans fil près de la salle de formation."
+  },
+  {
+   "id": "w158",
+   "theme": "IT et télécoms",
+   "en": "a firewall rule",
+   "fr": "une règle de pare-feu",
+   "exemple": "The administrator updated a firewall rule to allow secure access.",
+   "exemple_fr": "L’administrateur a mis à jour une règle de pare-feu pour autoriser un accès sécurisé."
+  },
+  {
+   "id": "w159",
+   "theme": "IT et télécoms",
+   "en": "a firmware update",
+   "fr": "une mise à jour du micrologiciel",
+   "exemple": "The router requires a firmware update before entering production.",
+   "exemple_fr": "Le routeur nécessite une mise à jour du micrologiciel avant sa mise en production."
+  },
+  {
+   "id": "w160",
+   "theme": "IT et télécoms",
+   "en": "a security patch",
+   "fr": "un correctif de sécurité",
+   "exemple": "We deployed a security patch during the planned maintenance window.",
+   "exemple_fr": "Nous avons déployé un correctif de sécurité pendant le créneau de maintenance prévu."
+  },
+  {
+   "id": "w161",
+   "theme": "IT et télécoms",
+   "en": "a backup link",
+   "fr": "une liaison de secours",
+   "exemple": "The site uses a backup link during primary connection failures.",
+   "exemple_fr": "Le site utilise une liaison de secours lorsque la connexion principale tombe en panne."
+  },
+  {
+   "id": "w162",
+   "theme": "IT et télécoms",
+   "en": "automatic failover",
+   "fr": "le basculement automatique vers un système de secours",
+   "exemple": "We tested automatic failover before connecting the site to production.",
+   "exemple_fr": "Nous avons testé le basculement automatique avant de raccorder le site à l’environnement de production."
+  },
+  {
+   "id": "w163",
+   "theme": "IT et télécoms",
+   "en": "a maintenance window",
+   "fr": "un créneau de maintenance",
+   "exemple": "We booked a maintenance window to replace the core router.",
+   "exemple_fr": "Nous avons réservé un créneau de maintenance pour remplacer le routeur de cœur de réseau."
+  },
+  {
+   "id": "w164",
+   "theme": "IT et télécoms",
+   "en": "a configuration backup",
+   "fr": "une sauvegarde de configuration",
+   "exemple": "Please create a configuration backup before changing any router settings.",
+   "exemple_fr": "Merci de créer une sauvegarde de configuration avant de modifier les paramètres du routeur."
+  },
+  {
+   "id": "w165",
+   "theme": "IT et télécoms",
+   "en": "access rights",
+   "fr": "des droits d'accès",
+   "exemple": "Each user needs access rights approved by their manager.",
+   "exemple_fr": "Chaque utilisateur doit disposer de droits d'accès approuvés par son responsable."
+  },
+  {
+   "id": "w166",
+   "theme": "IT et télécoms",
+   "en": "multi-factor authentication",
+   "fr": "l’authentification multifacteur",
+   "exemple": "Remote access requires multi-factor authentication for all support engineers.",
+   "exemple_fr": "L’accès à distance exige une authentification multifacteur pour tous les ingénieurs support."
+  },
+  {
+   "id": "w167",
+   "theme": "IT et télécoms",
+   "en": "a data breach",
+   "fr": "une violation de données",
+   "exemple": "The security team investigated a data breach affecting internal documents.",
+   "exemple_fr": "L’équipe sécurité a enquêté sur une violation de données touchant des documents internes."
+  },
+  {
+   "id": "w168",
+   "theme": "IT et télécoms",
+   "en": "an audit trail",
+   "fr": "une piste d’audit",
+   "exemple": "The platform keeps an audit trail of all configuration changes.",
+   "exemple_fr": "La plateforme conserve une piste d’audit de toutes les modifications de configuration."
+  },
+  {
+   "id": "w169",
+   "theme": "IT et télécoms",
+   "en": "a monitoring dashboard",
+   "fr": "un tableau de bord de supervision",
+   "exemple": "Engineers use a monitoring dashboard to identify unusual network behaviour.",
+   "exemple_fr": "Les ingénieurs utilisent un tableau de bord de supervision pour repérer les comportements réseau inhabituels."
+  },
+  {
+   "id": "w170",
+   "theme": "IT et télécoms",
+   "en": "an alarm threshold",
+   "fr": "un seuil d’alarme",
+   "exemple": "We adjusted an alarm threshold to reduce unnecessary notifications.",
+   "exemple_fr": "Nous avons ajusté un seuil d’alarme pour réduire les notifications inutiles."
+  },
+  {
+   "id": "w171",
+   "theme": "IT et télécoms",
+   "en": "signal strength",
+   "fr": "la puissance du signal reçu",
+   "exemple": "The technician measured signal strength at several customer locations.",
+   "exemple_fr": "Le technicien a mesuré la puissance du signal reçu à plusieurs emplacements clients."
+  },
+  {
+   "id": "w172",
+   "theme": "IT et télécoms",
+   "en": "a frequency band",
+   "fr": "une bande de fréquences",
+   "exemple": "This antenna supports a frequency band used for mobile broadband.",
+   "exemple_fr": "Cette antenne prend en charge une bande de fréquences utilisée pour l’internet mobile haut débit."
+  },
+  {
+   "id": "w173",
+   "theme": "IT et télécoms",
+   "en": "a backhaul link",
+   "fr": "une liaison de collecte",
+   "exemple": "We upgraded a backhaul link to handle increased mobile traffic.",
+   "exemple_fr": "Nous avons renforcé une liaison de collecte pour absorber l’augmentation du trafic mobile."
+  },
+  {
+   "id": "w174",
+   "theme": "IT et télécoms",
+   "en": "a base station",
+   "fr": "une station de base",
+   "exemple": "The team commissioned a base station near the industrial estate.",
+   "exemple_fr": "L’équipe a mis en service une station de base près de la zone industrielle."
+  },
+  {
+   "id": "w175",
+   "theme": "IT et télécoms",
+   "en": "network congestion",
+   "fr": "la congestion du réseau",
+   "exemple": "Additional capacity reduced network congestion during the busiest evening hours.",
+   "exemple_fr": "La capacité supplémentaire a réduit la congestion du réseau aux heures les plus chargées du soir."
+  },
+  {
+   "id": "w176",
+   "theme": "IT et télécoms",
+   "en": "service availability",
+   "fr": "la disponibilité du service",
+   "exemple": "We review service availability in the monthly operational performance report.",
+   "exemple_fr": "Nous examinons la disponibilité du service dans le rapport mensuel de performance opérationnelle."
+  },
+  {
+   "id": "w177",
+   "theme": "IT et télécoms",
+   "en": "an end-to-end test",
+   "fr": "un test de bout en bout",
+   "exemple": "We performed an end-to-end test before accepting the new connection.",
+   "exemple_fr": "Nous avons effectué un test de bout en bout avant de réceptionner la nouvelle connexion."
+  },
+  {
+   "id": "w178",
+   "theme": "IT et télécoms",
+   "en": "a rollback plan",
+   "fr": "un plan de retour à l’état précédent",
+   "exemple": "Every major upgrade requires a rollback plan approved before implementation.",
+   "exemple_fr": "Chaque mise à niveau majeure exige un plan de retour à l’état précédent approuvé avant intervention."
+  },
+  {
+   "id": "w179",
+   "theme": "IT et télécoms",
+   "en": "a production environment",
+   "fr": "un environnement de production",
+   "exemple": "The team tested the change before using a production environment.",
+   "exemple_fr": "L’équipe a testé la modification avant d’utiliser un environnement de production."
+  },
+  {
+   "id": "w180",
+   "theme": "IT et télécoms",
+   "en": "a legacy system",
+   "fr": "un système ancien toujours en service",
+   "exemple": "We must replace a legacy system without interrupting customer services.",
+   "exemple_fr": "Nous devons remplacer un système ancien sans interrompre les services clients."
+  },
+  {
+   "id": "w181",
+   "theme": "Chantier et terrain",
+   "en": "a site survey",
+   "fr": "une visite technique préalable du site",
+   "exemple": "We completed a site survey before finalising the installation design.",
+   "exemple_fr": "Nous avons effectué une visite technique préalable du site avant de finaliser la conception de l’installation."
+  },
+  {
+   "id": "w182",
+   "theme": "Chantier et terrain",
+   "en": "a site induction",
+   "fr": "un accueil sécurité sur site",
+   "exemple": "Every contractor must attend a site induction before starting work.",
+   "exemple_fr": "Chaque prestataire doit suivre un accueil sécurité sur site avant de commencer les travaux."
+  },
+  {
+   "id": "w183",
+   "theme": "Chantier et terrain",
+   "en": "a permit to work",
+   "fr": "une autorisation de travail sur site",
+   "exemple": "The supervisor issued a permit to work before electrical maintenance.",
+   "exemple_fr": "Le responsable a délivré une autorisation de travail avant la maintenance électrique."
+  },
+  {
+   "id": "w184",
+   "theme": "Chantier et terrain",
+   "en": "personal protective equipment",
+   "fr": "les équipements de protection individuelle",
+   "exemple": "All visitors must wear personal protective equipment inside the construction area.",
+   "exemple_fr": "Tous les visiteurs doivent porter des équipements de protection individuelle dans la zone de chantier."
+  },
+  {
+   "id": "w185",
+   "theme": "Chantier et terrain",
+   "en": "a toolbox talk",
+   "fr": "un briefing sécurité de chantier",
+   "exemple": "The supervisor delivered a toolbox talk before the morning shift.",
+   "exemple_fr": "Le chef de chantier a animé un briefing sécurité avant la prise de poste du matin."
+  },
+  {
+   "id": "w186",
+   "theme": "Chantier et terrain",
+   "en": "a risk assessment",
+   "fr": "une évaluation des risques",
+   "exemple": "We completed a risk assessment before entering the underground chamber.",
+   "exemple_fr": "Nous avons réalisé une évaluation des risques avant d’entrer dans la chambre souterraine."
+  },
+  {
+   "id": "w187",
+   "theme": "Chantier et terrain",
+   "en": "a method statement",
+   "fr": "un mode opératoire détaillé",
+   "exemple": "The contractor submitted a method statement for the cable installation.",
+   "exemple_fr": "Le prestataire a soumis un mode opératoire détaillé pour l’installation des câbles."
+  },
+  {
+   "id": "w188",
+   "theme": "Chantier et terrain",
+   "en": "a confined space",
+   "fr": "un espace confiné",
+   "exemple": "Only trained workers may enter a confined space on site.",
+   "exemple_fr": "Seuls les travailleurs formés peuvent entrer dans un espace confiné sur le chantier."
+  },
+  {
+   "id": "w189",
+   "theme": "Chantier et terrain",
+   "en": "working at height",
+   "fr": "le travail en hauteur",
+   "exemple": "The crew received specific training for working at height safely.",
+   "exemple_fr": "L’équipe a reçu une formation spécifique au travail en hauteur en sécurité."
+  },
+  {
+   "id": "w190",
+   "theme": "Chantier et terrain",
+   "en": "a lifting operation",
+   "fr": "une opération de levage",
+   "exemple": "The supervisor stopped a lifting operation because of strong winds.",
+   "exemple_fr": "Le chef de chantier a interrompu une opération de levage en raison de vents forts."
+  },
+  {
+   "id": "w191",
+   "theme": "Chantier et terrain",
+   "en": "a cable trench",
+   "fr": "une tranchée pour câbles",
+   "exemple": "The crew dug a cable trench along the access road.",
+   "exemple_fr": "L’équipe a creusé une tranchée pour câbles le long de la voie d’accès."
+  },
+  {
+   "id": "w192",
+   "theme": "Chantier et terrain",
+   "en": "underground utilities",
+   "fr": "les réseaux enterrés",
+   "exemple": "We located underground utilities before allowing excavation work to begin.",
+   "exemple_fr": "Nous avons localisé les réseaux enterrés avant d’autoriser le début des travaux de terrassement."
+  },
+  {
+   "id": "w193",
+   "theme": "Chantier et terrain",
+   "en": "a cable duct",
+   "fr": "un fourreau pour câbles",
+   "exemple": "The technician inspected a cable duct before pulling the fibre.",
+   "exemple_fr": "Le technicien a inspecté un fourreau avant d’y tirer la fibre."
+  },
+  {
+   "id": "w194",
+   "theme": "Chantier et terrain",
+   "en": "a distribution cabinet",
+   "fr": "une armoire de distribution",
+   "exemple": "We installed a distribution cabinet beside the new access road.",
+   "exemple_fr": "Nous avons installé une armoire de distribution à côté de la nouvelle voie d’accès."
+  },
+  {
+   "id": "w195",
+   "theme": "Chantier et terrain",
+   "en": "a site access permit",
+   "fr": "une autorisation d’accès au site",
+   "exemple": "Every visiting technician needs a site access permit for entry.",
+   "exemple_fr": "Chaque technicien visiteur doit disposer d’une autorisation d’accès pour entrer sur le site."
+  },
+  {
+   "id": "w196",
+   "theme": "Chantier et terrain",
+   "en": "a delivery note",
+   "fr": "un bon de livraison",
+   "exemple": "Please sign a delivery note after checking the equipment received.",
+   "exemple_fr": "Merci de signer un bon de livraison après avoir examiné le matériel reçu."
+  },
+  {
+   "id": "w197",
+   "theme": "Chantier et terrain",
+   "en": "a snag list",
+   "fr": "une liste de réserves",
+   "exemple": "The inspector prepared a snag list before the final handover.",
+   "exemple_fr": "L’inspecteur a préparé une liste de réserves avant la remise finale de l’installation."
+  },
+  {
+   "id": "w198",
+   "theme": "Chantier et terrain",
+   "en": "as-built drawings",
+   "fr": "les plans de récolement",
+   "exemple": "The contractor supplied as-built drawings showing the final cable routes.",
+   "exemple_fr": "Le prestataire a fourni les plans de récolement indiquant les tracés définitifs des câbles."
+  },
+  {
+   "id": "w199",
+   "theme": "Chantier et terrain",
+   "en": "a site acceptance test",
+   "fr": "un test de réception sur site",
+   "exemple": "We performed a site acceptance test before approving the installation.",
+   "exemple_fr": "Nous avons effectué un test de réception sur site avant d’approuver l’installation."
+  },
+  {
+   "id": "w200",
+   "theme": "Chantier et terrain",
+   "en": "an exclusion zone",
+   "fr": "une zone d’exclusion",
+   "exemple": "The crew established an exclusion zone around the lifting equipment.",
+   "exemple_fr": "L’équipe a établi une zone d’exclusion autour du matériel de levage."
+  },
+  {
+   "id": "w201",
+   "theme": "Chantier et terrain",
+   "en": "a near miss",
+   "fr": "un incident ayant failli provoquer un accident",
+   "exemple": "The supervisor reported a near miss involving a reversing vehicle.",
+   "exemple_fr": "Le chef de chantier a signalé un incident évité de justesse impliquant un véhicule en marche arrière."
+  },
+  {
+   "id": "w202",
+   "theme": "Chantier et terrain",
+   "en": "a safety harness",
+   "fr": "un harnais de sécurité",
+   "exemple": "The technician inspected a safety harness before climbing the tower.",
+   "exemple_fr": "Le technicien a inspecté un harnais de sécurité avant de monter sur le pylône."
+  },
+  {
+   "id": "w203",
+   "theme": "Chantier et terrain",
+   "en": "an earthing system",
+   "fr": "un système de mise à la terre",
+   "exemple": "The electrician tested an earthing system before energising the equipment.",
+   "exemple_fr": "L’électricien a testé un système de mise à la terre avant de mettre le matériel sous tension."
+  },
+  {
+   "id": "w204",
+   "theme": "Chantier et terrain",
+   "en": "a power supply",
+   "fr": "une alimentation électrique",
+   "exemple": "We checked a power supply before connecting the network cabinet.",
+   "exemple_fr": "Nous avons examiné une alimentation électrique avant de raccorder l’armoire réseau."
+  },
+  {
+   "id": "w205",
+   "theme": "Chantier et terrain",
+   "en": "a weather delay",
+   "fr": "un retard dû aux conditions météorologiques",
+   "exemple": "The contractor reported a weather delay affecting the planned excavation.",
+   "exemple_fr": "Le prestataire a signalé un retard météorologique affectant le terrassement prévu."
+  },
+  {
+   "id": "w206",
+   "theme": "Chantier et terrain",
+   "en": "a site supervisor",
+   "fr": "un chef de chantier",
+   "exemple": "We appointed a site supervisor to coordinate the installation crews.",
+   "exemple_fr": "Nous avons nommé un chef de chantier pour coordonner les équipes d’installation."
+  },
+  {
+   "id": "w207",
+   "theme": "Chantier et terrain",
+   "en": "a field technician",
+   "fr": "un technicien terrain",
+   "exemple": "We sent a field technician to inspect the damaged connection.",
+   "exemple_fr": "Nous avons envoyé un technicien terrain inspecter le raccordement endommagé."
+  },
+  {
+   "id": "w208",
+   "theme": "Chantier et terrain",
+   "en": "a reinstatement",
+   "fr": "une remise en état après travaux",
+   "exemple": "The inspector approved a reinstatement of the pavement after excavation.",
+   "exemple_fr": "L’inspecteur a approuvé une remise en état du trottoir après terrassement."
+  },
+  {
+   "id": "w209",
+   "theme": "Chantier et terrain",
+   "en": "a traffic management plan",
+   "fr": "un plan de circulation pour les travaux",
+   "exemple": "The contractor submitted a traffic management plan before closing the road.",
+   "exemple_fr": "Le prestataire a soumis un plan de circulation avant de fermer la route."
+  },
+  {
+   "id": "w210",
+   "theme": "Chantier et terrain",
+   "en": "a daily site report",
+   "fr": "un rapport journalier de chantier",
+   "exemple": "The supervisor completed a daily site report after each shift.",
+   "exemple_fr": "Le chef de chantier a rempli un rapport journalier après chaque période de travail."
+  },
+  {
+   "id": "w211",
+   "theme": "Contrats et achats",
+   "en": "a request for quotation",
+   "fr": "une demande de devis",
+   "exemple": "We sent a request for quotation to three equipment suppliers.",
+   "exemple_fr": "Nous avons envoyé une demande de devis à trois fournisseurs de matériel."
+  },
+  {
+   "id": "w212",
+   "theme": "Contrats et achats",
+   "en": "an invitation to tender",
+   "fr": "un appel d’offres",
+   "exemple": "The procurement team issued an invitation to tender for installation services.",
+   "exemple_fr": "L’équipe achats a lancé un appel d’offres pour des prestations d’installation."
+  },
+  {
+   "id": "w213",
+   "theme": "Contrats et achats",
+   "en": "a bid evaluation",
+   "fr": "une évaluation des offres",
+   "exemple": "We completed a bid evaluation before selecting the preferred contractor.",
+   "exemple_fr": "Nous avons terminé une évaluation des offres avant de sélectionner le prestataire privilégié."
+  },
+  {
+   "id": "w214",
+   "theme": "Contrats et achats",
+   "en": "a framework agreement",
+   "fr": "un accord-cadre",
+   "exemple": "We signed a framework agreement covering future regional maintenance work.",
+   "exemple_fr": "Nous avons signé un accord-cadre couvrant les futurs travaux de maintenance régionaux."
+  },
+  {
+   "id": "w215",
+   "theme": "Contrats et achats",
+   "en": "a statement of work",
+   "fr": "un descriptif contractuel des prestations",
+   "exemple": "The supplier reviewed a statement of work before estimating costs.",
+   "exemple_fr": "Le fournisseur a examiné un descriptif contractuel des prestations avant d’estimer les coûts."
+  },
+  {
+   "id": "w216",
+   "theme": "Contrats et achats",
+   "en": "a service level agreement",
+   "fr": "un accord sur les niveaux de service",
+   "exemple": "Both parties signed a service level agreement defining support commitments.",
+   "exemple_fr": "Les deux parties ont signé un accord sur les niveaux de service définissant les engagements de support."
+  },
+  {
+   "id": "w217",
+   "theme": "Contrats et achats",
+   "en": "a contractual obligation",
+   "fr": "une obligation contractuelle",
+   "exemple": "Regular reporting is a contractual obligation under the maintenance agreement.",
+   "exemple_fr": "La production régulière de rapports est une obligation contractuelle de l’accord de maintenance."
+  },
+  {
+   "id": "w218",
+   "theme": "Contrats et achats",
+   "en": "a liability cap",
+   "fr": "un plafond de responsabilité",
+   "exemple": "The legal team negotiated a liability cap before contract signature.",
+   "exemple_fr": "L’équipe juridique a négocié un plafond de responsabilité avant la signature du contrat."
+  },
+  {
+   "id": "w219",
+   "theme": "Contrats et achats",
+   "en": "a termination clause",
+   "fr": "une clause de résiliation",
+   "exemple": "Please review a termination clause before renewing the supplier agreement.",
+   "exemple_fr": "Merci d’examiner une clause de résiliation avant de renouveler l’accord fournisseur."
+  },
+  {
+   "id": "w220",
+   "theme": "Contrats et achats",
+   "en": "a non-disclosure agreement",
+   "fr": "un accord de confidentialité",
+   "exemple": "The supplier signed a non-disclosure agreement before receiving technical documents.",
+   "exemple_fr": "Le fournisseur a signé un accord de confidentialité avant de recevoir les documents techniques."
+  },
+  {
+   "id": "w221",
+   "theme": "Contrats et achats",
+   "en": "a warranty period",
+   "fr": "une période de garantie",
+   "exemple": "The contract includes a warranty period for all installed equipment.",
+   "exemple_fr": "Le contrat comprend une période de garantie pour tout le matériel installé."
+  },
+  {
+   "id": "w222",
+   "theme": "Contrats et achats",
+   "en": "a delivery lead time",
+   "fr": "un délai entre la commande et la livraison",
+   "exemple": "The supplier confirmed a delivery lead time of six weeks.",
+   "exemple_fr": "Le fournisseur a confirmé un délai de six semaines entre la commande et la livraison."
+  },
+  {
+   "id": "w223",
+   "theme": "Contrats et achats",
+   "en": "a preferred supplier",
+   "fr": "un fournisseur privilégié",
+   "exemple": "We selected a preferred supplier after comparing quality and pricing.",
+   "exemple_fr": "Nous avons sélectionné un fournisseur privilégié après comparaison de la qualité et des prix."
+  },
+  {
+   "id": "w224",
+   "theme": "Contrats et achats",
+   "en": "a subcontractor",
+   "fr": "un sous-traitant",
+   "exemple": "The main contractor appointed a subcontractor for specialist electrical work.",
+   "exemple_fr": "L’entreprise principale a désigné un sous-traitant pour des travaux électriques spécialisés."
+  },
+  {
+   "id": "w225",
+   "theme": "Contrats et achats",
+   "en": "a compliance requirement",
+   "fr": "une exigence de conformité",
+   "exemple": "Every bidder must meet a compliance requirement concerning worker safety.",
+   "exemple_fr": "Chaque soumissionnaire doit satisfaire à une exigence de conformité concernant la sécurité des travailleurs."
+  },
+  {
+   "id": "w226",
+   "theme": "Contrats et achats",
+   "en": "a contract amendment",
+   "fr": "un avenant au contrat",
+   "exemple": "Both parties signed a contract amendment extending the delivery deadline.",
+   "exemple_fr": "Les deux parties ont signé un avenant au contrat prolongeant le délai de livraison."
+  },
+  {
+   "id": "w227",
+   "theme": "Contrats et achats",
+   "en": "a breach of contract",
+   "fr": "un manquement au contrat",
+   "exemple": "Repeated unauthorised substitutions may constitute a breach of contract.",
+   "exemple_fr": "Des substitutions répétées non autorisées peuvent constituer un manquement au contrat."
+  },
+  {
+   "id": "w228",
+   "theme": "Contrats et achats",
+   "en": "a dispute resolution clause",
+   "fr": "une clause de règlement des différends",
+   "exemple": "The agreement contains a dispute resolution clause describing mediation procedures.",
+   "exemple_fr": "L’accord contient une clause de règlement des différends décrivant les procédures de médiation."
+  },
+  {
+   "id": "w229",
+   "theme": "Contrats et achats",
+   "en": "a force majeure clause",
+   "fr": "une clause de force majeure",
+   "exemple": "The lawyer reviewed a force majeure clause covering exceptional events.",
+   "exemple_fr": "Le juriste a examiné une clause de force majeure couvrant les événements exceptionnels."
+  },
+  {
+   "id": "w230",
+   "theme": "Contrats et achats",
+   "en": "a fixed-price contract",
+   "fr": "un contrat à prix forfaitaire",
+   "exemple": "We chose a fixed-price contract for the clearly defined installation.",
+   "exemple_fr": "Nous avons choisi un contrat à prix forfaitaire pour cette installation clairement définie."
+  },
+  {
+   "id": "w231",
+   "theme": "Contrats et achats",
+   "en": "a pricing schedule",
+   "fr": "un bordereau de prix",
+   "exemple": "The bidder submitted a pricing schedule with detailed installation rates.",
+   "exemple_fr": "Le soumissionnaire a fourni un bordereau de prix détaillant les tarifs d’installation."
+  },
+  {
+   "id": "w232",
+   "theme": "Contrats et achats",
+   "en": "a minimum order quantity",
+   "fr": "une quantité minimale de commande",
+   "exemple": "The manufacturer requires a minimum order quantity for custom cables.",
+   "exemple_fr": "Le fabricant impose une quantité minimale de commande pour les câbles sur mesure."
+  },
+  {
+   "id": "w233",
+   "theme": "Contrats et achats",
+   "en": "a volume discount",
+   "fr": "une remise sur volume",
+   "exemple": "We negotiated a volume discount for the next equipment order.",
+   "exemple_fr": "Nous avons négocié une remise sur volume pour la prochaine commande de matériel."
+  },
+  {
+   "id": "w234",
+   "theme": "Contrats et achats",
+   "en": "a supplier assessment",
+   "fr": "une évaluation fournisseur",
+   "exemple": "We conducted a supplier assessment before awarding the maintenance contract.",
+   "exemple_fr": "Nous avons réalisé une évaluation fournisseur avant d’attribuer le contrat de maintenance."
+  },
+  {
+   "id": "w235",
+   "theme": "Contrats et achats",
+   "en": "due diligence",
+   "fr": "les vérifications préalables à un engagement",
+   "exemple": "The procurement team completed due diligence before approving the partnership.",
+   "exemple_fr": "L’équipe achats a effectué les vérifications préalables avant d’approuver le partenariat."
+  },
+  {
+   "id": "w236",
+   "theme": "Contrats et achats",
+   "en": "a contract renewal",
+   "fr": "un renouvellement de contrat",
+   "exemple": "We discussed a contract renewal with the current maintenance provider.",
+   "exemple_fr": "Nous avons discuté d’un renouvellement de contrat avec le prestataire de maintenance actuel."
+  },
+  {
+   "id": "w237",
+   "theme": "Contrats et achats",
+   "en": "a cancellation fee",
+   "fr": "des frais d’annulation",
+   "exemple": "The supplier may charge a cancellation fee for confirmed orders.",
+   "exemple_fr": "Le fournisseur peut facturer des frais d’annulation pour les commandes confirmées."
+  },
+  {
+   "id": "w238",
+   "theme": "Contrats et achats",
+   "en": "an acceptance certificate",
+   "fr": "un procès-verbal de réception",
+   "exemple": "The customer signed an acceptance certificate after successful site testing.",
+   "exemple_fr": "Le client a signé un procès-verbal de réception après la réussite des tests sur site."
+  },
+  {
+   "id": "w239",
+   "theme": "Contrats et achats",
+   "en": "liquidated damages",
+   "fr": "les indemnités forfaitaires prévues au contrat",
+   "exemple": "The contract provides for liquidated damages if delivery is late.",
+   "exemple_fr": "Le contrat prévoit des indemnités forfaitaires en cas de retard de livraison.",
+   "piege": "« Damages » désigne ici des indemnités, et non des dégâts matériels."
+  },
+  {
+   "id": "w240",
+   "theme": "Contrats et achats",
+   "en": "a governing law clause",
+   "fr": "une clause de droit applicable",
+   "exemple": "The legal team reviewed a governing law clause before signing.",
+   "exemple_fr": "L’équipe juridique a examiné une clause de droit applicable avant la signature."
+  },
+  {
+   "id": "w241",
+   "theme": "Mails et téléphone",
+   "en": "the subject line",
+   "fr": "l’objet du message",
+   "exemple": "Please include the site reference in the subject line.",
+   "exemple_fr": "Merci d’indiquer la référence du site dans l’objet du message."
+  },
+  {
+   "id": "w242",
+   "theme": "Mails et téléphone",
+   "en": "an email thread",
+   "fr": "un fil de discussion par courriel",
+   "exemple": "Please keep all deployment updates within an email thread.",
+   "exemple_fr": "Merci de conserver tous les points sur le déploiement dans un même fil de discussion."
+  },
+  {
+   "id": "w243",
+   "theme": "Mails et téléphone",
+   "en": "the attached file",
+   "fr": "le fichier joint",
+   "exemple": "Please review the attached file before our call tomorrow.",
+   "exemple_fr": "Merci de consulter le fichier joint avant notre appel de demain."
+  },
+  {
+   "id": "w244",
+   "theme": "Mails et téléphone",
+   "en": "for your information",
+   "fr": "pour information",
+   "exemple": "I have included the revised delivery schedule for your information.",
+   "exemple_fr": "J’ai inclus le planning de livraison révisé pour information."
+  },
+  {
+   "id": "w245",
+   "theme": "Mails et téléphone",
+   "en": "for your approval",
+   "fr": "pour approbation",
+   "exemple": "Please find the updated project budget attached for your approval.",
+   "exemple_fr": "Vous trouverez ci-joint le budget actualisé du projet pour approbation."
+  },
+  {
+   "id": "w246",
+   "theme": "Mails et téléphone",
+   "en": "at your earliest convenience",
+   "fr": "dès que cela vous sera possible",
+   "exemple": "Please return the signed acceptance form at your earliest convenience.",
+   "exemple_fr": "Merci de renvoyer le formulaire de réception signé dès que cela vous sera possible."
+  },
+  {
+   "id": "w247",
+   "theme": "Mails et téléphone",
+   "en": "by close of business",
+   "fr": "avant la fin de la journée de travail",
+   "exemple": "Please send your comments by close of business tomorrow.",
+   "exemple_fr": "Merci d’envoyer vos commentaires avant la fin de la journée de travail demain."
+  },
+  {
+   "id": "w248",
+   "theme": "Mails et téléphone",
+   "en": "further to our conversation",
+   "fr": "à la suite de notre échange",
+   "exemple": "I am writing further to our conversation about installation delays.",
+   "exemple_fr": "Je vous écris à la suite de notre échange sur les retards d’installation."
+  },
+  {
+   "id": "w249",
+   "theme": "Mails et téléphone",
+   "en": "as discussed",
+   "fr": "comme convenu lors de notre échange",
+   "exemple": "Please send the revised quotation today, as discussed yesterday.",
+   "exemple_fr": "Merci d’envoyer le devis révisé aujourd’hui, comme convenu lors de notre échange d’hier."
+  },
+  {
+   "id": "w250",
+   "theme": "Mails et téléphone",
+   "en": "please find attached",
+   "fr": "vous trouverez ci-joint",
+   "exemple": "For tomorrow's review, please find attached the updated deployment schedule.",
+   "exemple_fr": "Pour la revue de demain, vous trouverez ci-joint le planning de déploiement actualisé."
+  },
+  {
+   "id": "w251",
+   "theme": "Mails et téléphone",
+   "en": "to copy someone in",
+   "fr": "mettre quelqu’un en copie",
+   "exemple": "Remember to copy someone in when their approval is required.",
+   "exemple_fr": "Pensez à mettre quelqu’un en copie lorsque son approbation est nécessaire."
+  },
+  {
+   "id": "w252",
+   "theme": "Mails et téléphone",
+   "en": "to reply to all",
+   "fr": "répondre à tous",
+   "exemple": "Please remember to reply to all with your availability.",
+   "exemple_fr": "Merci de penser à répondre à tous en indiquant vos disponibilités."
+  },
+  {
+   "id": "w253",
+   "theme": "Mails et téléphone",
+   "en": "an out-of-office message",
+   "fr": "un message d’absence",
+   "exemple": "Please activate an out-of-office message before your annual leave.",
+   "exemple_fr": "Merci d’activer un message d’absence avant vos congés annuels."
+  },
+  {
+   "id": "w254",
+   "theme": "Mails et téléphone",
+   "en": "a delivery failure notification",
+   "fr": "un avis d’échec de remise",
+   "exemple": "I received a delivery failure notification after emailing the shared mailbox.",
+   "exemple_fr": "J’ai reçu un avis d’échec de remise après avoir écrit à la boîte partagée."
+  },
+  {
+   "id": "w255",
+   "theme": "Mails et téléphone",
+   "en": "a read receipt",
+   "fr": "un accusé de lecture",
+   "exemple": "The sender requested a read receipt for the urgent notice.",
+   "exemple_fr": "L’expéditeur a demandé un accusé de lecture pour l’avis urgent."
+  },
+  {
+   "id": "w256",
+   "theme": "Mails et téléphone",
+   "en": "a shared mailbox",
+   "fr": "une boîte mail partagée",
+   "exemple": "Our support team uses a shared mailbox for customer enquiries.",
+   "exemple_fr": "Notre équipe support utilise une boîte mail partagée pour les demandes clients."
+  },
+  {
+   "id": "w257",
+   "theme": "Mails et téléphone",
+   "en": "a voicemail message",
+   "fr": "un message vocal",
+   "exemple": "The supplier left a voicemail message about tomorrow's delivery.",
+   "exemple_fr": "Le fournisseur a laissé un message vocal concernant la livraison de demain."
+  },
+  {
+   "id": "w258",
+   "theme": "Mails et téléphone",
+   "en": "to put a caller on hold",
+   "fr": "mettre un appelant en attente",
+   "exemple": "Ask permission before deciding to put a caller on hold.",
+   "exemple_fr": "Demandez l’autorisation avant de mettre un appelant en attente."
+  },
+  {
+   "id": "w259",
+   "theme": "Mails et téléphone",
+   "en": "to transfer a call",
+   "fr": "transférer un appel",
+   "exemple": "I need to transfer a call to the billing team.",
+   "exemple_fr": "Je dois transférer un appel à l’équipe de facturation."
+  },
+  {
+   "id": "w260",
+   "theme": "Mails et téléphone",
+   "en": "to return a call",
+   "fr": "rappeler après un appel reçu",
+   "exemple": "I promised to return a call after checking the schedule.",
+   "exemple_fr": "J’ai promis de rappeler après avoir consulté le planning."
+  },
+  {
+   "id": "w261",
+   "theme": "Mails et téléphone",
+   "en": "a poor connection",
+   "fr": "une mauvaise liaison téléphonique",
+   "exemple": "We had a poor connection during the supplier's technical explanation.",
+   "exemple_fr": "Nous avions une mauvaise liaison pendant les explications techniques du fournisseur."
+  },
+  {
+   "id": "w262",
+   "theme": "Mails et téléphone",
+   "en": "to dial an extension",
+   "fr": "composer un numéro de poste interne",
+   "exemple": "You need to dial an extension after calling reception.",
+   "exemple_fr": "Vous devez composer un numéro de poste interne après avoir appelé l’accueil."
+  },
+  {
+   "id": "w263",
+   "theme": "Mails et téléphone",
+   "en": "a conference call",
+   "fr": "une conférence téléphonique",
+   "exemple": "We arranged a conference call with all regional deployment managers.",
+   "exemple_fr": "Nous avons organisé une conférence téléphonique avec tous les responsables régionaux du déploiement."
+  },
+  {
+   "id": "w264",
+   "theme": "Mails et téléphone",
+   "en": "to mute the microphone",
+   "fr": "couper le microphone",
+   "exemple": "Please remember to mute the microphone while others are presenting.",
+   "exemple_fr": "Merci de penser à couper le microphone pendant les présentations des autres."
+  },
+  {
+   "id": "w265",
+   "theme": "Mails et téléphone",
+   "en": "to share your screen",
+   "fr": "partager votre écran",
+   "exemple": "You need to share your screen during the dashboard demonstration.",
+   "exemple_fr": "Vous devez partager votre écran pendant la démonstration du tableau de bord."
+  },
+  {
+   "id": "w266",
+   "theme": "Mails et téléphone",
+   "en": "a quick reminder",
+   "fr": "un bref rappel",
+   "exemple": "This is a quick reminder about tomorrow's scheduled maintenance window.",
+   "exemple_fr": "Voici un bref rappel concernant le créneau de maintenance prévu demain."
+  },
+  {
+   "id": "w267",
+   "theme": "Mails et téléphone",
+   "en": "a gentle reminder",
+   "fr": "une relance courtoise",
+   "exemple": "Please send a gentle reminder about the outstanding approval.",
+   "exemple_fr": "Merci d’envoyer une relance courtoise au sujet de l’approbation toujours attendue."
+  },
+  {
+   "id": "w268",
+   "theme": "Mails et téléphone",
+   "en": "a point of contact",
+   "fr": "un interlocuteur désigné",
+   "exemple": "We need a point of contact for each regional office.",
+   "exemple_fr": "Nous avons besoin d’un interlocuteur désigné pour chaque bureau régional."
+  },
+  {
+   "id": "w269",
+   "theme": "Mails et téléphone",
+   "en": "a callback number",
+   "fr": "un numéro de rappel",
+   "exemple": "Please leave a callback number after describing your technical issue.",
+   "exemple_fr": "Merci de laisser un numéro de rappel après avoir décrit votre problème technique."
+  },
+  {
+   "id": "w270",
+   "theme": "Mails et téléphone",
+   "en": "to spell it out",
+   "fr": "épeler un élément",
+   "exemple": "Could you pause to spell it out for the operator?",
+   "exemple_fr": "Pourriez-vous vous arrêter pour l’épeler à l’opérateur ?",
+   "piege": "Selon le contexte, « spell it out » peut aussi signifier expliquer clairement."
+  },
+  {
+   "id": "w271",
+   "theme": "Expressions et verbes à particule utiles au travail",
+   "en": "to follow up on",
+   "fr": "relancer ou assurer le suivi de",
+   "exemple": "I need to follow up on the supplier's revised quotation.",
+   "exemple_fr": "Je dois relancer le fournisseur au sujet de son devis révisé."
+  },
+  {
+   "id": "w272",
+   "theme": "Expressions et verbes à particule utiles au travail",
+   "en": "to carry out",
+   "fr": "effectuer",
+   "exemple": "We plan to carry out the inspection early tomorrow.",
+   "exemple_fr": "Nous prévoyons d’effectuer l’inspection tôt demain."
+  },
+  {
+   "id": "w273",
+   "theme": "Expressions et verbes à particule utiles au travail",
+   "en": "to set up",
+   "fr": "mettre en place",
+   "exemple": "We need to set up a temporary support team.",
+   "exemple_fr": "Nous devons mettre en place une équipe support temporaire."
+  },
+  {
+   "id": "w274",
+   "theme": "Expressions et verbes à particule utiles au travail",
+   "en": "to roll out",
+   "fr": "déployer progressivement",
+   "exemple": "We plan to roll out the upgrade across all regions.",
+   "exemple_fr": "Nous prévoyons de déployer progressivement la mise à niveau dans toutes les régions."
+  },
+  {
+   "id": "w275",
+   "theme": "Expressions et verbes à particule utiles au travail",
+   "en": "to sort out",
+   "fr": "résoudre ou mettre en ordre",
+   "exemple": "We need to sort out the access problem today.",
+   "exemple_fr": "Nous devons résoudre le problème d’accès aujourd’hui."
+  },
+  {
+   "id": "w276",
+   "theme": "Expressions et verbes à particule utiles au travail",
+   "en": "to look into",
+   "fr": "examiner de près",
+   "exemple": "The engineer promised to look into the recurring connection failures.",
+   "exemple_fr": "L’ingénieur a promis d’examiner les pannes de connexion récurrentes."
+  },
+  {
+   "id": "w277",
+   "theme": "Expressions et verbes à particule utiles au travail",
+   "en": "to come up with",
+   "fr": "trouver ou proposer",
+   "exemple": "We need to come up with a cheaper installation method.",
+   "exemple_fr": "Nous devons trouver une méthode d’installation moins coûteuse."
+  },
+  {
+   "id": "w278",
+   "theme": "Expressions et verbes à particule utiles au travail",
+   "en": "to catch up on",
+   "fr": "rattraper son retard sur",
+   "exemple": "I need to catch up on yesterday's project updates.",
+   "exemple_fr": "Je dois prendre connaissance des points d’avancement du projet publiés hier."
+  },
+  {
+   "id": "w279",
+   "theme": "Expressions et verbes à particule utiles au travail",
+   "en": "to hand over",
+   "fr": "transmettre ou passer le relais",
+   "exemple": "We plan to hand over the site after final testing.",
+   "exemple_fr": "Nous prévoyons de remettre le site après les tests finaux."
+  },
+  {
+   "id": "w280",
+   "theme": "Expressions et verbes à particule utiles au travail",
+   "en": "to take over",
+   "fr": "reprendre une responsabilité",
+   "exemple": "The operations team is ready to take over daily monitoring.",
+   "exemple_fr": "L’équipe d’exploitation est prête à reprendre la supervision quotidienne."
+  },
+  {
+   "id": "w281",
+   "theme": "Expressions et verbes à particule utiles au travail",
+   "en": "to back up",
+   "fr": "sauvegarder",
+   "exemple": "Remember to back up the configuration before replacing the router.",
+   "exemple_fr": "Pensez à sauvegarder la configuration avant de remplacer le routeur.",
+   "piege": "Le verbe s’écrit « back up » en deux mots ; le nom s’écrit « backup »."
+  },
+  {
+   "id": "w282",
+   "theme": "Expressions et verbes à particule utiles au travail",
+   "en": "to rule out",
+   "fr": "écarter une possibilité",
+   "exemple": "We need to rule out a power supply problem first.",
+   "exemple_fr": "Nous devons d’abord écarter un problème d’alimentation électrique."
+  },
+  {
+   "id": "w283",
+   "theme": "Expressions et verbes à particule utiles au travail",
+   "en": "to run into",
+   "fr": "rencontrer une difficulté imprévue",
+   "exemple": "We are likely to run into delays without site access.",
+   "exemple_fr": "Nous risquons de rencontrer des retards sans accès au site."
+  },
+  {
+   "id": "w284",
+   "theme": "Expressions et verbes à particule utiles au travail",
+   "en": "to deal with",
+   "fr": "traiter ou prendre en charge",
+   "exemple": "Our support team knows how to deal with urgent complaints.",
+   "exemple_fr": "Notre équipe support sait comment traiter les réclamations urgentes."
+  },
+  {
+   "id": "w285",
+   "theme": "Expressions et verbes à particule utiles au travail",
+   "en": "to point out",
+   "fr": "signaler ou faire remarquer",
+   "exemple": "I would like to point out a potential scheduling conflict.",
+   "exemple_fr": "Je voudrais signaler un conflit d’agenda potentiel."
+  },
+  {
+   "id": "w286",
+   "theme": "Expressions et verbes à particule utiles au travail",
+   "en": "to put off",
+   "fr": "remettre à plus tard",
+   "exemple": "We cannot afford to put off the safety inspection.",
+   "exemple_fr": "Nous ne pouvons pas nous permettre de remettre l’inspection de sécurité à plus tard."
+  },
+  {
+   "id": "w287",
+   "theme": "Expressions et verbes à particule utiles au travail",
+   "en": "to call off",
+   "fr": "annuler",
+   "exemple": "We had to call off the visit because of flooding.",
+   "exemple_fr": "Nous avons dû annuler la visite en raison des inondations."
+  },
+  {
+   "id": "w288",
+   "theme": "Expressions et verbes à particule utiles au travail",
+   "en": "to draw up",
+   "fr": "rédiger ou établir",
+   "exemple": "The legal team agreed to draw up a new contract.",
+   "exemple_fr": "L’équipe juridique a accepté de rédiger un nouveau contrat."
+  },
+  {
+   "id": "w289",
+   "theme": "Expressions et verbes à particule utiles au travail",
+   "en": "to sign off on",
+   "fr": "approuver formellement",
+   "exemple": "The customer needs to sign off on the final design.",
+   "exemple_fr": "Le client doit approuver formellement la conception définitive."
+  },
+  {
+   "id": "w290",
+   "theme": "Expressions et verbes à particule utiles au travail",
+   "en": "to phase out",
+   "fr": "retirer progressivement du service",
+   "exemple": "We plan to phase out the old equipment next year.",
+   "exemple_fr": "Nous prévoyons de retirer progressivement du service l’ancien matériel l’année prochaine."
+  },
+  {
+   "id": "w291",
+   "theme": "Expressions et verbes à particule utiles au travail",
+   "en": "to step in",
+   "fr": "intervenir pour aider ou remplacer",
+   "exemple": "The regional manager offered to step in during the dispute.",
+   "exemple_fr": "Le responsable régional a proposé d’intervenir pendant le différend."
+  },
+  {
+   "id": "w292",
+   "theme": "Expressions et verbes à particule utiles au travail",
+   "en": "to work around",
+   "fr": "contourner une contrainte",
+   "exemple": "We need to work around the site's limited opening hours.",
+   "exemple_fr": "Nous devons nous adapter aux horaires d’ouverture limités du site."
+  },
+  {
+   "id": "w293",
+   "theme": "Expressions et verbes à particule utiles au travail",
+   "en": "to iron out",
+   "fr": "régler les derniers détails ou difficultés",
+   "exemple": "Both teams met to iron out the remaining technical details.",
+   "exemple_fr": "Les deux équipes se sont réunies pour régler les derniers détails techniques."
+  },
+  {
+   "id": "w294",
+   "theme": "Expressions et verbes à particule utiles au travail",
+   "en": "to touch base",
+   "fr": "faire un bref point",
+   "exemple": "We agreed to touch base before the customer review tomorrow.",
+   "exemple_fr": "Nous avons convenu de faire un bref point avant la revue client de demain."
+  },
+  {
+   "id": "w295",
+   "theme": "Expressions et verbes à particule utiles au travail",
+   "en": "to keep someone in the loop",
+   "fr": "tenir quelqu’un au courant",
+   "exemple": "Remember to keep someone in the loop when plans change.",
+   "exemple_fr": "Pensez à tenir une personne concernée au courant lorsque les plans changent."
+  },
+  {
+   "id": "w296",
+   "theme": "Expressions et verbes à particule utiles au travail",
+   "en": "to be on the same page",
+   "fr": "partager la même compréhension",
+   "exemple": "We need to be on the same page before negotiations.",
+   "exemple_fr": "Nous devons partager la même compréhension avant les négociations."
+  },
+  {
+   "id": "w297",
+   "theme": "Expressions et verbes à particule utiles au travail",
+   "en": "to get the ball rolling",
+   "fr": "lancer les premières actions",
+   "exemple": "We need to get the ball rolling on supplier selection.",
+   "exemple_fr": "Nous devons lancer les premières actions pour sélectionner les fournisseurs."
+  },
+  {
+   "id": "w298",
+   "theme": "Expressions et verbes à particule utiles au travail",
+   "en": "to go the extra mile",
+   "fr": "faire un effort supplémentaire",
+   "exemple": "Our technicians agreed to go the extra mile for this customer.",
+   "exemple_fr": "Nos techniciens ont accepté de faire un effort supplémentaire pour ce client."
+  },
+  {
+   "id": "w299",
+   "theme": "Expressions et verbes à particule utiles au travail",
+   "en": "to get back to someone",
+   "fr": "revenir vers quelqu’un avec une réponse",
+   "exemple": "Remember to get back to someone after promising an update.",
+   "exemple_fr": "Pensez à revenir vers une personne après lui avoir promis des nouvelles."
+  },
+  {
+   "id": "w300",
+   "theme": "Expressions et verbes à particule utiles au travail",
+   "en": "to wrap up",
+   "fr": "terminer ou conclure",
+   "exemple": "We need to wrap up testing before the customer arrives.",
+   "exemple_fr": "Nous devons terminer les tests avant l’arrivée du client."
+  },
+  {
+   "id": "x001",
+   "theme": "Réunions et décisions",
+   "en": "to chair a meeting",
+   "niveau": "B2",
+   "fr": "présider une réunion",
+   "exemple": "I have been asked to chair a meeting about deployment risks.",
+   "exemple_fr": "On m'a demandé de présider une réunion sur les risques du déploiement."
+  },
+  {
+   "id": "x002",
+   "theme": "Réunions et décisions",
+   "en": "to set the agenda",
+   "niveau": "B2",
+   "fr": "fixer l'ordre du jour",
+   "exemple": "We need to set the agenda before inviting regional managers.",
+   "exemple_fr": "Nous devons fixer l'ordre du jour avant d'inviter les responsables régionaux."
+  },
+  {
+   "id": "x003",
+   "theme": "Réunions et décisions",
+   "en": "to circulate the minutes",
+   "niveau": "B2",
+   "fr": "diffuser le compte rendu",
+   "exemple": "Please remember to circulate the minutes after the steering committee meeting.",
+   "exemple_fr": "Pensez à diffuser le compte rendu après la réunion du comité de pilotage.",
+   "piege": "« Minutes » désigne ici le compte rendu, pas une durée."
+  },
+  {
+   "id": "x004",
+   "theme": "Réunions et décisions",
+   "en": "action items",
+   "niveau": "B2",
+   "fr": "actions à réaliser",
+   "exemple": "The action items include updating forecasts and contacting site owners.",
+   "exemple_fr": "Les actions à réaliser comprennent l'actualisation des prévisions et le contact des propriétaires des sites."
+  },
+  {
+   "id": "x005",
+   "theme": "Réunions et décisions",
+   "en": "to reach a consensus",
+   "niveau": "B2",
+   "fr": "parvenir à un consensus",
+   "exemple": "We managed to reach a consensus on the revised rollout schedule.",
+   "exemple_fr": "Nous avons réussi à parvenir à un consensus sur le calendrier de déploiement révisé."
+  },
+  {
+   "id": "x006",
+   "theme": "Réunions et décisions",
+   "en": "to put forward a proposal",
+   "niveau": "B2",
+   "fr": "présenter une proposition",
+   "exemple": "The engineering team plans to put forward a proposal tomorrow.",
+   "exemple_fr": "L'équipe d'ingénierie prévoit de présenter une proposition demain."
+  },
+  {
+   "id": "x007",
+   "theme": "Réunions et décisions",
+   "en": "to raise an objection",
+   "niveau": "B2",
+   "fr": "formuler une objection",
+   "exemple": "Anyone wishing to raise an objection should explain the operational impact.",
+   "exemple_fr": "Toute personne souhaitant formuler une objection doit expliquer les conséquences opérationnelles."
+  },
+  {
+   "id": "x008",
+   "theme": "Réunions et décisions",
+   "en": "to defer a decision",
+   "niveau": "C1",
+   "fr": "reporter une décision",
+   "exemple": "We agreed to defer a decision until procurement confirms equipment availability.",
+   "exemple_fr": "Nous avons convenu de reporter la décision jusqu'à la confirmation de la disponibilité du matériel par les achats."
+  },
+  {
+   "id": "x009",
+   "theme": "Réunions et décisions",
+   "en": "to weigh up the options",
+   "niveau": "B2",
+   "fr": "examiner les avantages et inconvénients des options",
+   "exemple": "We need to weigh up the options before selecting a subcontractor.",
+   "exemple_fr": "Nous devons examiner les avantages et inconvénients des options avant de sélectionner un sous-traitant."
+  },
+  {
+   "id": "x010",
+   "theme": "Réunions et décisions",
+   "en": "to make an informed decision",
+   "niveau": "B2",
+   "fr": "prendre une décision éclairée",
+   "exemple": "Reliable coverage data helps us to make an informed decision.",
+   "exemple_fr": "Des données de couverture fiables nous aident à prendre une décision éclairée."
+  },
+  {
+   "id": "x011",
+   "theme": "Réunions et décisions",
+   "en": "to seek clarification",
+   "niveau": "B2",
+   "fr": "demander des précisions",
+   "exemple": "Participants are encouraged to seek clarification before approving the budget.",
+   "exemple_fr": "Les participants sont encouragés à demander des précisions avant d'approuver le budget."
+  },
+  {
+   "id": "x012",
+   "theme": "Réunions et décisions",
+   "en": "to bring up a point",
+   "niveau": "B2",
+   "fr": "soulever un point",
+   "exemple": "I would like to bring up a point before we vote.",
+   "exemple_fr": "J'aimerais soulever un point avant que nous passions au vote."
+  },
+  {
+   "id": "x013",
+   "theme": "Réunions et décisions",
+   "en": "to move on to",
+   "niveau": "B2",
+   "fr": "passer à",
+   "exemple": "We are ready to move on to the next agenda item.",
+   "exemple_fr": "Nous sommes prêts à passer au point suivant de l'ordre du jour."
+  },
+  {
+   "id": "x014",
+   "theme": "Réunions et décisions",
+   "en": "to sum up",
+   "niveau": "B2",
+   "fr": "résumer",
+   "exemple": "Allow me to sum up the decisions before we close.",
+   "exemple_fr": "Permettez-moi de résumer les décisions avant de terminer."
+  },
+  {
+   "id": "x015",
+   "theme": "Réunions et décisions",
+   "en": "to have the final say",
+   "niveau": "C1",
+   "fr": "avoir le dernier mot",
+   "exemple": "The sponsor expects to have the final say on major changes.",
+   "exemple_fr": "Le sponsor compte avoir le dernier mot sur les changements majeurs."
+  },
+  {
+   "id": "x016",
+   "theme": "Réunions et décisions",
+   "en": "to give the go-ahead",
+   "niveau": "B2",
+   "fr": "donner le feu vert",
+   "exemple": "We expect the board to give the go-ahead next week.",
+   "exemple_fr": "Nous attendons le feu vert du conseil la semaine prochaine."
+  },
+  {
+   "id": "x017",
+   "theme": "Réunions et décisions",
+   "en": "to put a decision on hold",
+   "niveau": "B2",
+   "fr": "suspendre une décision",
+   "exemple": "Legal concerns forced us to put a decision on hold.",
+   "exemple_fr": "Des questions juridiques nous ont obligés à suspendre une décision."
+  },
+  {
+   "id": "x018",
+   "theme": "Réunions et décisions",
+   "en": "to challenge an assumption",
+   "niveau": "C1",
+   "fr": "remettre une hypothèse en question",
+   "exemple": "The review gives everyone an opportunity to challenge an assumption.",
+   "exemple_fr": "La revue donne à chacun l'occasion de remettre une hypothèse en question."
+  },
+  {
+   "id": "x019",
+   "theme": "Réunions et décisions",
+   "en": "to rule out an option",
+   "niveau": "B2",
+   "fr": "écarter une option",
+   "exemple": "We cannot afford to rule out an option without technical evidence.",
+   "exemple_fr": "Nous ne pouvons pas écarter une option sans éléments techniques."
+  },
+  {
+   "id": "x020",
+   "theme": "Réunions et décisions",
+   "en": "to take stock of",
+   "niveau": "C1",
+   "fr": "faire le point sur",
+   "exemple": "We should pause to take stock of progress across all regions.",
+   "exemple_fr": "Nous devrions prendre le temps de faire le point sur l'avancement dans toutes les régions."
+  },
+  {
+   "id": "x021",
+   "theme": "Réunions et décisions",
+   "en": "a casting vote",
+   "niveau": "C1",
+   "fr": "une voix prépondérante",
+   "exemple": "Under these rules, the chair has a casting vote.",
+   "exemple_fr": "Selon ces règles, la présidence dispose d'une voix prépondérante."
+  },
+  {
+   "id": "x022",
+   "theme": "Réunions et décisions",
+   "en": "a standing agenda item",
+   "niveau": "C1",
+   "fr": "un point permanent à l'ordre du jour",
+   "exemple": "Site safety remains a standing agenda item at every review.",
+   "exemple_fr": "La sécurité des sites reste un point permanent à l'ordre du jour de chaque revue."
+  },
+  {
+   "id": "x023",
+   "theme": "Réunions et décisions",
+   "en": "to record a dissenting view",
+   "niveau": "C1",
+   "fr": "consigner un avis divergent",
+   "exemple": "The secretary agreed to record a dissenting view in the minutes.",
+   "exemple_fr": "La personne chargée du secrétariat a accepté de consigner un avis divergent dans le compte rendu."
+  },
+  {
+   "id": "x024",
+   "theme": "Réunions et décisions",
+   "en": "to draw a distinction",
+   "niveau": "C1",
+   "fr": "établir une distinction",
+   "exemple": "We need to draw a distinction between approval and implementation.",
+   "exemple_fr": "Nous devons établir une distinction entre l'approbation et la mise en œuvre."
+  },
+  {
+   "id": "x025",
+   "theme": "Réunions et décisions",
+   "en": "to adjourn the meeting",
+   "niveau": "C1",
+   "fr": "suspendre ou lever la séance",
+   "exemple": "The chair proposed to adjourn the meeting until Friday morning.",
+   "exemple_fr": "La présidence a proposé de suspendre la séance jusqu'à vendredi matin."
+  },
+  {
+   "id": "x026",
+   "theme": "Gestion des priorités",
+   "en": "to meet a deadline",
+   "niveau": "B2",
+   "fr": "respecter une échéance",
+   "exemple": "We need additional technicians to meet a deadline this tight.",
+   "exemple_fr": "Nous avons besoin de techniciens supplémentaires pour respecter une échéance aussi serrée."
+  },
+  {
+   "id": "x027",
+   "theme": "Gestion des priorités",
+   "en": "to juggle competing priorities",
+   "niveau": "C1",
+   "fr": "composer avec des priorités concurrentes",
+   "exemple": "Regional managers have to juggle competing priorities during peak deployment periods.",
+   "exemple_fr": "Les responsables régionaux doivent composer avec des priorités concurrentes pendant les pics de déploiement."
+  },
+  {
+   "id": "x028",
+   "theme": "Gestion des priorités",
+   "en": "to allocate resources",
+   "niveau": "B2",
+   "fr": "affecter des ressources",
+   "exemple": "We need to allocate resources according to each region's workload.",
+   "exemple_fr": "Nous devons affecter les ressources selon la charge de travail de chaque région."
+  },
+  {
+   "id": "x029",
+   "theme": "Gestion des priorités",
+   "en": "to set realistic targets",
+   "niveau": "B2",
+   "fr": "fixer des objectifs réalistes",
+   "exemple": "Accurate capacity estimates help us to set realistic targets.",
+   "exemple_fr": "Des estimations fiables de capacité nous aident à fixer des objectifs réalistes."
+  },
+  {
+   "id": "x030",
+   "theme": "Gestion des priorités",
+   "en": "to stay on track",
+   "niveau": "B2",
+   "fr": "rester dans les délais et objectifs prévus",
+   "exemple": "The team needs weekly updates to stay on track.",
+   "exemple_fr": "L'équipe a besoin de points hebdomadaires pour respecter les délais et objectifs prévus."
+  },
+  {
+   "id": "x031",
+   "theme": "Gestion des priorités",
+   "en": "to fall behind schedule",
+   "niveau": "B2",
+   "fr": "prendre du retard sur le planning",
+   "exemple": "Permit delays caused several installation teams to fall behind schedule.",
+   "exemple_fr": "Les retards d'autorisation ont fait prendre du retard à plusieurs équipes d'installation."
+  },
+  {
+   "id": "x032",
+   "theme": "Gestion des priorités",
+   "en": "to bring a deadline forward",
+   "niveau": "B2",
+   "fr": "avancer une échéance",
+   "exemple": "The customer asked us to bring a deadline forward.",
+   "exemple_fr": "Le client nous a demandé d'avancer une échéance.",
+   "piege": "« Bring forward » avance une date ; « push back » la repousse."
+  },
+  {
+   "id": "x033",
+   "theme": "Gestion des priorités",
+   "en": "to push back a deadline",
+   "niveau": "B2",
+   "fr": "repousser une échéance",
+   "exemple": "Equipment shortages forced us to push back a deadline.",
+   "exemple_fr": "Les pénuries de matériel nous ont obligés à repousser une échéance."
+  },
+  {
+   "id": "x034",
+   "theme": "Gestion des priorités",
+   "en": "to clear the backlog",
+   "niveau": "B2",
+   "fr": "résorber le travail en attente",
+   "exemple": "We hired temporary support to clear the backlog before launch.",
+   "exemple_fr": "Nous avons recruté un renfort temporaire pour résorber le travail en attente avant le lancement."
+  },
+  {
+   "id": "x035",
+   "theme": "Gestion des priorités",
+   "en": "to identify dependencies",
+   "niveau": "B2",
+   "fr": "identifier les dépendances entre tâches",
+   "exemple": "The planning workshop aims to identify dependencies between construction and testing.",
+   "exemple_fr": "L'atelier de planification vise à identifier les dépendances entre les travaux et les tests."
+  },
+  {
+   "id": "x036",
+   "theme": "Gestion des priorités",
+   "en": "the critical path",
+   "niveau": "C1",
+   "fr": "le chemin critique",
+   "exemple": "A delayed permit now threatens the critical path for deployment.",
+   "exemple_fr": "Une autorisation retardée menace désormais le chemin critique du déploiement."
+  },
+  {
+   "id": "x037",
+   "theme": "Gestion des priorités",
+   "en": "to build in a buffer",
+   "niveau": "C1",
+   "fr": "prévoir une marge de sécurité",
+   "exemple": "We decided to build in a buffer for weather disruptions.",
+   "exemple_fr": "Nous avons décidé de prévoir une marge pour les perturbations météorologiques."
+  },
+  {
+   "id": "x038",
+   "theme": "Gestion des priorités",
+   "en": "to free up capacity",
+   "niveau": "B2",
+   "fr": "libérer de la capacité",
+   "exemple": "Automating routine checks should help to free up capacity.",
+   "exemple_fr": "L'automatisation des contrôles courants devrait contribuer à libérer de la capacité."
+  },
+  {
+   "id": "x039",
+   "theme": "Gestion des priorités",
+   "en": "to streamline the workflow",
+   "niveau": "C1",
+   "fr": "simplifier et fluidifier le processus de travail",
+   "exemple": "The new approval process aims to streamline the workflow.",
+   "exemple_fr": "Le nouveau processus d'approbation vise à fluidifier le travail."
+  },
+  {
+   "id": "x040",
+   "theme": "Gestion des priorités",
+   "en": "to keep scope creep in check",
+   "niveau": "C1",
+   "fr": "maîtriser la dérive du périmètre",
+   "exemple": "Clear acceptance criteria help to keep scope creep in check.",
+   "exemple_fr": "Des critères de réception clairs aident à maîtriser la dérive du périmètre."
+  },
+  {
+   "id": "x041",
+   "theme": "Gestion des priorités",
+   "en": "to reassess priorities",
+   "niveau": "B2",
+   "fr": "réévaluer les priorités",
+   "exemple": "Unexpected network failures forced the team to reassess priorities.",
+   "exemple_fr": "Des pannes réseau imprévues ont obligé l'équipe à réévaluer ses priorités."
+  },
+  {
+   "id": "x042",
+   "theme": "Gestion des priorités",
+   "en": "to fast-track approval",
+   "niveau": "C1",
+   "fr": "accélérer la procédure d'approbation",
+   "exemple": "The sponsor agreed to fast-track approval for replacement equipment.",
+   "exemple_fr": "Le sponsor a accepté d'accélérer l'approbation du matériel de remplacement."
+  },
+  {
+   "id": "x043",
+   "theme": "Gestion des priorités",
+   "en": "to put something on the back burner",
+   "niveau": "C1",
+   "fr": "mettre quelque chose au second plan",
+   "exemple": "We sometimes need to put something on the back burner.",
+   "exemple_fr": "Nous devons parfois mettre quelque chose au second plan."
+  },
+  {
+   "id": "x044",
+   "theme": "Gestion des priorités",
+   "en": "to balance short-term needs with long-term goals",
+   "niveau": "C1",
+   "fr": "concilier les besoins immédiats et les objectifs à long terme",
+   "exemple": "Managers need to balance short-term needs with long-term goals during planning.",
+   "exemple_fr": "Les responsables doivent concilier les besoins immédiats et les objectifs à long terme lors de la planification."
+  },
+  {
+   "id": "x045",
+   "theme": "Gestion des priorités",
+   "en": "to work against the clock",
+   "niveau": "B2",
+   "fr": "travailler contre la montre",
+   "exemple": "Engineers had to work against the clock before the maintenance window closed.",
+   "exemple_fr": "Les ingénieurs ont dû travailler contre la montre avant la fin de la fenêtre de maintenance."
+  },
+  {
+   "id": "x046",
+   "theme": "Gestion des priorités",
+   "en": "a tight turnaround",
+   "niveau": "C1",
+   "fr": "un délai d'exécution très court",
+   "exemple": "The revised design requires a tight turnaround from engineering.",
+   "exemple_fr": "La conception révisée impose un délai d'exécution très court à l'ingénierie."
+  },
+  {
+   "id": "x047",
+   "theme": "Gestion des priorités",
+   "en": "to sequence the tasks",
+   "niveau": "B2",
+   "fr": "ordonner les tâches",
+   "exemple": "We need to sequence the tasks around equipment delivery dates.",
+   "exemple_fr": "Nous devons ordonner les tâches en fonction des dates de livraison du matériel."
+  },
+  {
+   "id": "x048",
+   "theme": "Gestion des priorités",
+   "en": "to ring-fence resources",
+   "niveau": "C1",
+   "fr": "réserver des ressources à un usage précis",
+   "exemple": "The director agreed to ring-fence resources for urgent network repairs.",
+   "exemple_fr": "Le directeur a accepté de réserver des ressources aux réparations urgentes du réseau."
+  },
+  {
+   "id": "x049",
+   "theme": "Gestion des priorités",
+   "en": "to make up for lost time",
+   "niveau": "B2",
+   "fr": "rattraper le temps perdu",
+   "exemple": "Additional crews helped us to make up for lost time.",
+   "exemple_fr": "Des équipes supplémentaires nous ont aidés à rattraper le temps perdu."
+  },
+  {
+   "id": "x050",
+   "theme": "Gestion des priorités",
+   "en": "to distinguish the urgent from the important",
+   "niveau": "C1",
+   "fr": "distinguer l'urgent de l'important",
+   "exemple": "Weekly planning helps us to distinguish the urgent from the important.",
+   "exemple_fr": "La planification hebdomadaire nous aide à distinguer l'urgent de l'important."
+  },
+  {
+   "id": "x051",
+   "theme": "Relations clients",
+   "en": "to manage expectations",
+   "niveau": "B2",
+   "fr": "encadrer les attentes",
+   "exemple": "We need to manage expectations before discussing the installation date.",
+   "exemple_fr": "Nous devons encadrer les attentes avant de discuter de la date d'installation."
+  },
+  {
+   "id": "x052",
+   "theme": "Relations clients",
+   "en": "to build rapport",
+   "niveau": "C1",
+   "fr": "établir une relation de confiance",
+   "exemple": "Regular site visits help our engineers to build rapport.",
+   "exemple_fr": "Des visites régulières sur site aident nos ingénieurs à établir une relation de confiance."
+  },
+  {
+   "id": "x053",
+   "theme": "Relations clients",
+   "en": "to address a concern",
+   "niveau": "B2",
+   "fr": "répondre à une préoccupation",
+   "exemple": "The account manager called to address a concern about reliability.",
+   "exemple_fr": "Le responsable de compte a appelé pour répondre à une préoccupation concernant la fiabilité."
+  },
+  {
+   "id": "x054",
+   "theme": "Relations clients",
+   "en": "to handle a complaint",
+   "niveau": "B2",
+   "fr": "traiter une réclamation",
+   "exemple": "Our support team knows how to handle a complaint professionally.",
+   "exemple_fr": "Notre équipe d'assistance sait traiter une réclamation avec professionnalisme."
+  },
+  {
+   "id": "x055",
+   "theme": "Relations clients",
+   "en": "to follow up on a request",
+   "niveau": "B2",
+   "fr": "donner suite à une demande",
+   "exemple": "I am calling to follow up on a request for coverage maps.",
+   "exemple_fr": "J'appelle pour donner suite à une demande de cartes de couverture."
+  },
+  {
+   "id": "x056",
+   "theme": "Relations clients",
+   "en": "to keep the client informed",
+   "niveau": "B2",
+   "fr": "tenir le client informé",
+   "exemple": "We agreed to keep the client informed throughout the migration.",
+   "exemple_fr": "Nous avons convenu de tenir le client informé pendant toute la migration."
+  },
+  {
+   "id": "x057",
+   "theme": "Relations clients",
+   "en": "to deliver on a promise",
+   "niveau": "B2",
+   "fr": "tenir une promesse",
+   "exemple": "Every department must cooperate to deliver on a promise this ambitious.",
+   "exemple_fr": "Tous les services doivent coopérer pour tenir une promesse aussi ambitieuse."
+  },
+  {
+   "id": "x058",
+   "theme": "Relations clients",
+   "en": "to exceed expectations",
+   "niveau": "B2",
+   "fr": "dépasser les attentes",
+   "exemple": "The installation team worked hard to exceed expectations on service quality.",
+   "exemple_fr": "L'équipe d'installation s'est mobilisée pour dépasser les attentes en matière de qualité de service."
+  },
+  {
+   "id": "x059",
+   "theme": "Relations clients",
+   "en": "to establish common ground",
+   "niveau": "C1",
+   "fr": "trouver un terrain d'entente",
+   "exemple": "We started by trying to establish common ground on service priorities.",
+   "exemple_fr": "Nous avons commencé par chercher un terrain d'entente sur les priorités de service."
+  },
+  {
+   "id": "x060",
+   "theme": "Relations clients",
+   "en": "to clarify requirements",
+   "niveau": "B2",
+   "fr": "préciser les exigences",
+   "exemple": "A technical workshop will help us to clarify requirements.",
+   "exemple_fr": "Un atelier technique nous aidera à préciser les exigences."
+  },
+  {
+   "id": "x061",
+   "theme": "Relations clients",
+   "en": "to negotiate terms",
+   "niveau": "B2",
+   "fr": "négocier les conditions",
+   "exemple": "The procurement team will meet suppliers to negotiate terms.",
+   "exemple_fr": "L'équipe achats rencontrera les fournisseurs pour négocier les conditions."
+  },
+  {
+   "id": "x062",
+   "theme": "Relations clients",
+   "en": "to reach a compromise",
+   "niveau": "B2",
+   "fr": "parvenir à un compromis",
+   "exemple": "Both parties need flexibility to reach a compromise on delivery.",
+   "exemple_fr": "Les deux parties doivent faire preuve de souplesse pour parvenir à un compromis sur la livraison."
+  },
+  {
+   "id": "x063",
+   "theme": "Relations clients",
+   "en": "to retain a client",
+   "niveau": "B2",
+   "fr": "fidéliser ou conserver un client",
+   "exemple": "Resolving recurring faults quickly can help to retain a client.",
+   "exemple_fr": "Résoudre rapidement les pannes récurrentes peut aider à conserver un client."
+  },
+  {
+   "id": "x064",
+   "theme": "Relations clients",
+   "en": "to rebuild trust",
+   "niveau": "B2",
+   "fr": "rétablir la confiance",
+   "exemple": "We need transparent progress reports to rebuild trust after the outage.",
+   "exemple_fr": "Nous avons besoin de rapports d'avancement transparents pour rétablir la confiance après la panne."
+  },
+  {
+   "id": "x065",
+   "theme": "Relations clients",
+   "en": "to acknowledge frustration",
+   "niveau": "C1",
+   "fr": "reconnaître la frustration exprimée",
+   "exemple": "Support staff should learn to acknowledge frustration without making unrealistic promises.",
+   "exemple_fr": "Le personnel d'assistance doit apprendre à reconnaître la frustration sans faire de promesses irréalistes."
+  },
+  {
+   "id": "x066",
+   "theme": "Relations clients",
+   "en": "to offer reassurance",
+   "niveau": "B2",
+   "fr": "apporter des éléments rassurants",
+   "exemple": "The project lead called to offer reassurance about service continuity.",
+   "exemple_fr": "Le responsable du projet a appelé pour rassurer sur la continuité du service."
+  },
+  {
+   "id": "x067",
+   "theme": "Relations clients",
+   "en": "to tailor the solution",
+   "niveau": "C1",
+   "fr": "adapter la solution aux besoins",
+   "exemple": "We need more information to tailor the solution effectively.",
+   "exemple_fr": "Nous avons besoin de davantage d'informations pour adapter efficacement la solution."
+  },
+  {
+   "id": "x068",
+   "theme": "Relations clients",
+   "en": "to agree on next steps",
+   "niveau": "B2",
+   "fr": "convenir des prochaines étapes",
+   "exemple": "Let us arrange a call to agree on next steps.",
+   "exemple_fr": "Organisons un appel pour convenir des prochaines étapes."
+  },
+  {
+   "id": "x069",
+   "theme": "Relations clients",
+   "en": "a single point of contact",
+   "niveau": "B2",
+   "fr": "un interlocuteur unique",
+   "exemple": "Each customer receives a single point of contact during deployment.",
+   "exemple_fr": "Chaque client dispose d'un interlocuteur unique pendant le déploiement."
+  },
+  {
+   "id": "x070",
+   "theme": "Relations clients",
+   "en": "a service-level agreement",
+   "niveau": "C1",
+   "fr": "un accord sur les niveaux de service",
+   "exemple": "The contract includes a service-level agreement covering response times.",
+   "exemple_fr": "Le contrat comprend un accord sur les niveaux de service couvrant les délais de réponse."
+  },
+  {
+   "id": "x071",
+   "theme": "Relations clients",
+   "en": "to escalate an issue",
+   "niveau": "B2",
+   "fr": "faire remonter un problème au niveau approprié",
+   "exemple": "Please explain when to escalate an issue to senior management.",
+   "exemple_fr": "Veuillez expliquer quand faire remonter un problème à la direction.",
+   "piege": "Dans ce contexte, « escalate » signifie faire remonter un problème, pas nécessairement l'aggraver."
+  },
+  {
+   "id": "x072",
+   "theme": "Relations clients",
+   "en": "to resolve a dispute",
+   "niveau": "B2",
+   "fr": "résoudre un différend",
+   "exemple": "Both teams appointed representatives to resolve a dispute over billing.",
+   "exemple_fr": "Les deux équipes ont désigné des représentants pour résoudre un différend de facturation."
+  },
+  {
+   "id": "x073",
+   "theme": "Relations clients",
+   "en": "to secure buy-in",
+   "niveau": "C1",
+   "fr": "obtenir l'adhésion",
+   "exemple": "Early demonstrations helped us to secure buy-in from the customer.",
+   "exemple_fr": "Les premières démonstrations nous ont aidés à obtenir l'adhésion du client."
+  },
+  {
+   "id": "x074",
+   "theme": "Relations clients",
+   "en": "to honour a commitment",
+   "niveau": "C1",
+   "fr": "respecter un engagement",
+   "exemple": "We rearranged the installation schedule to honour a commitment.",
+   "exemple_fr": "Nous avons réorganisé le calendrier d'installation pour respecter un engagement."
+  },
+  {
+   "id": "x075",
+   "theme": "Relations clients",
+   "en": "to draw the line at",
+   "niveau": "C1",
+   "fr": "fixer une limite à",
+   "exemple": "We have to draw the line at requests that compromise safety.",
+   "exemple_fr": "Nous devons fixer une limite aux demandes qui compromettent la sécurité."
+  },
+  {
+   "id": "x076",
+   "theme": "Écrit pro",
+   "en": "further to our discussion",
+   "niveau": "C1",
+   "fr": "à la suite de notre échange",
+   "exemple": "I am writing further to our discussion about site access.",
+   "exemple_fr": "Je vous écris à la suite de notre échange sur l'accès au site."
+  },
+  {
+   "id": "x077",
+   "theme": "Écrit pro",
+   "en": "for your reference",
+   "niveau": "B2",
+   "fr": "pour information ou consultation",
+   "exemple": "I have attached the updated network diagram for your reference.",
+   "exemple_fr": "J'ai joint le schéma réseau actualisé pour consultation."
+  },
+  {
+   "id": "x078",
+   "theme": "Écrit pro",
+   "en": "for the avoidance of doubt",
+   "niveau": "C1",
+   "fr": "pour lever toute ambiguïté",
+   "exemple": "The revised clause states, for the avoidance of doubt, that testing is mandatory.",
+   "exemple_fr": "La clause révisée précise, pour lever toute ambiguïté, que les tests sont obligatoires."
+  },
+  {
+   "id": "x079",
+   "theme": "Écrit pro",
+   "en": "subject to approval",
+   "niveau": "B2",
+   "fr": "sous réserve d'approbation",
+   "exemple": "The proposed installation date remains subject to approval by operations.",
+   "exemple_fr": "La date d'installation proposée reste soumise à l'approbation des opérations."
+  },
+  {
+   "id": "x080",
+   "theme": "Écrit pro",
+   "en": "at your earliest convenience",
+   "niveau": "B2",
+   "fr": "dès que cela vous sera possible",
+   "exemple": "Please return the signed acceptance form at your earliest convenience.",
+   "exemple_fr": "Veuillez retourner le formulaire de réception signé dès que cela vous sera possible."
+  },
+  {
+   "id": "x081",
+   "theme": "Écrit pro",
+   "en": "to acknowledge receipt",
+   "niveau": "B2",
+   "fr": "accuser réception",
+   "exemple": "Please reply to acknowledge receipt of the revised technical specifications.",
+   "exemple_fr": "Veuillez répondre pour accuser réception des spécifications techniques révisées."
+  },
+  {
+   "id": "x082",
+   "theme": "Écrit pro",
+   "en": "to provide an update",
+   "niveau": "B2",
+   "fr": "communiquer un point d'avancement",
+   "exemple": "I am writing to provide an update on deployment progress.",
+   "exemple_fr": "Je vous écris pour faire le point sur l'avancement du déploiement."
+  },
+  {
+   "id": "x083",
+   "theme": "Écrit pro",
+   "en": "to outline the rationale",
+   "niveau": "C1",
+   "fr": "présenter les raisons d'un choix",
+   "exemple": "The briefing aims to outline the rationale behind the redesign.",
+   "exemple_fr": "La note vise à présenter les raisons de la nouvelle conception."
+  },
+  {
+   "id": "x084",
+   "theme": "Écrit pro",
+   "en": "to draw your attention to",
+   "niveau": "B2",
+   "fr": "attirer votre attention sur",
+   "exemple": "I would like to draw your attention to the revised deadline.",
+   "exemple_fr": "Je souhaite attirer votre attention sur l'échéance révisée."
+  },
+  {
+   "id": "x085",
+   "theme": "Écrit pro",
+   "en": "to set out the requirements",
+   "niveau": "B2",
+   "fr": "exposer les exigences",
+   "exemple": "The appendix aims to set out the requirements for site acceptance.",
+   "exemple_fr": "L'annexe vise à exposer les exigences de réception du site."
+  },
+  {
+   "id": "x086",
+   "theme": "Écrit pro",
+   "en": "to amend the wording",
+   "niveau": "C1",
+   "fr": "modifier la formulation",
+   "exemple": "Legal asked us to amend the wording before signature.",
+   "exemple_fr": "Le service juridique nous a demandé de modifier la formulation avant signature."
+  },
+  {
+   "id": "x087",
+   "theme": "Écrit pro",
+   "en": "to substantiate a claim",
+   "niveau": "C1",
+   "fr": "étayer une affirmation",
+   "exemple": "You need reliable measurements to substantiate a claim about performance.",
+   "exemple_fr": "Il faut des mesures fiables pour étayer une affirmation sur les performances."
+  },
+  {
+   "id": "x088",
+   "theme": "Écrit pro",
+   "en": "to attach supporting documents",
+   "niveau": "B2",
+   "fr": "joindre des pièces justificatives",
+   "exemple": "Remember to attach supporting documents when submitting the change request.",
+   "exemple_fr": "Pensez à joindre les pièces justificatives lors du dépôt de la demande de modification."
+  },
+  {
+   "id": "x089",
+   "theme": "Écrit pro",
+   "en": "as agreed",
+   "niveau": "B2",
+   "fr": "comme convenu",
+   "exemple": "We have updated the delivery schedule as agreed during yesterday's call.",
+   "exemple_fr": "Nous avons actualisé le calendrier de livraison comme convenu lors de l'appel d'hier."
+  },
+  {
+   "id": "x090",
+   "theme": "Écrit pro",
+   "en": "with regard to",
+   "niveau": "B2",
+   "fr": "concernant",
+   "exemple": "We need your confirmation with regard to the proposed maintenance window.",
+   "exemple_fr": "Nous avons besoin de votre confirmation concernant la fenêtre de maintenance proposée."
+  },
+  {
+   "id": "x091",
+   "theme": "Écrit pro",
+   "en": "in light of",
+   "niveau": "C1",
+   "fr": "compte tenu de",
+   "exemple": "We revised the forecast in light of recent equipment shortages.",
+   "exemple_fr": "Nous avons révisé les prévisions compte tenu des récentes pénuries de matériel."
+  },
+  {
+   "id": "x092",
+   "theme": "Écrit pro",
+   "en": "on the understanding that",
+   "niveau": "C1",
+   "fr": "étant entendu que",
+   "exemple": "We approved overtime on the understanding that safety procedures remain unchanged.",
+   "exemple_fr": "Nous avons approuvé les heures supplémentaires, étant entendu que les procédures de sécurité restent inchangées."
+  },
+  {
+   "id": "x093",
+   "theme": "Écrit pro",
+   "en": "unless otherwise stated",
+   "niveau": "B2",
+   "fr": "sauf indication contraire",
+   "exemple": "All delivery estimates exclude public holidays unless otherwise stated.",
+   "exemple_fr": "Toutes les estimations de livraison excluent les jours fériés, sauf indication contraire."
+  },
+  {
+   "id": "x094",
+   "theme": "Écrit pro",
+   "en": "as a matter of urgency",
+   "niveau": "C1",
+   "fr": "de toute urgence",
+   "exemple": "Please review the revised access procedure as a matter of urgency.",
+   "exemple_fr": "Veuillez examiner la procédure d'accès révisée de toute urgence."
+  },
+  {
+   "id": "x095",
+   "theme": "Écrit pro",
+   "en": "to put the agreement in writing",
+   "niveau": "B2",
+   "fr": "formaliser l'accord par écrit",
+   "exemple": "Both parties agreed to put the agreement in writing.",
+   "exemple_fr": "Les deux parties ont convenu de formaliser l'accord par écrit."
+  },
+  {
+   "id": "x096",
+   "theme": "Écrit pro",
+   "en": "to copy someone in",
+   "niveau": "B2",
+   "fr": "mettre quelqu'un en copie",
+   "exemple": "Please remember to copy someone in from the operations team.",
+   "exemple_fr": "Pensez à mettre en copie une personne de l'équipe des opérations."
+  },
+  {
+   "id": "x097",
+   "theme": "Écrit pro",
+   "en": "a concise executive summary",
+   "niveau": "C1",
+   "fr": "une synthèse concise destinée à la direction",
+   "exemple": "The report opens with a concise executive summary for sponsors.",
+   "exemple_fr": "Le rapport commence par une synthèse concise destinée aux sponsors."
+  },
+  {
+   "id": "x098",
+   "theme": "Écrit pro",
+   "en": "a clear audit trail",
+   "niveau": "C1",
+   "fr": "une traçabilité claire des opérations",
+   "exemple": "Recording each approval creates a clear audit trail for reviewers.",
+   "exemple_fr": "Consigner chaque approbation assure une traçabilité claire pour les personnes chargées de la revue."
+  },
+  {
+   "id": "x099",
+   "theme": "Écrit pro",
+   "en": "to flag a discrepancy",
+   "niveau": "C1",
+   "fr": "signaler une incohérence ou un écart",
+   "exemple": "I am writing to flag a discrepancy in the invoice.",
+   "exemple_fr": "Je vous écris pour signaler une incohérence dans la facture."
+  },
+  {
+   "id": "x100",
+   "theme": "Écrit pro",
+   "en": "to supersede a previous version",
+   "niveau": "C1",
+   "fr": "remplacer une version précédente qui devient caduque",
+   "exemple": "This document is intended to supersede a previous version circulated internally.",
+   "exemple_fr": "Ce document est destiné à remplacer une version précédente diffusée en interne."
+  },
+  {
+   "id": "x101",
+   "theme": "Management et équipe",
+   "en": "to delegate responsibility",
+   "niveau": "B2",
+   "fr": "déléguer une responsabilité",
+   "exemple": "Team leaders need to delegate responsibility while maintaining appropriate oversight.",
+   "exemple_fr": "Les responsables d'équipe doivent déléguer des responsabilités tout en maintenant une supervision adaptée."
+  },
+  {
+   "id": "x102",
+   "theme": "Management et équipe",
+   "en": "to hold someone accountable",
+   "niveau": "C1",
+   "fr": "demander à quelqu'un de rendre des comptes",
+   "exemple": "Clear ownership allows us to hold someone accountable for each deliverable.",
+   "exemple_fr": "Une attribution claire des responsabilités permet de demander des comptes pour chaque livrable."
+  },
+  {
+   "id": "x103",
+   "theme": "Management et équipe",
+   "en": "to empower team members",
+   "niveau": "C1",
+   "fr": "donner aux membres de l'équipe les moyens d'agir",
+   "exemple": "The new framework aims to empower team members to resolve issues.",
+   "exemple_fr": "Le nouveau cadre vise à donner aux membres de l'équipe les moyens de résoudre les problèmes."
+  },
+  {
+   "id": "x104",
+   "theme": "Management et équipe",
+   "en": "to provide constructive feedback",
+   "niveau": "B2",
+   "fr": "faire un retour constructif",
+   "exemple": "Managers should learn to provide constructive feedback after site inspections.",
+   "exemple_fr": "Les responsables doivent apprendre à faire des retours constructifs après les inspections de site."
+  },
+  {
+   "id": "x105",
+   "theme": "Management et équipe",
+   "en": "to recognise individual contributions",
+   "niveau": "B2",
+   "fr": "reconnaître les contributions individuelles",
+   "exemple": "We use monthly reviews to recognise individual contributions to delivery.",
+   "exemple_fr": "Nous utilisons les revues mensuelles pour reconnaître les contributions individuelles à la réalisation du projet."
+  },
+  {
+   "id": "x106",
+   "theme": "Management et équipe",
+   "en": "to foster collaboration",
+   "niveau": "C1",
+   "fr": "favoriser la collaboration",
+   "exemple": "Shared planning sessions help to foster collaboration between regional teams.",
+   "exemple_fr": "Des séances de planification communes favorisent la collaboration entre équipes régionales."
+  },
+  {
+   "id": "x107",
+   "theme": "Management et équipe",
+   "en": "to resolve interpersonal conflict",
+   "niveau": "C1",
+   "fr": "résoudre un conflit entre personnes",
+   "exemple": "Supervisors receive training to resolve interpersonal conflict before it escalates.",
+   "exemple_fr": "Les responsables reçoivent une formation pour résoudre les conflits avant qu'ils ne s'aggravent."
+  },
+  {
+   "id": "x108",
+   "theme": "Management et équipe",
+   "en": "to lead by example",
+   "niveau": "B2",
+   "fr": "montrer l'exemple",
+   "exemple": "Site managers must continue to lead by example on safety.",
+   "exemple_fr": "Les responsables de site doivent continuer à montrer l'exemple en matière de sécurité."
+  },
+  {
+   "id": "x109",
+   "theme": "Management et équipe",
+   "en": "to set clear boundaries",
+   "niveau": "B2",
+   "fr": "fixer des limites claires",
+   "exemple": "Remote teams need to set clear boundaries around working hours.",
+   "exemple_fr": "Les équipes à distance doivent fixer des limites claires concernant les horaires de travail."
+  },
+  {
+   "id": "x110",
+   "theme": "Management et équipe",
+   "en": "to distribute the workload",
+   "niveau": "B2",
+   "fr": "répartir la charge de travail",
+   "exemple": "We need to distribute the workload fairly across installation crews.",
+   "exemple_fr": "Nous devons répartir équitablement la charge de travail entre les équipes d'installation."
+  },
+  {
+   "id": "x111",
+   "theme": "Management et équipe",
+   "en": "to address underperformance",
+   "niveau": "C1",
+   "fr": "traiter une insuffisance de performance",
+   "exemple": "The manager arranged coaching to address underperformance in technical reporting.",
+   "exemple_fr": "Le responsable a organisé un accompagnement pour remédier aux insuffisances dans les rapports techniques."
+  },
+  {
+   "id": "x112",
+   "theme": "Management et équipe",
+   "en": "to boost morale",
+   "niveau": "B2",
+   "fr": "remonter le moral",
+   "exemple": "Celebrating completed milestones can help to boost morale during deployment.",
+   "exemple_fr": "Célébrer les jalons atteints peut contribuer à remonter le moral pendant le déploiement."
+  },
+  {
+   "id": "x113",
+   "theme": "Management et équipe",
+   "en": "to nurture talent",
+   "niveau": "C1",
+   "fr": "faire grandir les talents",
+   "exemple": "Experienced engineers mentor junior colleagues to nurture talent within operations.",
+   "exemple_fr": "Des ingénieurs expérimentés accompagnent leurs collègues débutants pour développer les talents au sein des opérations."
+  },
+  {
+   "id": "x114",
+   "theme": "Management et équipe",
+   "en": "to bridge the skills gap",
+   "niveau": "C1",
+   "fr": "combler le manque de compétences",
+   "exemple": "Targeted training should help to bridge the skills gap.",
+   "exemple_fr": "Une formation ciblée devrait contribuer à combler le manque de compétences."
+  },
+  {
+   "id": "x115",
+   "theme": "Management et équipe",
+   "en": "to onboard new hires",
+   "niveau": "B2",
+   "fr": "intégrer les nouvelles recrues",
+   "exemple": "We developed practical workshops to onboard new hires more effectively.",
+   "exemple_fr": "Nous avons conçu des ateliers pratiques pour mieux intégrer les nouvelles recrues."
+  },
+  {
+   "id": "x116",
+   "theme": "Management et équipe",
+   "en": "to hand over responsibilities",
+   "niveau": "B2",
+   "fr": "transmettre ses responsabilités",
+   "exemple": "Departing managers need time to hand over responsibilities properly.",
+   "exemple_fr": "Les responsables sur le départ ont besoin de temps pour transmettre correctement leurs responsabilités."
+  },
+  {
+   "id": "x117",
+   "theme": "Management et équipe",
+   "en": "to encourage knowledge sharing",
+   "niveau": "B2",
+   "fr": "encourager le partage des connaissances",
+   "exemple": "Weekly technical discussions aim to encourage knowledge sharing across teams.",
+   "exemple_fr": "Les échanges techniques hebdomadaires visent à encourager le partage des connaissances entre équipes."
+  },
+  {
+   "id": "x118",
+   "theme": "Management et équipe",
+   "en": "to establish psychological safety",
+   "niveau": "C1",
+   "fr": "instaurer un climat de sécurité psychologique",
+   "exemple": "Leaders need to establish psychological safety so colleagues can report mistakes.",
+   "exemple_fr": "Les responsables doivent instaurer un climat de sécurité psychologique permettant de signaler les erreurs."
+  },
+  {
+   "id": "x119",
+   "theme": "Management et équipe",
+   "en": "to align individual objectives",
+   "niveau": "C1",
+   "fr": "mettre les objectifs individuels en cohérence",
+   "exemple": "Quarterly discussions help to align individual objectives with programme priorities.",
+   "exemple_fr": "Les échanges trimestriels aident à mettre les objectifs individuels en cohérence avec les priorités du programme."
+  },
+  {
+   "id": "x120",
+   "theme": "Management et équipe",
+   "en": "to conduct a performance review",
+   "niveau": "B2",
+   "fr": "mener un entretien d'évaluation",
+   "exemple": "Each supervisor learns to conduct a performance review using specific examples.",
+   "exemple_fr": "Chaque responsable apprend à mener un entretien d'évaluation à partir d'exemples précis."
+  },
+  {
+   "id": "x121",
+   "theme": "Management et équipe",
+   "en": "to challenge the status quo",
+   "niveau": "C1",
+   "fr": "remettre en question les pratiques établies",
+   "exemple": "We encourage engineers to challenge the status quo constructively.",
+   "exemple_fr": "Nous encourageons les ingénieurs à remettre les pratiques établies en question de manière constructive."
+  },
+  {
+   "id": "x122",
+   "theme": "Management et équipe",
+   "en": "to give credit where it is due",
+   "niveau": "C1",
+   "fr": "reconnaître les mérites de chacun",
+   "exemple": "Good managers remember to give credit where it is due.",
+   "exemple_fr": "Les bons responsables pensent à reconnaître les mérites de chacun."
+  },
+  {
+   "id": "x123",
+   "theme": "Management et équipe",
+   "en": "to take ownership of",
+   "niveau": "B2",
+   "fr": "prendre pleinement en charge",
+   "exemple": "Each coordinator needs to take ownership of regional delivery risks.",
+   "exemple_fr": "Chaque coordinateur doit prendre pleinement en charge les risques de réalisation de sa région."
+  },
+  {
+   "id": "x124",
+   "theme": "Management et équipe",
+   "en": "cross-functional collaboration",
+   "niveau": "C1",
+   "fr": "collaboration entre fonctions ou services",
+   "exemple": "Successful network migrations depend on cross-functional collaboration across the organisation.",
+   "exemple_fr": "La réussite des migrations réseau dépend de la collaboration entre les différents services."
+  },
+  {
+   "id": "x125",
+   "theme": "Management et équipe",
+   "en": "a shared sense of purpose",
+   "niveau": "C1",
+   "fr": "le sentiment de poursuivre un objectif commun",
+   "exemple": "Clear customer outcomes give teams a shared sense of purpose.",
+   "exemple_fr": "Des résultats clients clairement définis donnent aux équipes le sentiment de poursuivre un objectif commun."
+  },
+  {
+   "id": "x126",
+   "theme": "Problèmes et solutions",
+   "en": "to identify the root cause",
+   "niveau": "B2",
+   "fr": "identifier la cause profonde",
+   "exemple": "Engineers analysed the logs to identify the root cause.",
+   "exemple_fr": "Les ingénieurs ont analysé les journaux pour identifier la cause profonde."
+  },
+  {
+   "id": "x127",
+   "theme": "Problèmes et solutions",
+   "en": "to troubleshoot a fault",
+   "niveau": "B2",
+   "fr": "diagnostiquer et résoudre une panne",
+   "exemple": "The field engineer explained how to troubleshoot a fault remotely.",
+   "exemple_fr": "L'ingénieur terrain a expliqué comment diagnostiquer et résoudre une panne à distance."
+  },
+  {
+   "id": "x128",
+   "theme": "Problèmes et solutions",
+   "en": "to implement a workaround",
+   "niveau": "C1",
+   "fr": "mettre en place une solution de contournement",
+   "exemple": "We decided to implement a workaround while awaiting replacement hardware.",
+   "exemple_fr": "Nous avons décidé de mettre en place une solution de contournement en attendant le matériel de remplacement."
+  },
+  {
+   "id": "x129",
+   "theme": "Problèmes et solutions",
+   "en": "to mitigate a risk",
+   "niveau": "C1",
+   "fr": "réduire la probabilité ou les conséquences d'un risque",
+   "exemple": "Additional inspections can help to mitigate a risk during construction.",
+   "exemple_fr": "Des inspections supplémentaires peuvent contribuer à réduire un risque pendant les travaux."
+  },
+  {
+   "id": "x130",
+   "theme": "Problèmes et solutions",
+   "en": "to contain the damage",
+   "niveau": "C1",
+   "fr": "limiter les dégâts",
+   "exemple": "The response team acted quickly to contain the damage.",
+   "exemple_fr": "L'équipe d'intervention a agi rapidement pour limiter les dégâts."
+  },
+  {
+   "id": "x131",
+   "theme": "Problèmes et solutions",
+   "en": "to restore service",
+   "niveau": "B2",
+   "fr": "rétablir le service",
+   "exemple": "Technicians worked overnight to restore service across the affected district.",
+   "exemple_fr": "Les techniciens ont travaillé toute la nuit pour rétablir le service dans la zone touchée."
+  },
+  {
+   "id": "x132",
+   "theme": "Problèmes et solutions",
+   "en": "to rule out a cause",
+   "niveau": "B2",
+   "fr": "écarter une cause possible",
+   "exemple": "Further measurements are needed to rule out a cause.",
+   "exemple_fr": "Des mesures supplémentaires sont nécessaires pour écarter une cause possible."
+  },
+  {
+   "id": "x133",
+   "theme": "Problèmes et solutions",
+   "en": "to narrow down the possibilities",
+   "niveau": "B2",
+   "fr": "réduire le nombre d'hypothèses",
+   "exemple": "Comparing error logs helped us to narrow down the possibilities.",
+   "exemple_fr": "La comparaison des journaux d'erreurs nous a aidés à réduire le nombre d'hypothèses."
+  },
+  {
+   "id": "x134",
+   "theme": "Problèmes et solutions",
+   "en": "to tackle a bottleneck",
+   "niveau": "C1",
+   "fr": "s'attaquer à un goulot d'étranglement",
+   "exemple": "We reassigned reviewers to tackle a bottleneck in permit processing.",
+   "exemple_fr": "Nous avons réaffecté des personnes à l'examen des dossiers pour réduire le goulot d'étranglement des autorisations."
+  },
+  {
+   "id": "x135",
+   "theme": "Problèmes et solutions",
+   "en": "to devise a contingency plan",
+   "niveau": "C1",
+   "fr": "élaborer un plan de secours",
+   "exemple": "Operations asked us to devise a contingency plan for supplier failure.",
+   "exemple_fr": "Les opérations nous ont demandé d'élaborer un plan de secours en cas de défaillance du fournisseur."
+  },
+  {
+   "id": "x136",
+   "theme": "Problèmes et solutions",
+   "en": "to carry out corrective action",
+   "niveau": "B2",
+   "fr": "mettre en œuvre une action corrective",
+   "exemple": "The contractor agreed to carry out corrective action before inspection.",
+   "exemple_fr": "L'entreprise intervenante a accepté de mettre en œuvre une action corrective avant l'inspection."
+  },
+  {
+   "id": "x137",
+   "theme": "Problèmes et solutions",
+   "en": "to prevent a recurrence",
+   "niveau": "C1",
+   "fr": "éviter que le problème se reproduise",
+   "exemple": "We updated the configuration template to prevent a recurrence.",
+   "exemple_fr": "Nous avons actualisé le modèle de configuration pour éviter que le problème se reproduise."
+  },
+  {
+   "id": "x138",
+   "theme": "Problèmes et solutions",
+   "en": "to assess the impact",
+   "niveau": "B2",
+   "fr": "évaluer les conséquences",
+   "exemple": "We need to assess the impact before restarting the migration.",
+   "exemple_fr": "Nous devons évaluer les conséquences avant de reprendre la migration."
+  },
+  {
+   "id": "x139",
+   "theme": "Problèmes et solutions",
+   "en": "to test a hypothesis",
+   "niveau": "B2",
+   "fr": "mettre une hypothèse à l'épreuve",
+   "exemple": "The lab team designed an experiment to test a hypothesis.",
+   "exemple_fr": "L'équipe du laboratoire a conçu une expérience pour mettre une hypothèse à l'épreuve."
+  },
+  {
+   "id": "x140",
+   "theme": "Problèmes et solutions",
+   "en": "to address a shortcoming",
+   "niveau": "C1",
+   "fr": "remédier à une insuffisance",
+   "exemple": "The revised procedure aims to address a shortcoming in quality assurance.",
+   "exemple_fr": "La procédure révisée vise à remédier à une insuffisance de l'assurance qualité."
+  },
+  {
+   "id": "x141",
+   "theme": "Problèmes et solutions",
+   "en": "to iron out the details",
+   "niveau": "C1",
+   "fr": "régler les derniers détails",
+   "exemple": "Both technical teams met to iron out the details.",
+   "exemple_fr": "Les deux équipes techniques se sont réunies pour régler les derniers détails."
+  },
+  {
+   "id": "x142",
+   "theme": "Problèmes et solutions",
+   "en": "to get to the bottom of",
+   "niveau": "C1",
+   "fr": "élucider complètement",
+   "exemple": "We need to get to the bottom of these recurring failures.",
+   "exemple_fr": "Nous devons élucider complètement ces pannes récurrentes."
+  },
+  {
+   "id": "x143",
+   "theme": "Problèmes et solutions",
+   "en": "to weigh the trade-offs",
+   "niveau": "C1",
+   "fr": "évaluer les compromis nécessaires",
+   "exemple": "The architects need to weigh the trade-offs before recommending redundancy.",
+   "exemple_fr": "Les architectes doivent évaluer les compromis nécessaires avant de recommander une redondance."
+  },
+  {
+   "id": "x144",
+   "theme": "Problèmes et solutions",
+   "en": "a single point of failure",
+   "niveau": "C1",
+   "fr": "un point unique de défaillance",
+   "exemple": "The shared power supply creates a single point of failure.",
+   "exemple_fr": "L'alimentation électrique commune crée un point unique de défaillance."
+  },
+  {
+   "id": "x145",
+   "theme": "Problèmes et solutions",
+   "en": "a knock-on effect",
+   "niveau": "C1",
+   "fr": "une répercussion en chaîne",
+   "exemple": "Delayed civil works had a knock-on effect on equipment installation.",
+   "exemple_fr": "Le retard du génie civil a eu des répercussions sur l'installation du matériel."
+  },
+  {
+   "id": "x146",
+   "theme": "Problèmes et solutions",
+   "en": "a viable alternative",
+   "niveau": "B2",
+   "fr": "une autre solution réalisable",
+   "exemple": "Wireless backhaul offers a viable alternative where fibre installation is impractical.",
+   "exemple_fr": "Une liaison de collecte radio offre une autre solution réalisable lorsque l'installation de fibre est difficile."
+  },
+  {
+   "id": "x147",
+   "theme": "Problèmes et solutions",
+   "en": "to reconcile conflicting requirements",
+   "niveau": "C1",
+   "fr": "concilier des exigences contradictoires",
+   "exemple": "The design team struggled to reconcile conflicting requirements for capacity and cost.",
+   "exemple_fr": "L'équipe de conception a eu du mal à concilier les exigences contradictoires de capacité et de coût."
+  },
+  {
+   "id": "x148",
+   "theme": "Problèmes et solutions",
+   "en": "to validate the fix",
+   "niveau": "B2",
+   "fr": "confirmer l'efficacité du correctif",
+   "exemple": "We ran additional tests to validate the fix before deployment.",
+   "exemple_fr": "Nous avons effectué des tests supplémentaires pour confirmer l'efficacité du correctif avant le déploiement."
+  },
+  {
+   "id": "x149",
+   "theme": "Problèmes et solutions",
+   "en": "to capture lessons learned",
+   "niveau": "B2",
+   "fr": "consigner les enseignements tirés",
+   "exemple": "The closing workshop helped us to capture lessons learned.",
+   "exemple_fr": "L'atelier de clôture nous a aidés à consigner les enseignements tirés."
+  },
+  {
+   "id": "x150",
+   "theme": "Problèmes et solutions",
+   "en": "to strike a balance between",
+   "niveau": "C1",
+   "fr": "trouver un équilibre entre",
+   "exemple": "We need to strike a balance between resilience and affordability.",
+   "exemple_fr": "Nous devons trouver un équilibre entre résilience et coût abordable."
+  },
+  {
+   "id": "x151",
+   "theme": "Chiffres et tendances",
+   "en": "an upward trend",
+   "niveau": "B2",
+   "fr": "une tendance à la hausse",
+   "exemple": "The dashboard shows an upward trend in completed site surveys.",
+   "exemple_fr": "Le tableau de bord montre une tendance à la hausse des études de site terminées."
+  },
+  {
+   "id": "x152",
+   "theme": "Chiffres et tendances",
+   "en": "a downward trend",
+   "niveau": "B2",
+   "fr": "une tendance à la baisse",
+   "exemple": "Recent reports indicate a downward trend in repeat customer complaints.",
+   "exemple_fr": "Les rapports récents indiquent une tendance à la baisse des réclamations clients répétées."
+  },
+  {
+   "id": "x153",
+   "theme": "Chiffres et tendances",
+   "en": "a sharp increase",
+   "niveau": "B2",
+   "fr": "une forte augmentation",
+   "exemple": "We recorded a sharp increase in traffic after the upgrade.",
+   "exemple_fr": "Nous avons enregistré une forte augmentation du trafic après la mise à niveau."
+  },
+  {
+   "id": "x154",
+   "theme": "Chiffres et tendances",
+   "en": "a marginal decline",
+   "niveau": "C1",
+   "fr": "une légère baisse",
+   "exemple": "The latest figures show a marginal decline in average installation costs.",
+   "exemple_fr": "Les derniers chiffres montrent une légère baisse des coûts moyens d'installation."
+  },
+  {
+   "id": "x155",
+   "theme": "Chiffres et tendances",
+   "en": "to level off",
+   "niveau": "B2",
+   "fr": "se stabiliser après une évolution",
+   "exemple": "Demand is expected to level off after the initial launch.",
+   "exemple_fr": "La demande devrait se stabiliser après le lancement initial."
+  },
+  {
+   "id": "x156",
+   "theme": "Chiffres et tendances",
+   "en": "to bottom out",
+   "niveau": "C1",
+   "fr": "atteindre son point le plus bas",
+   "exemple": "Analysts expect equipment prices to bottom out before the summer.",
+   "exemple_fr": "Les analystes s'attendent à ce que les prix du matériel atteignent leur point le plus bas avant l'été."
+  },
+  {
+   "id": "x157",
+   "theme": "Chiffres et tendances",
+   "en": "to peak at",
+   "niveau": "B2",
+   "fr": "atteindre un maximum de",
+   "exemple": "Daily installations are forecast to peak at twenty sites next month.",
+   "exemple_fr": "Les installations quotidiennes devraient atteindre un maximum de vingt sites le mois prochain."
+  },
+  {
+   "id": "x158",
+   "theme": "Chiffres et tendances",
+   "en": "year-on-year growth",
+   "niveau": "C1",
+   "fr": "croissance par rapport à la même période de l'année précédente",
+   "exemple": "The quarterly report highlights year-on-year growth in managed service revenue.",
+   "exemple_fr": "Le rapport trimestriel souligne la croissance du chiffre d'affaires des services managés par rapport au même trimestre de l'année précédente."
+  },
+  {
+   "id": "x159",
+   "theme": "Chiffres et tendances",
+   "en": "a like-for-like comparison",
+   "niveau": "C1",
+   "fr": "une comparaison à périmètre équivalent",
+   "exemple": "We excluded newly acquired sites to ensure a like-for-like comparison.",
+   "exemple_fr": "Nous avons exclu les sites nouvellement acquis pour assurer une comparaison à périmètre équivalent."
+  },
+  {
+   "id": "x160",
+   "theme": "Chiffres et tendances",
+   "en": "to account for",
+   "niveau": "B2",
+   "fr": "représenter une part de",
+   "exemple": "Equipment is expected to account for half the project budget.",
+   "exemple_fr": "Le matériel devrait représenter la moitié du budget du projet.",
+   "piege": "« Account for » peut signifier « représenter » ou « expliquer », selon le contexte."
+  },
+  {
+   "id": "x161",
+   "theme": "Chiffres et tendances",
+   "en": "to fall short of the target",
+   "niveau": "B2",
+   "fr": "rester en deçà de l'objectif",
+   "exemple": "Permit delays caused us to fall short of the target.",
+   "exemple_fr": "Les retards d'autorisation nous ont empêchés d'atteindre l'objectif."
+  },
+  {
+   "id": "x162",
+   "theme": "Chiffres et tendances",
+   "en": "to outperform the benchmark",
+   "niveau": "C1",
+   "fr": "dépasser la performance de référence",
+   "exemple": "The upgraded network continues to outperform the benchmark in latency tests.",
+   "exemple_fr": "Le réseau modernisé continue à dépasser la performance de référence lors des tests de latence."
+  },
+  {
+   "id": "x163",
+   "theme": "Chiffres et tendances",
+   "en": "a widening gap",
+   "niveau": "C1",
+   "fr": "un écart qui se creuse",
+   "exemple": "The report reveals a widening gap between planned and actual expenditure.",
+   "exemple_fr": "Le rapport révèle un écart croissant entre les dépenses prévues et réelles."
+  },
+  {
+   "id": "x164",
+   "theme": "Chiffres et tendances",
+   "en": "a narrowing gap",
+   "niveau": "C1",
+   "fr": "un écart qui se réduit",
+   "exemple": "Monthly reviews show a narrowing gap between regional completion rates.",
+   "exemple_fr": "Les revues mensuelles montrent une réduction de l'écart entre les taux d'achèvement régionaux."
+  },
+  {
+   "id": "x165",
+   "theme": "Chiffres et tendances",
+   "en": "within the margin of error",
+   "niveau": "C1",
+   "fr": "dans la marge d'erreur",
+   "exemple": "The difference between these survey estimates remains within the margin of error.",
+   "exemple_fr": "La différence entre ces estimations d'enquête reste dans la marge d'erreur."
+  },
+  {
+   "id": "x166",
+   "theme": "Chiffres et tendances",
+   "en": "a statistically significant difference",
+   "niveau": "C1",
+   "fr": "une différence statistiquement significative",
+   "exemple": "The analysis found a statistically significant difference between the configurations.",
+   "exemple_fr": "L'analyse a relevé une différence statistiquement significative entre les configurations.",
+   "piege": "Une différence « statistically significant » n'est pas nécessairement importante sur le plan opérationnel."
+  },
+  {
+   "id": "x167",
+   "theme": "Chiffres et tendances",
+   "en": "to adjust for seasonal variation",
+   "niveau": "C1",
+   "fr": "corriger les variations saisonnières",
+   "exemple": "We need to adjust for seasonal variation before comparing demand.",
+   "exemple_fr": "Nous devons corriger les variations saisonnières avant de comparer la demande."
+  },
+  {
+   "id": "x168",
+   "theme": "Chiffres et tendances",
+   "en": "to revise the forecast upwards",
+   "niveau": "C1",
+   "fr": "réviser les prévisions à la hausse",
+   "exemple": "Strong demand prompted finance to revise the forecast upwards.",
+   "exemple_fr": "La forte demande a conduit les finances à réviser les prévisions à la hausse."
+  },
+  {
+   "id": "x169",
+   "theme": "Chiffres et tendances",
+   "en": "to revise the forecast downwards",
+   "niveau": "C1",
+   "fr": "réviser les prévisions à la baisse",
+   "exemple": "Delayed permits forced us to revise the forecast downwards.",
+   "exemple_fr": "Les autorisations retardées nous ont obligés à réviser les prévisions à la baisse."
+  },
+  {
+   "id": "x170",
+   "theme": "Chiffres et tendances",
+   "en": "a budget overrun",
+   "niveau": "B2",
+   "fr": "un dépassement de budget",
+   "exemple": "Unexpected excavation costs caused a budget overrun on the project.",
+   "exemple_fr": "Des coûts d'excavation imprévus ont provoqué un dépassement de budget sur le projet."
+  },
+  {
+   "id": "x171",
+   "theme": "Chiffres et tendances",
+   "en": "a cost breakdown",
+   "niveau": "B2",
+   "fr": "une ventilation des coûts",
+   "exemple": "The supplier provided a cost breakdown for each installation phase.",
+   "exemple_fr": "Le fournisseur a transmis une ventilation des coûts pour chaque phase d'installation."
+  },
+  {
+   "id": "x172",
+   "theme": "Chiffres et tendances",
+   "en": "a return on investment",
+   "niveau": "B2",
+   "fr": "un retour sur investissement",
+   "exemple": "The automation project should generate a return on investment within two years.",
+   "exemple_fr": "Le projet d'automatisation devrait générer un retour sur investissement sous deux ans."
+  },
+  {
+   "id": "x173",
+   "theme": "Chiffres et tendances",
+   "en": "diminishing returns",
+   "niveau": "C1",
+   "fr": "des rendements décroissants",
+   "exemple": "Adding more reviewers eventually produces diminishing returns in approval speed.",
+   "exemple_fr": "Ajouter davantage de personnes à la revue finit par produire des gains décroissants de rapidité d'approbation."
+  },
+  {
+   "id": "x174",
+   "theme": "Chiffres et tendances",
+   "en": "to extrapolate from the data",
+   "niveau": "C1",
+   "fr": "extrapoler à partir des données",
+   "exemple": "We should avoid trying to extrapolate from the data without checking representativeness.",
+   "exemple_fr": "Nous devrions éviter d'extrapoler à partir des données sans examiner leur représentativité."
+  },
+  {
+   "id": "x175",
+   "theme": "Chiffres et tendances",
+   "en": "a leading indicator",
+   "niveau": "C1",
+   "fr": "un indicateur avancé",
+   "exemple": "Permit approval volume serves as a leading indicator of deployment activity.",
+   "exemple_fr": "Le volume d'autorisations approuvées sert d'indicateur avancé de l'activité de déploiement."
+  },
+  {
+   "id": "x176",
+   "theme": "Expressions idiomatiques",
+   "en": "to get the ball rolling",
+   "niveau": "B2",
+   "fr": "lancer les choses",
+   "exemple": "We scheduled a kick-off workshop to get the ball rolling.",
+   "exemple_fr": "Nous avons programmé un atelier de lancement pour mettre les choses en route."
+  },
+  {
+   "id": "x177",
+   "theme": "Expressions idiomatiques",
+   "en": "on the same page",
+   "niveau": "B2",
+   "fr": "sur la même longueur d'onde",
+   "exemple": "Let us confirm everyone is on the same page before proceeding.",
+   "exemple_fr": "Assurons-nous que tout le monde est sur la même longueur d'onde avant de poursuivre."
+  },
+  {
+   "id": "x178",
+   "theme": "Expressions idiomatiques",
+   "en": "to touch base",
+   "niveau": "B2",
+   "fr": "faire un point rapide",
+   "exemple": "I would like to touch base before the customer presentation.",
+   "exemple_fr": "J'aimerais faire un point rapide avant la présentation au client."
+  },
+  {
+   "id": "x179",
+   "theme": "Expressions idiomatiques",
+   "en": "to cut corners",
+   "niveau": "C1",
+   "fr": "sacrifier la qualité pour gagner du temps ou réduire les coûts",
+   "exemple": "We cannot afford to cut corners on electrical safety checks.",
+   "exemple_fr": "Nous ne pouvons pas bâcler les contrôles de sécurité électrique pour gagner du temps."
+  },
+  {
+   "id": "x180",
+   "theme": "Expressions idiomatiques",
+   "en": "to go the extra mile",
+   "niveau": "B2",
+   "fr": "faire un effort supplémentaire",
+   "exemple": "Our technicians are willing to go the extra mile for customers.",
+   "exemple_fr": "Nos techniciens sont prêts à faire un effort supplémentaire pour les clients."
+  },
+  {
+   "id": "x181",
+   "theme": "Expressions idiomatiques",
+   "en": "to keep someone in the loop",
+   "niveau": "B2",
+   "fr": "tenir quelqu'un au courant",
+   "exemple": "Remember to keep someone from regional operations in the loop.",
+   "exemple_fr": "Pensez à tenir au courant une personne des opérations régionales."
+  },
+  {
+   "id": "x182",
+   "theme": "Expressions idiomatiques",
+   "en": "to drop the ball",
+   "niveau": "C1",
+   "fr": "manquer à sa responsabilité par négligence",
+   "exemple": "We cannot afford to drop the ball during the handover.",
+   "exemple_fr": "Nous ne pouvons pas nous permettre de manquer à nos responsabilités pendant la passation."
+  },
+  {
+   "id": "x183",
+   "theme": "Expressions idiomatiques",
+   "en": "to move the goalposts",
+   "niveau": "C1",
+   "fr": "changer les règles ou les objectifs en cours de route",
+   "exemple": "The customer seems to move the goalposts after every review.",
+   "exemple_fr": "Le client semble modifier les objectifs après chaque revue."
+  },
+  {
+   "id": "x184",
+   "theme": "Expressions idiomatiques",
+   "en": "to bite off more than you can chew",
+   "niveau": "C1",
+   "fr": "s'engager au-delà de ses capacités",
+   "exemple": "Avoid promising everything; you risk trying to bite off more than you can chew.",
+   "exemple_fr": "Évitez de tout promettre : vous risquez de vous engager au-delà de vos capacités."
+  },
+  {
+   "id": "x185",
+   "theme": "Expressions idiomatiques",
+   "en": "to go back to square one",
+   "niveau": "C1",
+   "fr": "revenir à la case départ",
+   "exemple": "We do not want to go back to square one after testing.",
+   "exemple_fr": "Nous ne voulons pas revenir à la case départ après les tests."
+  },
+  {
+   "id": "x186",
+   "theme": "Expressions idiomatiques",
+   "en": "a ballpark figure",
+   "niveau": "C1",
+   "fr": "une estimation approximative",
+   "exemple": "We only need a ballpark figure for tomorrow's budget discussion.",
+   "exemple_fr": "Nous avons seulement besoin d'un ordre de grandeur pour la discussion budgétaire de demain."
+  },
+  {
+   "id": "x187",
+   "theme": "Expressions idiomatiques",
+   "en": "the elephant in the room",
+   "niveau": "C1",
+   "fr": "le problème évident que personne n'ose aborder",
+   "exemple": "The unresolved funding gap remains the elephant in the room.",
+   "exemple_fr": "Le manque de financement non résolu reste le problème que personne n'ose aborder."
+  },
+  {
+   "id": "x188",
+   "theme": "Expressions idiomatiques",
+   "en": "a blessing in disguise",
+   "niveau": "C1",
+   "fr": "un mal pour un bien",
+   "exemple": "The postponed launch proved a blessing in disguise for testing.",
+   "exemple_fr": "Le report du lancement s'est révélé un mal pour un bien pour les tests."
+  },
+  {
+   "id": "x189",
+   "theme": "Expressions idiomatiques",
+   "en": "to read between the lines",
+   "niveau": "B2",
+   "fr": "lire entre les lignes",
+   "exemple": "You need to read between the lines of that customer feedback.",
+   "exemple_fr": "Il faut lire entre les lignes de ce retour client."
+  },
+  {
+   "id": "x190",
+   "theme": "Expressions idiomatiques",
+   "en": "to see the bigger picture",
+   "niveau": "B2",
+   "fr": "avoir une vision d'ensemble",
+   "exemple": "Regional leads need to see the bigger picture beyond local targets.",
+   "exemple_fr": "Les responsables régionaux doivent avoir une vision d'ensemble au-delà des objectifs locaux."
+  },
+  {
+   "id": "x191",
+   "theme": "Expressions idiomatiques",
+   "en": "to put out fires",
+   "niveau": "C1",
+   "fr": "régler les urgences au coup par coup",
+   "exemple": "Constantly having to put out fires leaves little time for planning.",
+   "exemple_fr": "Devoir constamment régler les urgences laisse peu de temps pour planifier."
+  },
+  {
+   "id": "x192",
+   "theme": "Expressions idiomatiques",
+   "en": "to hit the ground running",
+   "niveau": "C1",
+   "fr": "être immédiatement opérationnel",
+   "exemple": "Experienced coordinators should be able to hit the ground running.",
+   "exemple_fr": "Des coordinateurs expérimentés devraient pouvoir être immédiatement opérationnels."
+  },
+  {
+   "id": "x193",
+   "theme": "Expressions idiomatiques",
+   "en": "to learn the ropes",
+   "niveau": "B2",
+   "fr": "apprendre les ficelles du métier",
+   "exemple": "New coordinators need time to learn the ropes before working independently.",
+   "exemple_fr": "Les nouveaux coordinateurs ont besoin de temps pour apprendre les ficelles avant de travailler seuls."
+  },
+  {
+   "id": "x194",
+   "theme": "Expressions idiomatiques",
+   "en": "to pull your weight",
+   "niveau": "C1",
+   "fr": "faire sa part du travail",
+   "exemple": "You need to pull your weight during this demanding rollout.",
+   "exemple_fr": "Vous devez faire votre part du travail pendant ce déploiement exigeant."
+  },
+  {
+   "id": "x195",
+   "theme": "Expressions idiomatiques",
+   "en": "to go back to the drawing board",
+   "niveau": "C1",
+   "fr": "repartir de zéro pour revoir la conception",
+   "exemple": "We may need to go back to the drawing board after these tests.",
+   "exemple_fr": "Nous devrons peut-être reprendre la conception à zéro après ces tests."
+  },
+  {
+   "id": "x196",
+   "theme": "Expressions idiomatiques",
+   "en": "to put all your eggs in one basket",
+   "niveau": "B2",
+   "fr": "tout miser sur une seule option",
+   "exemple": "Depending on one supplier means choosing to put all your eggs in one basket.",
+   "exemple_fr": "Dépendre d'un seul fournisseur revient à tout miser sur une seule option."
+  },
+  {
+   "id": "x197",
+   "theme": "Expressions idiomatiques",
+   "en": "to keep your head above water",
+   "niveau": "C1",
+   "fr": "réussir tout juste à faire face",
+   "exemple": "During peak deployment, you may struggle to keep your head above water.",
+   "exemple_fr": "Pendant le pic de déploiement, vous pourriez avoir du mal à faire face."
+  },
+  {
+   "id": "x198",
+   "theme": "Expressions idiomatiques",
+   "en": "to rock the boat",
+   "niveau": "C1",
+   "fr": "perturber un équilibre établi",
+   "exemple": "Some colleagues hesitate to rock the boat by questioning established procedures.",
+   "exemple_fr": "Certains collègues hésitent à perturber l'équilibre établi en remettant les procédures en question."
+  },
+  {
+   "id": "x199",
+   "theme": "Expressions idiomatiques",
+   "en": "to leave no stone unturned",
+   "niveau": "C1",
+   "fr": "explorer toutes les pistes",
+   "exemple": "The investigation team promised to leave no stone unturned.",
+   "exemple_fr": "L'équipe chargée de l'enquête a promis d'explorer toutes les pistes."
+  },
+  {
+   "id": "x200",
+   "theme": "Expressions idiomatiques",
+   "en": "to be out of the woods",
+   "niveau": "C1",
+   "fr": "être sorti d'affaire",
+   "exemple": "We need successful recovery tests to be out of the woods.",
+   "exemple_fr": "Nous devons réussir les tests de reprise pour être sortis d'affaire."
+  }
+ ]
+}
