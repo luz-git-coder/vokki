@@ -16,7 +16,7 @@ Vokki demande Android 7.0 ou plus récent.
 Les versions publiées sont signées avec un certificat dont l'empreinte SHA-256 est :
 
 ```
-<EMPREINTE-SHA256-À-REMPLIR>
+bf173fc0ce7909c7a9ccb9e4500dc9e764d02f915156d014cd175e97f163b583
 ```
 
 Avec les outils Android, `apksigner verify --print-certs vokki-<version>.apk` affiche cette valeur. Une mise à jour ne s'installe par-dessus l'ancienne version que si elle porte le même certificat.
